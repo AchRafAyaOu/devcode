@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-width page-section">
+  <div class="about-layout">
+    <header class="page-heading">
+      <p class="eyebrow">{{ labels.aboutBrand }}</p>
+      <h1>{{ text.aboutTitle }}</h1>
+    </header>
+    <article>
+      <p class="about-copy">{{ text.aboutCopy }}</p>
+      <p class="about-copy">{{ labels.aboutDetail }}</p>
+      <div class="stats-row">
+        <div><strong>{{ lessons | length }}</strong><span>{{ labels.publishedLessons }}</span></div>
+        <div><strong>{{ data.locales | length }}</strong><span>{{ labels.supportedLanguages }}</span></div>
+        <div><strong>0</strong><span>{{ labels.accountNote }}</span></div>
+      </div>
+      <a class="button button-primary" href="{{ route_url(locale, '/learn') }}">{{ text.start }} →</a>
+    </article>
+  </div>
+</div>
+{% endblock %}

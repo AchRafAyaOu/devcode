@@ -1,0 +1,24 @@
+<article class="lesson-card" data-lesson-card
+  data-category="{{ lesson.category }}"
+  data-level="{{ lesson.level }}"
+  data-search="{{ lesson.title[locale] }} {{ lesson.objective[locale] }} {{ lesson.categoryLabel[locale] }} {{ data.tags[lesson.slug][locale] | join(' ') }}">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">{{ lesson.categoryLabel[locale] }}</span>
+      <span class="badge">{{ text.beginner if lesson.level == 'Beginner' else text.intermediate }}</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="{{ lesson.slug }}" data-save-label="{{ text.save }}" data-saved-label="{{ text.saved }}" data-lesson-title="{{ lesson.title[locale] }}" aria-pressed="false" aria-label="{{ text.save }}: {{ lesson.title[locale] }}">☆</button>
+  </div>
+  <a class="lesson-title" href="{{ route_url(locale, '/lesson/' ~ lesson.slug) }}">{{ lesson.title[locale] }}</a>
+  <p>{{ lesson.objective[locale] }}</p>
+  <div class="tag-list">
+    {% for tag in data.tags[lesson.slug][locale] %}
+      <span class="tag">{{ tag }}</span>
+    {% endfor %}
+  </div>
+  <div class="card-foot">
+    <span>{{ lesson.minutes }} {{ text.minutes }}</span>
+    <a href="{{ route_url(locale, '/lesson/' ~ lesson.slug) }}">{{ text.read }} →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="{{ lesson.slug }}" hidden>✓ {{ text.completed }}</span>
+</article>

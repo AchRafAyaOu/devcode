@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="{{ locale }}" dir="{{ 'rtl' if locale == 'ar' else 'ltr' }}" data-base-path="{{ base_path }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }} · Dev Code Resources</title>
+    <meta name="description" content="{{ description }}">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="{{ title }} · Dev Code Resources">
+    <meta property="og:description" content="{{ description }}">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ title }} · Dev Code Resources">
+    <meta name="twitter:description" content="{{ description }}">
+    {% if canonical_url %}<link rel="canonical" href="{{ canonical_url }}">{% endif %}
+    <link rel="icon" href="{{ asset_url('favicon.svg') }}" type="image/svg+xml">
+    <link rel="stylesheet" href="{{ asset_url('assets/motion.css') }}">
+    <link rel="stylesheet" href="{{ asset_url('assets/site.css') }}">
+    <script defer src="{{ asset_url('assets/site.js') }}"></script>
+    {% if canonical_url %}<script type="application/ld+json">{{ {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": data.site.name,
+      "description": description,
+      "url": canonical_url
+    } | tojson }}</script>{% endif %}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{{ text.startHere }}</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="{{ route_url(locale, '') }}" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="{{ labels.primaryNav }}">
+          <a href="{{ route_url(locale, '') }}">{{ text.home }}</a>
+          <a href="{{ route_url(locale, '/learn') }}">{{ text.learn }}</a>
+          <a href="{{ route_url(locale, '/paths') }}">{{ text.paths }}</a>
+          <a href="{{ route_url(locale, '/projects') }}">{{ text.projects }}</a>
+          <a href="{{ route_url(locale, '/docs') }}">{{ text.docs }}</a>
+        </nav>
+        <form class="top-search" action="{{ route_url(locale, '/search') }}" method="get" role="search">
+          <label class="visually-hidden" for="global-search">{{ text.search }}</label>
+          <input id="global-search" type="search" name="q" placeholder="{{ text.search }}" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="{{ text.search }}">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">{{ text.languageLabel }}</label>
+          <select id="language-switch" data-language-switch aria-label="{{ text.languageLabel }}">
+            <option value="{{ language_urls.en }}" {% if locale == 'en' %}selected{% endif %}>EN · English</option>
+            <option value="{{ language_urls.fr }}" {% if locale == 'fr' %}selected{% endif %}>FR · Français</option>
+            <option value="{{ language_urls.ar }}" {% if locale == 'ar' %}selected{% endif %}>ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="{{ text.theme }}" title="{{ text.theme }}">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="{{ text.menu }}" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="{{ route_url(locale, '/search') }}" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">{{ text.search }}</label>
+          <input id="mobile-search" type="search" name="q" placeholder="{{ text.search }}" data-global-search>
+          <button type="submit">{{ text.search }}</button>
+        </form>
+        <nav aria-label="{{ labels.primaryNav }}">
+          <a href="{{ route_url(locale, '') }}">{{ text.home }}</a>
+          <a href="{{ route_url(locale, '/learn') }}">{{ text.learn }}</a>
+          <a href="{{ route_url(locale, '/paths') }}">{{ text.paths }}</a>
+          <a href="{{ route_url(locale, '/projects') }}">{{ text.projects }}</a>
+          <a href="{{ route_url(locale, '/docs') }}">{{ text.docs }}</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+      {% block content %}{% endblock %}
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="{{ route_url(locale, '') }}">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="{{ labels.primaryNav }}">
+          <a href="{{ route_url(locale, '/references') }}">{{ text.references }}</a>
+          <a href="{{ route_url(locale, '/about') }}">{{ text.about }}</a>
+          <a href="{{ route_url(locale, '/contact') }}">{{ text.contact }}</a>
+        </nav>
+        <span class="footer-note">{{ text.localNote }}</span>
+      </div>
+    </footer>
+  </body>
+</html>

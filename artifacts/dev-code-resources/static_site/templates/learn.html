@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-width page-section">
+  <header class="page-heading">
+    <p class="eyebrow">{{ labels.publishedLessons }} · {{ lessons | length }}</p>
+    <h1>{{ text.library }}</h1>
+    <p class="lead">{{ text.libraryText }}</p>
+  </header>
+  <section class="filter-panel" aria-label="{{ text.searchHint }}">
+    <label class="field field-search">{{ text.searchHint }}
+      <input type="search" data-filter-search placeholder="{{ text.search }}">
+    </label>
+    <label class="field">{{ text.filterBy }}
+      <select data-filter-category>
+        <option value="">{{ text.all }}</option>
+        {% for category in categories %}
+          <option value="{{ category.id }}">{{ category.labels[locale] }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label class="field">{{ text.levelFilter }}
+      <select data-filter-level>
+        <option value="">{{ text.any }}</option>
+        <option value="Beginner">{{ text.beginner }}</option>
+        <option value="Intermediate">{{ text.intermediate }}</option>
+        <option value="Advanced">{{ text.advanced }}</option>
+      </select>
+    </label>
+  </section>
+  <section class="tag-filter-panel" aria-label="{{ labels.tagFilter }}">
+    <div class="eyebrow">{{ labels.tagFilter }}</div>
+    <div class="tag-options">
+      {% for tag in all_tags %}
+        <button type="button" class="tag-choice" data-filter-tag="{{ tag }}" aria-pressed="false">{{ tag }}</button>
+      {% endfor %}
+    </div>
+  </section>
+  <div class="results-heading">
+    <p><strong data-result-count>{{ lessons | length }}</strong> {{ text.results }}</p>
+    <button class="text-button" type="button" data-clear-filters hidden>{{ text.clear }}</button>
+  </div>
+  <div class="lesson-grid" data-lesson-grid>
+    {% for lesson in lessons %}
+      {% include "lesson-card.html" %}
+    {% endfor %}
+  </div>
+  <p class="empty-state" data-empty-state hidden>{{ text.empty }} {{ text.noSearch }}</p>
+</div>
+{% endblock %}

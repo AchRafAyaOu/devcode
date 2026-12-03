@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-width page-section">
+  <header class="page-heading">
+    <p class="eyebrow">{{ text.startHere }}</p>
+    <h1>{{ text.pathsTitle }}</h1>
+    <p class="lead">{{ data.paths[0].desc[locale] }}</p>
+  </header>
+  {% for path in data.paths %}
+    {% set path_lessons = paths[loop.index0].lessons %}
+    <section class="path-section" data-path="{{ path.id }}">
+      <header class="path-heading">
+        <div>
+          <p class="eyebrow">0{{ loop.index }}</p>
+          <h2>{{ path.name[locale] }}</h2>
+          <p>{{ path.desc[locale] }}</p>
+        </div>
+        <span>{{ path_lessons | length }} {{ text.pathCount }}</span>
+      </header>
+      <div class="path-lessons">
+        {% for lesson in path_lessons %}
+          <a class="path-lesson" href="{{ route_url(locale, '/lesson/' ~ lesson.slug) }}">
+            <span class="step-number">{{ loop.index }}</span>
+            <span><strong>{{ lesson.title[locale] }}</strong><small>{{ lesson.categoryLabel[locale] }} · {{ lesson.minutes }} {{ text.minutes }}</small></span>
+            <span aria-hidden="true">→</span>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+</div>
+{% endblock %}
