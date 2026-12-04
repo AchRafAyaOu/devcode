@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl" data-base-path="">
+<html lang="ar" dir="rtl" data-base-path="/devcode">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,27 +12,27 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="دع العنصر يستجيب لحاويته · Dev Code Resources">
     <meta name="twitter:description" content="استخدم container query عندما يعتمد العنصر على مساحته الخاصة.">
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/motion.css">
-    <link rel="stylesheet" href="/assets/site.css">
-    <script defer src="/assets/site.js"></script>
-  </head>
+<link rel="canonical" href="https://achrafayaou.github.io/devcode/ar/lesson/css-container-queries/">    <link rel="icon" href="/devcode/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/devcode/assets/motion.css">
+    <link rel="stylesheet" href="/devcode/assets/site.css">
+    <script defer src="/devcode/assets/site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "description": "\u0627\u0633\u062a\u062e\u062f\u0645 container query \u0639\u0646\u062f\u0645\u0627 \u064a\u0639\u062a\u0645\u062f \u0627\u0644\u0639\u0646\u0635\u0631 \u0639\u0644\u0649 \u0645\u0633\u0627\u062d\u062a\u0647 \u0627\u0644\u062e\u0627\u0635\u0629.", "name": "Dev Code Resources", "url": "https://achrafayaou.github.io/devcode/ar/lesson/css-container-queries/"}</script>  </head>
   <body>
     <a class="skip-link" href="#main">ابدأ من هنا</a>
     <header class="topbar">
       <div class="topbar-inner">
-        <a class="brand" href="/ar/" aria-label="Dev Code Resources">
+        <a class="brand" href="/devcode/ar/" aria-label="Dev Code Resources">
           <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
           <span>dev/code<span class="brand-dot">.</span></span>
         </a>
         <nav class="primary-nav" aria-label="التنقل الرئيسي">
-          <a href="/ar/">الرئيسية</a>
-          <a href="/ar/learn/">الدروس</a>
-          <a href="/ar/paths/">مسارات التعلم</a>
-          <a href="/ar/projects/">المشاريع</a>
-          <a href="/ar/docs/">مركز المساعدة</a>
+          <a href="/devcode/ar/">الرئيسية</a>
+          <a href="/devcode/ar/learn/">الدروس</a>
+          <a href="/devcode/ar/paths/">مسارات التعلم</a>
+          <a href="/devcode/ar/projects/">المشاريع</a>
+          <a href="/devcode/ar/docs/">مركز المساعدة</a>
         </nav>
-        <form class="top-search" action="/ar/search/" method="get" role="search">
+        <form class="top-search" action="/devcode/ar/search/" method="get" role="search">
           <label class="visually-hidden" for="global-search">ابحث في الدروس…</label>
           <input id="global-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off" data-global-search>
           <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
@@ -40,33 +40,33 @@
         <div class="header-actions">
           <label class="visually-hidden" for="language-switch">لغة الواجهة</label>
           <select id="language-switch" data-language-switch aria-label="لغة الواجهة">
-            <option value="/lesson/css-container-queries/" >EN · English</option>
-            <option value="/fr/lesson/css-container-queries/" >FR · Français</option>
-            <option value="/ar/lesson/css-container-queries/" selected>ع · العربية</option>
+            <option value="/devcode/lesson/css-container-queries/" >EN · English</option>
+            <option value="/devcode/fr/lesson/css-container-queries/" >FR · Français</option>
+            <option value="/devcode/ar/lesson/css-container-queries/" selected>ع · العربية</option>
           </select>
           <button class="icon-button" type="button" data-theme-toggle aria-label="تغيير المظهر" title="تغيير المظهر">◐</button>
           <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="افتح قائمة التنقل" aria-expanded="false">☰</button>
         </div>
       </div>
       <div class="mobile-nav" data-mobile-nav hidden>
-        <form class="mobile-search" action="/ar/search/" method="get" role="search">
+        <form class="mobile-search" action="/devcode/ar/search/" method="get" role="search">
           <label class="visually-hidden" for="mobile-search">ابحث في الدروس…</label>
           <input id="mobile-search" type="search" name="q" placeholder="ابحث في الدروس…" data-global-search>
           <button type="submit">ابحث في الدروس…</button>
         </form>
         <nav aria-label="التنقل الرئيسي">
-          <a href="/ar/">الرئيسية</a>
-          <a href="/ar/learn/">الدروس</a>
-          <a href="/ar/paths/">مسارات التعلم</a>
-          <a href="/ar/projects/">المشاريع</a>
-          <a href="/ar/docs/">مركز المساعدة</a>
+          <a href="/devcode/ar/">الرئيسية</a>
+          <a href="/devcode/ar/learn/">الدروس</a>
+          <a href="/devcode/ar/paths/">مسارات التعلم</a>
+          <a href="/devcode/ar/projects/">المشاريع</a>
+          <a href="/devcode/ar/docs/">مركز المساعدة</a>
         </nav>
       </div>
     </header>
     <main id="main" class="main-content">
 <div class="page-width page-section lesson-page">
   <nav class="breadcrumbs" aria-label="التنقل الرئيسي">
-    <a href="/ar/learn/">الدروس</a><span aria-hidden="true">/</span>
+    <a href="/devcode/ar/learn/">الدروس</a><span aria-hidden="true">/</span>
     <span>CSS</span><span aria-hidden="true">/</span>
     <span aria-current="page">دع العنصر يستجيب لحاويته</span>
   </nav>
@@ -97,7 +97,7 @@
         <div class="section-heading compact"><h2>مثال برمجي</h2><span>مثال أصلي</span></div>
         <div class="code-box">
           <div class="code-title"><span>example.css</span>
-            <button class="copy-button" type="button" data-copy-code data-copied-label="تم النسخ">&lt;built-in method copy of dict object at 0x7c63b95cb3c0&gt;</button>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="تم النسخ">&lt;built-in method copy of dict object at 0x000001CCFAC87C40&gt;</button>
           </div>
           <pre dir="ltr"><code>.card-list { container-type: inline-size; }
 @container (min-<span class="syntax-keyword">width</span>: 32rem) {
@@ -124,12 +124,12 @@
       <section class="lesson-section">
         <h2>تابع التعلم</h2>
         <div class="related-grid">
-            <a class="related-card" href="/ar/lesson/css-selectors/">استهداف العناصر بمحددات CSS →</a>
-            <a class="related-card" href="/ar/lesson/box-model/">فهم نموذج الصندوق في CSS →</a>
+            <a class="related-card" href="/devcode/ar/lesson/css-selectors/">استهداف العناصر بمحددات CSS →</a>
+            <a class="related-card" href="/devcode/ar/lesson/box-model/">فهم نموذج الصندوق في CSS →</a>
         </div>
       </section>
       <nav class="lesson-pager" aria-label="التنقل الرئيسي">
-<a href="/ar/lesson/css-media-queries/"><span>الدرس السابق</span><strong>كيّف التخطيط باستخدام media query</strong></a><a class="pager-next" href="/ar/lesson/css-logical-properties/"><span>الدرس التالي</span><strong>استخدم الخصائص المنطقية لاتجاه الكتابة</strong></a>      </nav>
+<a href="/devcode/ar/lesson/css-media-queries/"><span>الدرس السابق</span><strong>كيّف التخطيط باستخدام media query</strong></a><a class="pager-next" href="/devcode/ar/lesson/css-logical-properties/"><span>الدرس التالي</span><strong>استخدم الخصائص المنطقية لاتجاه الكتابة</strong></a>      </nav>
     </article>
     <aside class="lesson-aside">
       <p class="eyebrow">في هذه الصفحة</p>
@@ -144,14 +144,14 @@
     </main>
     <footer class="site-footer">
       <div class="footer-inner">
-        <a class="brand" href="/ar/">
+        <a class="brand" href="/devcode/ar/">
           <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
           <span>dev/code<span class="brand-dot">.</span></span>
         </a>
         <nav aria-label="التنقل الرئيسي">
-          <a href="/ar/references/">المراجع</a>
-          <a href="/ar/about/">عن الموقع</a>
-          <a href="/ar/contact/">أرسل ملاحظاتك</a>
+          <a href="/devcode/ar/references/">المراجع</a>
+          <a href="/devcode/ar/about/">عن الموقع</a>
+          <a href="/devcode/ar/contact/">أرسل ملاحظاتك</a>
         </nav>
         <span class="footer-note">يبقى تقدمك ومفضلاتك في هذا المتصفح.</span>
       </div>

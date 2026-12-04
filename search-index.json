@@ -11,7 +11,7 @@
         "document structure",
         "metadata"
       ],
-      "url": "/lesson/html-document/"
+      "url": "/devcode/lesson/html-document/"
     },
     {
       "slug": "semantic-landmarks",
@@ -24,7 +24,7 @@
         "semantics",
         "accessibility"
       ],
-      "url": "/lesson/semantic-landmarks/"
+      "url": "/devcode/lesson/semantic-landmarks/"
     },
     {
       "slug": "accessible-links",
@@ -37,7 +37,7 @@
         "accessibility",
         "links"
       ],
-      "url": "/lesson/accessible-links/"
+      "url": "/devcode/lesson/accessible-links/"
     },
     {
       "slug": "forms-labels",
@@ -50,7 +50,7 @@
         "forms",
         "accessibility"
       ],
-      "url": "/lesson/forms-labels/"
+      "url": "/devcode/lesson/forms-labels/"
     },
     {
       "slug": "html-heading-hierarchy",
@@ -63,7 +63,7 @@
         "HTML",
         "Keep headings"
       ],
-      "url": "/lesson/html-heading-hierarchy/"
+      "url": "/devcode/lesson/html-heading-hierarchy/"
     },
     {
       "slug": "html-lists",
@@ -76,7 +76,7 @@
         "HTML",
         "Choose the"
       ],
-      "url": "/lesson/html-lists/"
+      "url": "/devcode/lesson/html-lists/"
     },
     {
       "slug": "html-images-alt",
@@ -89,7 +89,7 @@
         "HTML",
         "Write useful"
       ],
-      "url": "/lesson/html-images-alt/"
+      "url": "/devcode/lesson/html-images-alt/"
     },
     {
       "slug": "html-figure-caption",
@@ -102,7 +102,7 @@
         "HTML",
         "Pair figure"
       ],
-      "url": "/lesson/html-figure-caption/"
+      "url": "/devcode/lesson/html-figure-caption/"
     },
     {
       "slug": "html-time-element",
@@ -115,7 +115,7 @@
         "HTML",
         "Give dates"
       ],
-      "url": "/lesson/html-time-element/"
+      "url": "/devcode/lesson/html-time-element/"
     },
     {
       "slug": "html-details-summary",
@@ -128,7 +128,7 @@
         "HTML",
         "Add native"
       ],
-      "url": "/lesson/html-details-summary/"
+      "url": "/devcode/lesson/html-details-summary/"
     },
     {
       "slug": "html-data-tables",
@@ -141,7 +141,7 @@
         "HTML",
         "Represent tabular"
       ],
-      "url": "/lesson/html-data-tables/"
+      "url": "/devcode/lesson/html-data-tables/"
     },
     {
       "slug": "html-table-headers",
@@ -154,7 +154,7 @@
         "HTML",
         "Connect table"
       ],
-      "url": "/lesson/html-table-headers/"
+      "url": "/devcode/lesson/html-table-headers/"
     },
     {
       "slug": "html-fieldset-legend",
@@ -167,7 +167,7 @@
         "HTML",
         "Group related"
       ],
-      "url": "/lesson/html-fieldset-legend/"
+      "url": "/devcode/lesson/html-fieldset-legend/"
     },
     {
       "slug": "html-select-options",
@@ -180,7 +180,7 @@
         "HTML",
         "Offer labelled"
       ],
-      "url": "/lesson/html-select-options/"
+      "url": "/devcode/lesson/html-select-options/"
     },
     {
       "slug": "html-textarea",
@@ -193,7 +193,7 @@
         "HTML",
         "Collect longer"
       ],
-      "url": "/lesson/html-textarea/"
+      "url": "/devcode/lesson/html-textarea/"
     },
     {
       "slug": "html-button-types",
@@ -206,7 +206,7 @@
         "HTML",
         "Choose the"
       ],
-      "url": "/lesson/html-button-types/"
+      "url": "/devcode/lesson/html-button-types/"
     },
     {
       "slug": "html-input-types",
@@ -219,7 +219,7 @@
         "HTML",
         "Match input"
       ],
-      "url": "/lesson/html-input-types/"
+      "url": "/devcode/lesson/html-input-types/"
     },
     {
       "slug": "html-form-validation",
@@ -232,7 +232,7 @@
         "HTML",
         "Use built-in"
       ],
-      "url": "/lesson/html-form-validation/"
+      "url": "/devcode/lesson/html-form-validation/"
     },
     {
       "slug": "html-meta-description",
@@ -245,7 +245,7 @@
         "HTML",
         "Summarize page"
       ],
-      "url": "/lesson/html-meta-description/"
+      "url": "/devcode/lesson/html-meta-description/"
     },
     {
       "slug": "html-language-attributes",
@@ -258,7 +258,7 @@
         "HTML",
         "Declare language"
       ],
-      "url": "/lesson/html-language-attributes/"
+      "url": "/devcode/lesson/html-language-attributes/"
     },
     {
       "slug": "html-data-attributes",
@@ -271,7 +271,7 @@
         "HTML",
         "Store small"
       ],
-      "url": "/lesson/html-data-attributes/"
+      "url": "/devcode/lesson/html-data-attributes/"
     },
     {
       "slug": "html-native-dialog",
@@ -284,7 +284,7 @@
         "HTML",
         "Open native"
       ],
-      "url": "/lesson/html-native-dialog/"
+      "url": "/devcode/lesson/html-native-dialog/"
     },
     {
       "slug": "html-template-element",
@@ -297,7 +297,7 @@
         "HTML",
         "Keep reusable"
       ],
-      "url": "/lesson/html-template-element/"
+      "url": "/devcode/lesson/html-template-element/"
     },
     {
       "slug": "html-picture-sources",
@@ -310,7 +310,7 @@
         "HTML",
         "Offer responsive"
       ],
-      "url": "/lesson/html-picture-sources/"
+      "url": "/devcode/lesson/html-picture-sources/"
     },
     {
       "slug": "html-audio-video",
@@ -323,7 +323,7 @@
         "HTML",
         "Provide accessible"
       ],
-      "url": "/lesson/html-audio-video/"
+      "url": "/devcode/lesson/html-audio-video/"
     },
     {
       "slug": "css-selectors",
@@ -336,7 +336,7 @@
         "selectors",
         "styling"
       ],
-      "url": "/lesson/css-selectors/"
+      "url": "/devcode/lesson/css-selectors/"
     },
     {
       "slug": "box-model",
@@ -349,7 +349,7 @@
         "layout",
         "spacing"
       ],
-      "url": "/lesson/box-model/"
+      "url": "/devcode/lesson/box-model/"
     },
     {
       "slug": "flexbox-alignment",
@@ -362,7 +362,7 @@
         "layout",
         "flexbox"
       ],
-      "url": "/lesson/flexbox-alignment/"
+      "url": "/devcode/lesson/flexbox-alignment/"
     },
     {
       "slug": "responsive-layout",
@@ -375,7 +375,7 @@
         "responsive",
         "grid"
       ],
-      "url": "/lesson/responsive-layout/"
+      "url": "/devcode/lesson/responsive-layout/"
     },
     {
       "slug": "css-cascade-order",
@@ -388,7 +388,7 @@
         "CSS",
         "Understand the"
       ],
-      "url": "/lesson/css-cascade-order/"
+      "url": "/devcode/lesson/css-cascade-order/"
     },
     {
       "slug": "css-specificity",
@@ -401,7 +401,7 @@
         "CSS",
         "Compare selector"
       ],
-      "url": "/lesson/css-specificity/"
+      "url": "/devcode/lesson/css-specificity/"
     },
     {
       "slug": "css-inheritance",
@@ -414,7 +414,7 @@
         "CSS",
         "Use inheritance"
       ],
-      "url": "/lesson/css-inheritance/"
+      "url": "/devcode/lesson/css-inheritance/"
     },
     {
       "slug": "css-custom-properties",
@@ -427,7 +427,7 @@
         "CSS",
         "Share values"
       ],
-      "url": "/lesson/css-custom-properties/"
+      "url": "/devcode/lesson/css-custom-properties/"
     },
     {
       "slug": "css-relative-units",
@@ -440,7 +440,7 @@
         "CSS",
         "Choose unit"
       ],
-      "url": "/lesson/css-relative-units/"
+      "url": "/devcode/lesson/css-relative-units/"
     },
     {
       "slug": "css-display-modes",
@@ -453,7 +453,7 @@
         "CSS",
         "Compare block"
       ],
-      "url": "/lesson/css-display-modes/"
+      "url": "/devcode/lesson/css-display-modes/"
     },
     {
       "slug": "css-grid-columns",
@@ -466,7 +466,7 @@
         "CSS",
         "Create responsive"
       ],
-      "url": "/lesson/css-grid-columns/"
+      "url": "/devcode/lesson/css-grid-columns/"
     },
     {
       "slug": "css-grid-placement",
@@ -479,7 +479,7 @@
         "CSS",
         "Place item"
       ],
-      "url": "/lesson/css-grid-placement/"
+      "url": "/devcode/lesson/css-grid-placement/"
     },
     {
       "slug": "css-positioning",
@@ -492,7 +492,7 @@
         "CSS",
         "Position small"
       ],
-      "url": "/lesson/css-positioning/"
+      "url": "/devcode/lesson/css-positioning/"
     },
     {
       "slug": "css-sticky",
@@ -505,7 +505,7 @@
         "CSS",
         "Keep section"
       ],
-      "url": "/lesson/css-sticky/"
+      "url": "/devcode/lesson/css-sticky/"
     },
     {
       "slug": "css-overflow",
@@ -518,7 +518,7 @@
         "CSS",
         "Handle content"
       ],
-      "url": "/lesson/css-overflow/"
+      "url": "/devcode/lesson/css-overflow/"
     },
     {
       "slug": "css-text-measure",
@@ -531,7 +531,7 @@
         "CSS",
         "Keep paragraphs"
       ],
-      "url": "/lesson/css-text-measure/"
+      "url": "/devcode/lesson/css-text-measure/"
     },
     {
       "slug": "css-fluid-type",
@@ -544,7 +544,7 @@
         "CSS",
         "Scale heading"
       ],
-      "url": "/lesson/css-fluid-type/"
+      "url": "/devcode/lesson/css-fluid-type/"
     },
     {
       "slug": "css-focus-visible",
@@ -557,7 +557,7 @@
         "CSS",
         "Make keyboard"
       ],
-      "url": "/lesson/css-focus-visible/"
+      "url": "/devcode/lesson/css-focus-visible/"
     },
     {
       "slug": "css-state-pseudo-classes",
@@ -570,7 +570,7 @@
         "CSS",
         "Style interactive"
       ],
-      "url": "/lesson/css-state-pseudo-classes/"
+      "url": "/devcode/lesson/css-state-pseudo-classes/"
     },
     {
       "slug": "css-transitions",
@@ -583,7 +583,7 @@
         "CSS",
         "Animate small"
       ],
-      "url": "/lesson/css-transitions/"
+      "url": "/devcode/lesson/css-transitions/"
     },
     {
       "slug": "css-reduced-motion",
@@ -596,7 +596,7 @@
         "CSS",
         "Respect reduced-motion"
       ],
-      "url": "/lesson/css-reduced-motion/"
+      "url": "/devcode/lesson/css-reduced-motion/"
     },
     {
       "slug": "css-media-queries",
@@ -609,7 +609,7 @@
         "CSS",
         "Adapt layout"
       ],
-      "url": "/lesson/css-media-queries/"
+      "url": "/devcode/lesson/css-media-queries/"
     },
     {
       "slug": "css-container-queries",
@@ -622,7 +622,7 @@
         "CSS",
         "Let component"
       ],
-      "url": "/lesson/css-container-queries/"
+      "url": "/devcode/lesson/css-container-queries/"
     },
     {
       "slug": "css-logical-properties",
@@ -635,7 +635,7 @@
         "CSS",
         "Use logical"
       ],
-      "url": "/lesson/css-logical-properties/"
+      "url": "/devcode/lesson/css-logical-properties/"
     },
     {
       "slug": "css-color-scheme",
@@ -648,7 +648,7 @@
         "CSS",
         "Support the"
       ],
-      "url": "/lesson/css-color-scheme/"
+      "url": "/devcode/lesson/css-color-scheme/"
     },
     {
       "slug": "js-variables",
@@ -661,7 +661,7 @@
         "variables",
         "syntax"
       ],
-      "url": "/lesson/js-variables/"
+      "url": "/devcode/lesson/js-variables/"
     },
     {
       "slug": "js-functions",
@@ -674,7 +674,7 @@
         "functions",
         "reusability"
       ],
-      "url": "/lesson/js-functions/"
+      "url": "/devcode/lesson/js-functions/"
     },
     {
       "slug": "js-array-map",
@@ -687,7 +687,7 @@
         "arrays",
         "data transformation"
       ],
-      "url": "/lesson/js-array-map/"
+      "url": "/devcode/lesson/js-array-map/"
     },
     {
       "slug": "js-dom-events",
@@ -700,7 +700,7 @@
         "events",
         "DOM"
       ],
-      "url": "/lesson/js-dom-events/"
+      "url": "/devcode/lesson/js-dom-events/"
     },
     {
       "slug": "js-strings",
@@ -713,7 +713,7 @@
         "JavaScript",
         "Work with"
       ],
-      "url": "/lesson/js-strings/"
+      "url": "/devcode/lesson/js-strings/"
     },
     {
       "slug": "js-template-literals",
@@ -726,7 +726,7 @@
         "JavaScript",
         "Build readable"
       ],
-      "url": "/lesson/js-template-literals/"
+      "url": "/devcode/lesson/js-template-literals/"
     },
     {
       "slug": "js-conditionals",
@@ -739,7 +739,7 @@
         "JavaScript",
         "Choose result"
       ],
-      "url": "/lesson/js-conditionals/"
+      "url": "/devcode/lesson/js-conditionals/"
     },
     {
       "slug": "js-comparisons",
@@ -752,7 +752,7 @@
         "JavaScript",
         "Compare values"
       ],
-      "url": "/lesson/js-comparisons/"
+      "url": "/devcode/lesson/js-comparisons/"
     },
     {
       "slug": "js-boolean-logic",
@@ -765,7 +765,7 @@
         "JavaScript",
         "Combine conditions"
       ],
-      "url": "/lesson/js-boolean-logic/"
+      "url": "/devcode/lesson/js-boolean-logic/"
     },
     {
       "slug": "js-array-filter",
@@ -778,7 +778,7 @@
         "JavaScript",
         "Keep matching"
       ],
-      "url": "/lesson/js-array-filter/"
+      "url": "/devcode/lesson/js-array-filter/"
     },
     {
       "slug": "js-array-find",
@@ -791,7 +791,7 @@
         "JavaScript",
         "Find the"
       ],
-      "url": "/lesson/js-array-find/"
+      "url": "/devcode/lesson/js-array-find/"
     },
     {
       "slug": "js-array-reduce",
@@ -804,7 +804,7 @@
         "JavaScript",
         "Summarize list"
       ],
-      "url": "/lesson/js-array-reduce/"
+      "url": "/devcode/lesson/js-array-reduce/"
     },
     {
       "slug": "js-objects",
@@ -817,7 +817,7 @@
         "JavaScript",
         "Group related"
       ],
-      "url": "/lesson/js-objects/"
+      "url": "/devcode/lesson/js-objects/"
     },
     {
       "slug": "js-destructuring",
@@ -830,7 +830,7 @@
         "JavaScript",
         "Pick object"
       ],
-      "url": "/lesson/js-destructuring/"
+      "url": "/devcode/lesson/js-destructuring/"
     },
     {
       "slug": "js-default-parameters",
@@ -843,7 +843,7 @@
         "JavaScript",
         "Set useful"
       ],
-      "url": "/lesson/js-default-parameters/"
+      "url": "/devcode/lesson/js-default-parameters/"
     },
     {
       "slug": "js-loops",
@@ -856,7 +856,7 @@
         "JavaScript",
         "Repeat task"
       ],
-      "url": "/lesson/js-loops/"
+      "url": "/devcode/lesson/js-loops/"
     },
     {
       "slug": "js-for-of",
@@ -869,7 +869,7 @@
         "JavaScript",
         "Read each"
       ],
-      "url": "/lesson/js-for-of/"
+      "url": "/devcode/lesson/js-for-of/"
     },
     {
       "slug": "js-scope-closures",
@@ -882,7 +882,7 @@
         "JavaScript",
         "Keep private"
       ],
-      "url": "/lesson/js-scope-closures/"
+      "url": "/devcode/lesson/js-scope-closures/"
     },
     {
       "slug": "js-error-handling",
@@ -895,7 +895,7 @@
         "JavaScript",
         "Handle failure"
       ],
-      "url": "/lesson/js-error-handling/"
+      "url": "/devcode/lesson/js-error-handling/"
     },
     {
       "slug": "js-json",
@@ -908,7 +908,7 @@
         "JavaScript",
         "Convert data"
       ],
-      "url": "/lesson/js-json/"
+      "url": "/devcode/lesson/js-json/"
     },
     {
       "slug": "js-local-storage",
@@ -921,7 +921,7 @@
         "JavaScript",
         "Persist small"
       ],
-      "url": "/lesson/js-local-storage/"
+      "url": "/devcode/lesson/js-local-storage/"
     },
     {
       "slug": "js-dom-query",
@@ -934,7 +934,7 @@
         "JavaScript",
         "Select elements"
       ],
-      "url": "/lesson/js-dom-query/"
+      "url": "/devcode/lesson/js-dom-query/"
     },
     {
       "slug": "js-dom-create",
@@ -947,7 +947,7 @@
         "JavaScript",
         "Create DOM"
       ],
-      "url": "/lesson/js-dom-create/"
+      "url": "/devcode/lesson/js-dom-create/"
     },
     {
       "slug": "js-event-delegation",
@@ -960,7 +960,7 @@
         "JavaScript",
         "Handle repeated"
       ],
-      "url": "/lesson/js-event-delegation/"
+      "url": "/devcode/lesson/js-event-delegation/"
     },
     {
       "slug": "js-form-submit",
@@ -973,7 +973,7 @@
         "JavaScript",
         "Read form"
       ],
-      "url": "/lesson/js-form-submit/"
+      "url": "/devcode/lesson/js-form-submit/"
     },
     {
       "slug": "js-fetch-basics",
@@ -986,7 +986,7 @@
         "JavaScript",
         "Check fetch"
       ],
-      "url": "/lesson/js-fetch-basics/"
+      "url": "/devcode/lesson/js-fetch-basics/"
     },
     {
       "slug": "js-async-await",
@@ -999,7 +999,7 @@
         "JavaScript",
         "Read asynchronous"
       ],
-      "url": "/lesson/js-async-await/"
+      "url": "/devcode/lesson/js-async-await/"
     },
     {
       "slug": "js-promises-all",
@@ -1012,7 +1012,7 @@
         "JavaScript",
         "Wait for"
       ],
-      "url": "/lesson/js-promises-all/"
+      "url": "/devcode/lesson/js-promises-all/"
     },
     {
       "slug": "js-modules",
@@ -1025,7 +1025,7 @@
         "JavaScript",
         "Split code"
       ],
-      "url": "/lesson/js-modules/"
+      "url": "/devcode/lesson/js-modules/"
     },
     {
       "slug": "js-debounce",
@@ -1038,7 +1038,7 @@
         "JavaScript",
         "Debounce fast"
       ],
-      "url": "/lesson/js-debounce/"
+      "url": "/devcode/lesson/js-debounce/"
     },
     {
       "slug": "svg-viewbox",
@@ -1051,7 +1051,7 @@
         "SVG",
         "vector graphics"
       ],
-      "url": "/lesson/svg-viewbox/"
+      "url": "/devcode/lesson/svg-viewbox/"
     },
     {
       "slug": "svg-path-basics",
@@ -1064,7 +1064,7 @@
         "SVG",
         "paths"
       ],
-      "url": "/lesson/svg-path-basics/"
+      "url": "/devcode/lesson/svg-path-basics/"
     },
     {
       "slug": "svg-circle-rectangle",
@@ -1077,7 +1077,7 @@
         "SVG",
         "Draw basic"
       ],
-      "url": "/lesson/svg-circle-rectangle/"
+      "url": "/devcode/lesson/svg-circle-rectangle/"
     },
     {
       "slug": "svg-lines-polylines",
@@ -1090,7 +1090,7 @@
         "SVG",
         "Connect points"
       ],
-      "url": "/lesson/svg-lines-polylines/"
+      "url": "/devcode/lesson/svg-lines-polylines/"
     },
     {
       "slug": "svg-fill-stroke",
@@ -1103,7 +1103,7 @@
         "SVG",
         "Separate SVG"
       ],
-      "url": "/lesson/svg-fill-stroke/"
+      "url": "/devcode/lesson/svg-fill-stroke/"
     },
     {
       "slug": "svg-groups",
@@ -1116,7 +1116,7 @@
         "SVG",
         "Organize related"
       ],
-      "url": "/lesson/svg-groups/"
+      "url": "/devcode/lesson/svg-groups/"
     },
     {
       "slug": "svg-aspect-ratio",
@@ -1129,7 +1129,7 @@
         "SVG",
         "Preserve SVG"
       ],
-      "url": "/lesson/svg-aspect-ratio/"
+      "url": "/devcode/lesson/svg-aspect-ratio/"
     },
     {
       "slug": "svg-accessible-name",
@@ -1142,7 +1142,7 @@
         "SVG",
         "Give meaningful"
       ],
-      "url": "/lesson/svg-accessible-name/"
+      "url": "/devcode/lesson/svg-accessible-name/"
     },
     {
       "slug": "svg-gradients",
@@ -1155,7 +1155,7 @@
         "SVG",
         "Define and"
       ],
-      "url": "/lesson/svg-gradients/"
+      "url": "/devcode/lesson/svg-gradients/"
     },
     {
       "slug": "svg-symbol-use",
@@ -1168,7 +1168,7 @@
         "SVG",
         "Reuse graphic"
       ],
-      "url": "/lesson/svg-symbol-use/"
+      "url": "/devcode/lesson/svg-symbol-use/"
     },
     {
       "slug": "web-http-request",
@@ -1181,7 +1181,7 @@
         "HTTP",
         "browser"
       ],
-      "url": "/lesson/web-http-request/"
+      "url": "/devcode/lesson/web-http-request/"
     },
     {
       "slug": "web-accessibility-start",
@@ -1194,7 +1194,7 @@
         "accessibility",
         "keyboard"
       ],
-      "url": "/lesson/web-accessibility-start/"
+      "url": "/devcode/lesson/web-accessibility-start/"
     },
     {
       "slug": "web-url-parts",
@@ -1207,7 +1207,7 @@
         "Web Fundamentals",
         "Read the"
       ],
-      "url": "/lesson/web-url-parts/"
+      "url": "/devcode/lesson/web-url-parts/"
     },
     {
       "slug": "web-http-methods",
@@ -1220,7 +1220,7 @@
         "Web Fundamentals",
         "Match common"
       ],
-      "url": "/lesson/web-http-methods/"
+      "url": "/devcode/lesson/web-http-methods/"
     },
     {
       "slug": "web-status-codes",
@@ -1233,7 +1233,7 @@
         "Web Fundamentals",
         "Interpret common"
       ],
-      "url": "/lesson/web-status-codes/"
+      "url": "/devcode/lesson/web-status-codes/"
     },
     {
       "slug": "web-request-headers",
@@ -1246,7 +1246,7 @@
         "Web Fundamentals",
         "Use headers"
       ],
-      "url": "/lesson/web-request-headers/"
+      "url": "/devcode/lesson/web-request-headers/"
     },
     {
       "slug": "web-same-origin",
@@ -1259,7 +1259,7 @@
         "Web Fundamentals",
         "Understand the"
       ],
-      "url": "/lesson/web-same-origin/"
+      "url": "/devcode/lesson/web-same-origin/"
     },
     {
       "slug": "web-cache-control",
@@ -1272,7 +1272,7 @@
         "Web Fundamentals",
         "Recognize when"
       ],
-      "url": "/lesson/web-cache-control/"
+      "url": "/devcode/lesson/web-cache-control/"
     },
     {
       "slug": "web-rendering-steps",
@@ -1285,7 +1285,7 @@
         "Web Fundamentals",
         "Trace how"
       ],
-      "url": "/lesson/web-rendering-steps/"
+      "url": "/devcode/lesson/web-rendering-steps/"
     },
     {
       "slug": "web-progressive-enhancement",
@@ -1298,7 +1298,7 @@
         "Web Fundamentals",
         "Start with"
       ],
-      "url": "/lesson/web-progressive-enhancement/"
+      "url": "/devcode/lesson/web-progressive-enhancement/"
     }
   ],
   "fr": [
@@ -1313,7 +1313,7 @@
         "structure du document",
         "métadonnées"
       ],
-      "url": "/fr/lesson/html-document/"
+      "url": "/devcode/fr/lesson/html-document/"
     },
     {
       "slug": "semantic-landmarks",
@@ -1326,7 +1326,7 @@
         "sémantique",
         "accessibilité"
       ],
-      "url": "/fr/lesson/semantic-landmarks/"
+      "url": "/devcode/fr/lesson/semantic-landmarks/"
     },
     {
       "slug": "accessible-links",
@@ -1339,7 +1339,7 @@
         "accessibilité",
         "liens"
       ],
-      "url": "/fr/lesson/accessible-links/"
+      "url": "/devcode/fr/lesson/accessible-links/"
     },
     {
       "slug": "forms-labels",
@@ -1352,7 +1352,7 @@
         "formulaires",
         "accessibilité"
       ],
-      "url": "/fr/lesson/forms-labels/"
+      "url": "/devcode/fr/lesson/forms-labels/"
     },
     {
       "slug": "html-heading-hierarchy",
@@ -1365,7 +1365,7 @@
         "HTML",
         "Garder les"
       ],
-      "url": "/fr/lesson/html-heading-hierarchy/"
+      "url": "/devcode/fr/lesson/html-heading-hierarchy/"
     },
     {
       "slug": "html-lists",
@@ -1378,7 +1378,7 @@
         "HTML",
         "Choisir bon"
       ],
-      "url": "/fr/lesson/html-lists/"
+      "url": "/devcode/fr/lesson/html-lists/"
     },
     {
       "slug": "html-images-alt",
@@ -1391,7 +1391,7 @@
         "HTML",
         "Écrire texte"
       ],
-      "url": "/fr/lesson/html-images-alt/"
+      "url": "/devcode/fr/lesson/html-images-alt/"
     },
     {
       "slug": "html-figure-caption",
@@ -1404,7 +1404,7 @@
         "HTML",
         "Associer une"
       ],
-      "url": "/fr/lesson/html-figure-caption/"
+      "url": "/devcode/fr/lesson/html-figure-caption/"
     },
     {
       "slug": "html-time-element",
@@ -1417,7 +1417,7 @@
         "HTML",
         "Donner sens"
       ],
-      "url": "/fr/lesson/html-time-element/"
+      "url": "/devcode/fr/lesson/html-time-element/"
     },
     {
       "slug": "html-details-summary",
@@ -1430,7 +1430,7 @@
         "HTML",
         "Ajouter contrôle"
       ],
-      "url": "/fr/lesson/html-details-summary/"
+      "url": "/devcode/fr/lesson/html-details-summary/"
     },
     {
       "slug": "html-data-tables",
@@ -1443,7 +1443,7 @@
         "HTML",
         "Représenter des"
       ],
-      "url": "/fr/lesson/html-data-tables/"
+      "url": "/devcode/fr/lesson/html-data-tables/"
     },
     {
       "slug": "html-table-headers",
@@ -1456,7 +1456,7 @@
         "HTML",
         "Relier les"
       ],
-      "url": "/fr/lesson/html-table-headers/"
+      "url": "/devcode/fr/lesson/html-table-headers/"
     },
     {
       "slug": "html-fieldset-legend",
@@ -1469,7 +1469,7 @@
         "HTML",
         "Regrouper les"
       ],
-      "url": "/fr/lesson/html-fieldset-legend/"
+      "url": "/devcode/fr/lesson/html-fieldset-legend/"
     },
     {
       "slug": "html-select-options",
@@ -1482,7 +1482,7 @@
         "HTML",
         "Créer menu"
       ],
-      "url": "/fr/lesson/html-select-options/"
+      "url": "/devcode/fr/lesson/html-select-options/"
     },
     {
       "slug": "html-textarea",
@@ -1495,7 +1495,7 @@
         "HTML",
         "Recueillir texte"
       ],
-      "url": "/fr/lesson/html-textarea/"
+      "url": "/devcode/fr/lesson/html-textarea/"
     },
     {
       "slug": "html-button-types",
@@ -1508,7 +1508,7 @@
         "HTML",
         "Choisir bon"
       ],
-      "url": "/fr/lesson/html-button-types/"
+      "url": "/devcode/fr/lesson/html-button-types/"
     },
     {
       "slug": "html-input-types",
@@ -1521,7 +1521,7 @@
         "HTML",
         "Adapter type"
       ],
-      "url": "/fr/lesson/html-input-types/"
+      "url": "/devcode/fr/lesson/html-input-types/"
     },
     {
       "slug": "html-form-validation",
@@ -1534,7 +1534,7 @@
         "HTML",
         "Utiliser les"
       ],
-      "url": "/fr/lesson/html-form-validation/"
+      "url": "/devcode/fr/lesson/html-form-validation/"
     },
     {
       "slug": "html-meta-description",
@@ -1547,7 +1547,7 @@
         "HTML",
         "Résumer une"
       ],
-      "url": "/fr/lesson/html-meta-description/"
+      "url": "/devcode/fr/lesson/html-meta-description/"
     },
     {
       "slug": "html-language-attributes",
@@ -1560,7 +1560,7 @@
         "HTML",
         "Déclarer langue"
       ],
-      "url": "/fr/lesson/html-language-attributes/"
+      "url": "/devcode/fr/lesson/html-language-attributes/"
     },
     {
       "slug": "html-data-attributes",
@@ -1573,7 +1573,7 @@
         "HTML",
         "Stocker une"
       ],
-      "url": "/fr/lesson/html-data-attributes/"
+      "url": "/devcode/fr/lesson/html-data-attributes/"
     },
     {
       "slug": "html-native-dialog",
@@ -1586,7 +1586,7 @@
         "HTML",
         "Ouvrir une"
       ],
-      "url": "/fr/lesson/html-native-dialog/"
+      "url": "/devcode/fr/lesson/html-native-dialog/"
     },
     {
       "slug": "html-template-element",
@@ -1599,7 +1599,7 @@
         "HTML",
         "Garder balisage"
       ],
-      "url": "/fr/lesson/html-template-element/"
+      "url": "/devcode/fr/lesson/html-template-element/"
     },
     {
       "slug": "html-picture-sources",
@@ -1612,7 +1612,7 @@
         "HTML",
         "Proposer des"
       ],
-      "url": "/fr/lesson/html-picture-sources/"
+      "url": "/devcode/fr/lesson/html-picture-sources/"
     },
     {
       "slug": "html-audio-video",
@@ -1625,7 +1625,7 @@
         "HTML",
         "Proposer des"
       ],
-      "url": "/fr/lesson/html-audio-video/"
+      "url": "/devcode/fr/lesson/html-audio-video/"
     },
     {
       "slug": "css-selectors",
@@ -1638,7 +1638,7 @@
         "sélecteurs",
         "styles"
       ],
-      "url": "/fr/lesson/css-selectors/"
+      "url": "/devcode/fr/lesson/css-selectors/"
     },
     {
       "slug": "box-model",
@@ -1651,7 +1651,7 @@
         "mise en page",
         "espacement"
       ],
-      "url": "/fr/lesson/box-model/"
+      "url": "/devcode/fr/lesson/box-model/"
     },
     {
       "slug": "flexbox-alignment",
@@ -1664,7 +1664,7 @@
         "mise en page",
         "flexbox"
       ],
-      "url": "/fr/lesson/flexbox-alignment/"
+      "url": "/devcode/fr/lesson/flexbox-alignment/"
     },
     {
       "slug": "responsive-layout",
@@ -1677,7 +1677,7 @@
         "responsive",
         "grille"
       ],
-      "url": "/fr/lesson/responsive-layout/"
+      "url": "/devcode/fr/lesson/responsive-layout/"
     },
     {
       "slug": "css-cascade-order",
@@ -1690,7 +1690,7 @@
         "CSS",
         "Comprendre cascade"
       ],
-      "url": "/fr/lesson/css-cascade-order/"
+      "url": "/devcode/fr/lesson/css-cascade-order/"
     },
     {
       "slug": "css-specificity",
@@ -1703,7 +1703,7 @@
         "CSS",
         "Comparer spécificité"
       ],
-      "url": "/fr/lesson/css-specificity/"
+      "url": "/devcode/fr/lesson/css-specificity/"
     },
     {
       "slug": "css-inheritance",
@@ -1716,7 +1716,7 @@
         "CSS",
         "Utiliser héritage"
       ],
-      "url": "/fr/lesson/css-inheritance/"
+      "url": "/devcode/fr/lesson/css-inheritance/"
     },
     {
       "slug": "css-custom-properties",
@@ -1729,7 +1729,7 @@
         "CSS",
         "Partager des"
       ],
-      "url": "/fr/lesson/css-custom-properties/"
+      "url": "/devcode/fr/lesson/css-custom-properties/"
     },
     {
       "slug": "css-relative-units",
@@ -1742,7 +1742,7 @@
         "CSS",
         "Choisir une"
       ],
-      "url": "/fr/lesson/css-relative-units/"
+      "url": "/devcode/fr/lesson/css-relative-units/"
     },
     {
       "slug": "css-display-modes",
@@ -1755,7 +1755,7 @@
         "CSS",
         "Comparer block"
       ],
-      "url": "/fr/lesson/css-display-modes/"
+      "url": "/devcode/fr/lesson/css-display-modes/"
     },
     {
       "slug": "css-grid-columns",
@@ -1768,7 +1768,7 @@
         "CSS",
         "Créer une"
       ],
-      "url": "/fr/lesson/css-grid-columns/"
+      "url": "/devcode/fr/lesson/css-grid-columns/"
     },
     {
       "slug": "css-grid-placement",
@@ -1781,7 +1781,7 @@
         "CSS",
         "Étendre élément"
       ],
-      "url": "/fr/lesson/css-grid-placement/"
+      "url": "/devcode/fr/lesson/css-grid-placement/"
     },
     {
       "slug": "css-positioning",
@@ -1794,7 +1794,7 @@
         "CSS",
         "Positionner badge"
       ],
-      "url": "/fr/lesson/css-positioning/"
+      "url": "/devcode/fr/lesson/css-positioning/"
     },
     {
       "slug": "css-sticky",
@@ -1807,7 +1807,7 @@
         "CSS",
         "Garder titre"
       ],
-      "url": "/fr/lesson/css-sticky/"
+      "url": "/devcode/fr/lesson/css-sticky/"
     },
     {
       "slug": "css-overflow",
@@ -1820,7 +1820,7 @@
         "CSS",
         "Gérer contenu"
       ],
-      "url": "/fr/lesson/css-overflow/"
+      "url": "/devcode/fr/lesson/css-overflow/"
     },
     {
       "slug": "css-text-measure",
@@ -1833,7 +1833,7 @@
         "CSS",
         "Garder les"
       ],
-      "url": "/fr/lesson/css-text-measure/"
+      "url": "/devcode/fr/lesson/css-text-measure/"
     },
     {
       "slug": "css-fluid-type",
@@ -1846,7 +1846,7 @@
         "CSS",
         "Faire évoluer"
       ],
-      "url": "/fr/lesson/css-fluid-type/"
+      "url": "/devcode/fr/lesson/css-fluid-type/"
     },
     {
       "slug": "css-focus-visible",
@@ -1859,7 +1859,7 @@
         "CSS",
         "Rendre focus"
       ],
-      "url": "/fr/lesson/css-focus-visible/"
+      "url": "/devcode/fr/lesson/css-focus-visible/"
     },
     {
       "slug": "css-state-pseudo-classes",
@@ -1872,7 +1872,7 @@
         "CSS",
         "Styliser les"
       ],
-      "url": "/fr/lesson/css-state-pseudo-classes/"
+      "url": "/devcode/fr/lesson/css-state-pseudo-classes/"
     },
     {
       "slug": "css-transitions",
@@ -1885,7 +1885,7 @@
         "CSS",
         "Animer petit"
       ],
-      "url": "/fr/lesson/css-transitions/"
+      "url": "/devcode/fr/lesson/css-transitions/"
     },
     {
       "slug": "css-reduced-motion",
@@ -1898,7 +1898,7 @@
         "CSS",
         "Respecter les"
       ],
-      "url": "/fr/lesson/css-reduced-motion/"
+      "url": "/devcode/fr/lesson/css-reduced-motion/"
     },
     {
       "slug": "css-media-queries",
@@ -1911,7 +1911,7 @@
         "CSS",
         "Adapter mise"
       ],
-      "url": "/fr/lesson/css-media-queries/"
+      "url": "/devcode/fr/lesson/css-media-queries/"
     },
     {
       "slug": "css-container-queries",
@@ -1924,7 +1924,7 @@
         "CSS",
         "Faire réagir"
       ],
-      "url": "/fr/lesson/css-container-queries/"
+      "url": "/devcode/fr/lesson/css-container-queries/"
     },
     {
       "slug": "css-logical-properties",
@@ -1937,7 +1937,7 @@
         "CSS",
         "Utiliser les"
       ],
-      "url": "/fr/lesson/css-logical-properties/"
+      "url": "/devcode/fr/lesson/css-logical-properties/"
     },
     {
       "slug": "css-color-scheme",
@@ -1950,7 +1950,7 @@
         "CSS",
         "Prendre charge"
       ],
-      "url": "/fr/lesson/css-color-scheme/"
+      "url": "/devcode/fr/lesson/css-color-scheme/"
     },
     {
       "slug": "js-variables",
@@ -1963,7 +1963,7 @@
         "variables",
         "syntaxe"
       ],
-      "url": "/fr/lesson/js-variables/"
+      "url": "/devcode/fr/lesson/js-variables/"
     },
     {
       "slug": "js-functions",
@@ -1976,7 +1976,7 @@
         "fonctions",
         "réutilisation"
       ],
-      "url": "/fr/lesson/js-functions/"
+      "url": "/devcode/fr/lesson/js-functions/"
     },
     {
       "slug": "js-array-map",
@@ -1989,7 +1989,7 @@
         "tableaux",
         "transformation"
       ],
-      "url": "/fr/lesson/js-array-map/"
+      "url": "/devcode/fr/lesson/js-array-map/"
     },
     {
       "slug": "js-dom-events",
@@ -2002,7 +2002,7 @@
         "événements",
         "DOM"
       ],
-      "url": "/fr/lesson/js-dom-events/"
+      "url": "/devcode/fr/lesson/js-dom-events/"
     },
     {
       "slug": "js-strings",
@@ -2015,7 +2015,7 @@
         "JavaScript",
         "Utiliser des"
       ],
-      "url": "/fr/lesson/js-strings/"
+      "url": "/devcode/fr/lesson/js-strings/"
     },
     {
       "slug": "js-template-literals",
@@ -2028,7 +2028,7 @@
         "JavaScript",
         "Créer des"
       ],
-      "url": "/fr/lesson/js-template-literals/"
+      "url": "/devcode/fr/lesson/js-template-literals/"
     },
     {
       "slug": "js-conditionals",
@@ -2041,7 +2041,7 @@
         "JavaScript",
         "Choisir résultat"
       ],
-      "url": "/fr/lesson/js-conditionals/"
+      "url": "/devcode/fr/lesson/js-conditionals/"
     },
     {
       "slug": "js-comparisons",
@@ -2054,7 +2054,7 @@
         "JavaScript",
         "Comparer des"
       ],
-      "url": "/fr/lesson/js-comparisons/"
+      "url": "/devcode/fr/lesson/js-comparisons/"
     },
     {
       "slug": "js-boolean-logic",
@@ -2067,7 +2067,7 @@
         "JavaScript",
         "Combiner des"
       ],
-      "url": "/fr/lesson/js-boolean-logic/"
+      "url": "/devcode/fr/lesson/js-boolean-logic/"
     },
     {
       "slug": "js-array-filter",
@@ -2080,7 +2080,7 @@
         "JavaScript",
         "Garder les"
       ],
-      "url": "/fr/lesson/js-array-filter/"
+      "url": "/devcode/fr/lesson/js-array-filter/"
     },
     {
       "slug": "js-array-find",
@@ -2093,7 +2093,7 @@
         "JavaScript",
         "Trouver premier"
       ],
-      "url": "/fr/lesson/js-array-find/"
+      "url": "/devcode/fr/lesson/js-array-find/"
     },
     {
       "slug": "js-array-reduce",
@@ -2106,7 +2106,7 @@
         "JavaScript",
         "Résumer une"
       ],
-      "url": "/fr/lesson/js-array-reduce/"
+      "url": "/devcode/fr/lesson/js-array-reduce/"
     },
     {
       "slug": "js-objects",
@@ -2119,7 +2119,7 @@
         "JavaScript",
         "Regrouper des"
       ],
-      "url": "/fr/lesson/js-objects/"
+      "url": "/devcode/fr/lesson/js-objects/"
     },
     {
       "slug": "js-destructuring",
@@ -2132,7 +2132,7 @@
         "JavaScript",
         "Extraire des"
       ],
-      "url": "/fr/lesson/js-destructuring/"
+      "url": "/devcode/fr/lesson/js-destructuring/"
     },
     {
       "slug": "js-default-parameters",
@@ -2145,7 +2145,7 @@
         "JavaScript",
         "Définir paramètre"
       ],
-      "url": "/fr/lesson/js-default-parameters/"
+      "url": "/devcode/fr/lesson/js-default-parameters/"
     },
     {
       "slug": "js-loops",
@@ -2158,7 +2158,7 @@
         "JavaScript",
         "Répéter une"
       ],
-      "url": "/fr/lesson/js-loops/"
+      "url": "/devcode/fr/lesson/js-loops/"
     },
     {
       "slug": "js-for-of",
@@ -2171,7 +2171,7 @@
         "JavaScript",
         "Parcourir chaque"
       ],
-      "url": "/fr/lesson/js-for-of/"
+      "url": "/devcode/fr/lesson/js-for-of/"
     },
     {
       "slug": "js-scope-closures",
@@ -2184,7 +2184,7 @@
         "JavaScript",
         "Garder état"
       ],
-      "url": "/fr/lesson/js-scope-closures/"
+      "url": "/devcode/fr/lesson/js-scope-closures/"
     },
     {
       "slug": "js-error-handling",
@@ -2197,7 +2197,7 @@
         "JavaScript",
         "Gérer échec"
       ],
-      "url": "/fr/lesson/js-error-handling/"
+      "url": "/devcode/fr/lesson/js-error-handling/"
     },
     {
       "slug": "js-json",
@@ -2210,7 +2210,7 @@
         "JavaScript",
         "Convertir les"
       ],
-      "url": "/fr/lesson/js-json/"
+      "url": "/devcode/fr/lesson/js-json/"
     },
     {
       "slug": "js-local-storage",
@@ -2223,7 +2223,7 @@
         "JavaScript",
         "Enregistrer une"
       ],
-      "url": "/fr/lesson/js-local-storage/"
+      "url": "/devcode/fr/lesson/js-local-storage/"
     },
     {
       "slug": "js-dom-query",
@@ -2236,7 +2236,7 @@
         "JavaScript",
         "Sélectionner des"
       ],
-      "url": "/fr/lesson/js-dom-query/"
+      "url": "/devcode/fr/lesson/js-dom-query/"
     },
     {
       "slug": "js-dom-create",
@@ -2249,7 +2249,7 @@
         "JavaScript",
         "Créer contenu"
       ],
-      "url": "/fr/lesson/js-dom-create/"
+      "url": "/devcode/fr/lesson/js-dom-create/"
     },
     {
       "slug": "js-event-delegation",
@@ -2262,7 +2262,7 @@
         "JavaScript",
         "Gérer des"
       ],
-      "url": "/fr/lesson/js-event-delegation/"
+      "url": "/devcode/fr/lesson/js-event-delegation/"
     },
     {
       "slug": "js-form-submit",
@@ -2275,7 +2275,7 @@
         "JavaScript",
         "Lire les"
       ],
-      "url": "/fr/lesson/js-form-submit/"
+      "url": "/devcode/fr/lesson/js-form-submit/"
     },
     {
       "slug": "js-fetch-basics",
@@ -2288,7 +2288,7 @@
         "JavaScript",
         "Vérifier réponse"
       ],
-      "url": "/fr/lesson/js-fetch-basics/"
+      "url": "/devcode/fr/lesson/js-fetch-basics/"
     },
     {
       "slug": "js-async-await",
@@ -2301,7 +2301,7 @@
         "JavaScript",
         "Lire code"
       ],
-      "url": "/fr/lesson/js-async-await/"
+      "url": "/devcode/fr/lesson/js-async-await/"
     },
     {
       "slug": "js-promises-all",
@@ -2314,7 +2314,7 @@
         "JavaScript",
         "Attendre ensemble"
       ],
-      "url": "/fr/lesson/js-promises-all/"
+      "url": "/devcode/fr/lesson/js-promises-all/"
     },
     {
       "slug": "js-modules",
@@ -2327,7 +2327,7 @@
         "JavaScript",
         "Séparer code"
       ],
-      "url": "/fr/lesson/js-modules/"
+      "url": "/devcode/fr/lesson/js-modules/"
     },
     {
       "slug": "js-debounce",
@@ -2340,7 +2340,7 @@
         "JavaScript",
         "Temporiser une"
       ],
-      "url": "/fr/lesson/js-debounce/"
+      "url": "/devcode/fr/lesson/js-debounce/"
     },
     {
       "slug": "svg-viewbox",
@@ -2353,7 +2353,7 @@
         "SVG",
         "graphisme vectoriel"
       ],
-      "url": "/fr/lesson/svg-viewbox/"
+      "url": "/devcode/fr/lesson/svg-viewbox/"
     },
     {
       "slug": "svg-path-basics",
@@ -2366,7 +2366,7 @@
         "SVG",
         "tracés"
       ],
-      "url": "/fr/lesson/svg-path-basics/"
+      "url": "/devcode/fr/lesson/svg-path-basics/"
     },
     {
       "slug": "svg-circle-rectangle",
@@ -2379,7 +2379,7 @@
         "SVG",
         "Dessiner des"
       ],
-      "url": "/fr/lesson/svg-circle-rectangle/"
+      "url": "/devcode/fr/lesson/svg-circle-rectangle/"
     },
     {
       "slug": "svg-lines-polylines",
@@ -2392,7 +2392,7 @@
         "SVG",
         "Relier des"
       ],
-      "url": "/fr/lesson/svg-lines-polylines/"
+      "url": "/devcode/fr/lesson/svg-lines-polylines/"
     },
     {
       "slug": "svg-fill-stroke",
@@ -2405,7 +2405,7 @@
         "SVG",
         "Séparer remplissage"
       ],
-      "url": "/fr/lesson/svg-fill-stroke/"
+      "url": "/devcode/fr/lesson/svg-fill-stroke/"
     },
     {
       "slug": "svg-groups",
@@ -2418,7 +2418,7 @@
         "SVG",
         "Organiser des"
       ],
-      "url": "/fr/lesson/svg-groups/"
+      "url": "/devcode/fr/lesson/svg-groups/"
     },
     {
       "slug": "svg-aspect-ratio",
@@ -2431,7 +2431,7 @@
         "SVG",
         "Conserver les"
       ],
-      "url": "/fr/lesson/svg-aspect-ratio/"
+      "url": "/devcode/fr/lesson/svg-aspect-ratio/"
     },
     {
       "slug": "svg-accessible-name",
@@ -2444,7 +2444,7 @@
         "SVG",
         "Nommer SVG"
       ],
-      "url": "/fr/lesson/svg-accessible-name/"
+      "url": "/devcode/fr/lesson/svg-accessible-name/"
     },
     {
       "slug": "svg-gradients",
@@ -2457,7 +2457,7 @@
         "SVG",
         "Définir réutiliser"
       ],
-      "url": "/fr/lesson/svg-gradients/"
+      "url": "/devcode/fr/lesson/svg-gradients/"
     },
     {
       "slug": "svg-symbol-use",
@@ -2470,7 +2470,7 @@
         "SVG",
         "Réutiliser dessin"
       ],
-      "url": "/fr/lesson/svg-symbol-use/"
+      "url": "/devcode/fr/lesson/svg-symbol-use/"
     },
     {
       "slug": "web-http-request",
@@ -2483,7 +2483,7 @@
         "HTTP",
         "navigateur"
       ],
-      "url": "/fr/lesson/web-http-request/"
+      "url": "/devcode/fr/lesson/web-http-request/"
     },
     {
       "slug": "web-accessibility-start",
@@ -2496,7 +2496,7 @@
         "accessibilité",
         "clavier"
       ],
-      "url": "/fr/lesson/web-accessibility-start/"
+      "url": "/devcode/fr/lesson/web-accessibility-start/"
     },
     {
       "slug": "web-url-parts",
@@ -2509,7 +2509,7 @@
         "Fondamentaux du Web",
         "Lire les"
       ],
-      "url": "/fr/lesson/web-url-parts/"
+      "url": "/devcode/fr/lesson/web-url-parts/"
     },
     {
       "slug": "web-http-methods",
@@ -2522,7 +2522,7 @@
         "Fondamentaux du Web",
         "Associer les"
       ],
-      "url": "/fr/lesson/web-http-methods/"
+      "url": "/devcode/fr/lesson/web-http-methods/"
     },
     {
       "slug": "web-status-codes",
@@ -2535,7 +2535,7 @@
         "Fondamentaux du Web",
         "Interpréter des"
       ],
-      "url": "/fr/lesson/web-status-codes/"
+      "url": "/devcode/fr/lesson/web-status-codes/"
     },
     {
       "slug": "web-request-headers",
@@ -2548,7 +2548,7 @@
         "Fondamentaux du Web",
         "Utiliser les"
       ],
-      "url": "/fr/lesson/web-request-headers/"
+      "url": "/devcode/fr/lesson/web-request-headers/"
     },
     {
       "slug": "web-same-origin",
@@ -2561,7 +2561,7 @@
         "Fondamentaux du Web",
         "Comprendre limite"
       ],
-      "url": "/fr/lesson/web-same-origin/"
+      "url": "/devcode/fr/lesson/web-same-origin/"
     },
     {
       "slug": "web-cache-control",
@@ -2574,7 +2574,7 @@
         "Fondamentaux du Web",
         "Reconnaître quand"
       ],
-      "url": "/fr/lesson/web-cache-control/"
+      "url": "/devcode/fr/lesson/web-cache-control/"
     },
     {
       "slug": "web-rendering-steps",
@@ -2587,7 +2587,7 @@
         "Fondamentaux du Web",
         "Suivre construction"
       ],
-      "url": "/fr/lesson/web-rendering-steps/"
+      "url": "/devcode/fr/lesson/web-rendering-steps/"
     },
     {
       "slug": "web-progressive-enhancement",
@@ -2600,7 +2600,7 @@
         "Fondamentaux du Web",
         "Commencer par"
       ],
-      "url": "/fr/lesson/web-progressive-enhancement/"
+      "url": "/devcode/fr/lesson/web-progressive-enhancement/"
     }
   ],
   "ar": [
@@ -2615,7 +2615,7 @@
         "بنية المستند",
         "بيانات وصفية"
       ],
-      "url": "/ar/lesson/html-document/"
+      "url": "/devcode/ar/lesson/html-document/"
     },
     {
       "slug": "semantic-landmarks",
@@ -2628,7 +2628,7 @@
         "الدلالات",
         "الإتاحة"
       ],
-      "url": "/ar/lesson/semantic-landmarks/"
+      "url": "/devcode/ar/lesson/semantic-landmarks/"
     },
     {
       "slug": "accessible-links",
@@ -2641,7 +2641,7 @@
         "الإتاحة",
         "الروابط"
       ],
-      "url": "/ar/lesson/accessible-links/"
+      "url": "/devcode/ar/lesson/accessible-links/"
     },
     {
       "slug": "forms-labels",
@@ -2654,7 +2654,7 @@
         "النماذج",
         "الإتاحة"
       ],
-      "url": "/ar/lesson/forms-labels/"
+      "url": "/devcode/ar/lesson/forms-labels/"
     },
     {
       "slug": "html-heading-hierarchy",
@@ -2667,7 +2667,7 @@
         "HTML",
         "العناوين ترتيبا"
       ],
-      "url": "/ar/lesson/html-heading-hierarchy/"
+      "url": "/devcode/ar/lesson/html-heading-hierarchy/"
     },
     {
       "slug": "html-lists",
@@ -2680,7 +2680,7 @@
         "HTML",
         "اختر نوع"
       ],
-      "url": "/ar/lesson/html-lists/"
+      "url": "/devcode/ar/lesson/html-lists/"
     },
     {
       "slug": "html-images-alt",
@@ -2693,7 +2693,7 @@
         "HTML",
         "اكتب نصا"
       ],
-      "url": "/ar/lesson/html-images-alt/"
+      "url": "/devcode/ar/lesson/html-images-alt/"
     },
     {
       "slug": "html-figure-caption",
@@ -2706,7 +2706,7 @@
         "HTML",
         "اربط الشكل"
       ],
-      "url": "/ar/lesson/html-figure-caption/"
+      "url": "/devcode/ar/lesson/html-figure-caption/"
     },
     {
       "slug": "html-time-element",
@@ -2719,7 +2719,7 @@
         "HTML",
         "امنح التواريخ"
       ],
-      "url": "/ar/lesson/html-time-element/"
+      "url": "/devcode/ar/lesson/html-time-element/"
     },
     {
       "slug": "html-details-summary",
@@ -2732,7 +2732,7 @@
         "HTML",
         "أضف عنصرا"
       ],
-      "url": "/ar/lesson/html-details-summary/"
+      "url": "/devcode/ar/lesson/html-details-summary/"
     },
     {
       "slug": "html-data-tables",
@@ -2745,7 +2745,7 @@
         "HTML",
         "البيانات الجدولية"
       ],
-      "url": "/ar/lesson/html-data-tables/"
+      "url": "/devcode/ar/lesson/html-data-tables/"
     },
     {
       "slug": "html-table-headers",
@@ -2758,7 +2758,7 @@
         "HTML",
         "اربط رؤوس"
       ],
-      "url": "/ar/lesson/html-table-headers/"
+      "url": "/devcode/ar/lesson/html-table-headers/"
     },
     {
       "slug": "html-fieldset-legend",
@@ -2771,7 +2771,7 @@
         "HTML",
         "اجمع خيارات"
       ],
-      "url": "/ar/lesson/html-fieldset-legend/"
+      "url": "/devcode/ar/lesson/html-fieldset-legend/"
     },
     {
       "slug": "html-select-options",
@@ -2784,7 +2784,7 @@
         "HTML",
         "أنشئ قائمة"
       ],
-      "url": "/ar/lesson/html-select-options/"
+      "url": "/devcode/ar/lesson/html-select-options/"
     },
     {
       "slug": "html-textarea",
@@ -2797,7 +2797,7 @@
         "HTML",
         "اجمع نصا"
       ],
-      "url": "/ar/lesson/html-textarea/"
+      "url": "/devcode/ar/lesson/html-textarea/"
     },
     {
       "slug": "html-button-types",
@@ -2810,7 +2810,7 @@
         "HTML",
         "اختر نوع"
       ],
-      "url": "/ar/lesson/html-button-types/"
+      "url": "/devcode/ar/lesson/html-button-types/"
     },
     {
       "slug": "html-input-types",
@@ -2823,7 +2823,7 @@
         "HTML",
         "طابق نوع"
       ],
-      "url": "/ar/lesson/html-input-types/"
+      "url": "/devcode/ar/lesson/html-input-types/"
     },
     {
       "slug": "html-form-validation",
@@ -2836,7 +2836,7 @@
         "HTML",
         "استخدم قيود"
       ],
-      "url": "/ar/lesson/html-form-validation/"
+      "url": "/devcode/ar/lesson/html-form-validation/"
     },
     {
       "slug": "html-meta-description",
@@ -2849,7 +2849,7 @@
         "HTML",
         "الصفحة بياناتها"
       ],
-      "url": "/ar/lesson/html-meta-description/"
+      "url": "/devcode/ar/lesson/html-meta-description/"
     },
     {
       "slug": "html-language-attributes",
@@ -2862,7 +2862,7 @@
         "HTML",
         "لغة محتوى"
       ],
-      "url": "/ar/lesson/html-language-attributes/"
+      "url": "/devcode/ar/lesson/html-language-attributes/"
     },
     {
       "slug": "html-data-attributes",
@@ -2875,7 +2875,7 @@
         "HTML",
         "قيمة مخصصة"
       ],
-      "url": "/ar/lesson/html-data-attributes/"
+      "url": "/devcode/ar/lesson/html-data-attributes/"
     },
     {
       "slug": "html-native-dialog",
@@ -2888,7 +2888,7 @@
         "HTML",
         "افتح مربع"
       ],
-      "url": "/ar/lesson/html-native-dialog/"
+      "url": "/devcode/ar/lesson/html-native-dialog/"
     },
     {
       "slug": "html-template-element",
@@ -2901,7 +2901,7 @@
         "HTML",
         "احتفظ بعلامات"
       ],
-      "url": "/ar/lesson/html-template-element/"
+      "url": "/devcode/ar/lesson/html-template-element/"
     },
     {
       "slug": "html-picture-sources",
@@ -2914,7 +2914,7 @@
         "HTML",
         "مصادر صور"
       ],
-      "url": "/ar/lesson/html-picture-sources/"
+      "url": "/devcode/ar/lesson/html-picture-sources/"
     },
     {
       "slug": "html-audio-video",
@@ -2927,7 +2927,7 @@
         "HTML",
         "أدوات تحكم"
       ],
-      "url": "/ar/lesson/html-audio-video/"
+      "url": "/devcode/ar/lesson/html-audio-video/"
     },
     {
       "slug": "css-selectors",
@@ -2940,7 +2940,7 @@
         "المحددات",
         "التنسيق"
       ],
-      "url": "/ar/lesson/css-selectors/"
+      "url": "/devcode/ar/lesson/css-selectors/"
     },
     {
       "slug": "box-model",
@@ -2953,7 +2953,7 @@
         "التخطيط",
         "المسافات"
       ],
-      "url": "/ar/lesson/box-model/"
+      "url": "/devcode/ar/lesson/box-model/"
     },
     {
       "slug": "flexbox-alignment",
@@ -2966,7 +2966,7 @@
         "التخطيط",
         "flexbox"
       ],
-      "url": "/ar/lesson/flexbox-alignment/"
+      "url": "/devcode/ar/lesson/flexbox-alignment/"
     },
     {
       "slug": "responsive-layout",
@@ -2979,7 +2979,7 @@
         "متجاوب",
         "الشبكات"
       ],
-      "url": "/ar/lesson/responsive-layout/"
+      "url": "/devcode/ar/lesson/responsive-layout/"
     },
     {
       "slug": "css-cascade-order",
@@ -2992,7 +2992,7 @@
         "CSS",
         "افهم تتالي"
       ],
-      "url": "/ar/lesson/css-cascade-order/"
+      "url": "/devcode/ar/lesson/css-cascade-order/"
     },
     {
       "slug": "css-specificity",
@@ -3005,7 +3005,7 @@
         "CSS",
         "قارن تخصيص"
       ],
-      "url": "/ar/lesson/css-specificity/"
+      "url": "/devcode/ar/lesson/css-specificity/"
     },
     {
       "slug": "css-inheritance",
@@ -3018,7 +3018,7 @@
         "CSS",
         "استخدم الوراثة"
       ],
-      "url": "/ar/lesson/css-inheritance/"
+      "url": "/devcode/ar/lesson/css-inheritance/"
     },
     {
       "slug": "css-custom-properties",
@@ -3031,7 +3031,7 @@
         "CSS",
         "شارك القيم"
       ],
-      "url": "/ar/lesson/css-custom-properties/"
+      "url": "/devcode/ar/lesson/css-custom-properties/"
     },
     {
       "slug": "css-relative-units",
@@ -3044,7 +3044,7 @@
         "CSS",
         "اختر وحدة"
       ],
-      "url": "/ar/lesson/css-relative-units/"
+      "url": "/devcode/ar/lesson/css-relative-units/"
     },
     {
       "slug": "css-display-modes",
@@ -3057,7 +3057,7 @@
         "CSS",
         "قارن block"
       ],
-      "url": "/ar/lesson/css-display-modes/"
+      "url": "/devcode/ar/lesson/css-display-modes/"
     },
     {
       "slug": "css-grid-columns",
@@ -3070,7 +3070,7 @@
         "CSS",
         "أنشئ شبكة"
       ],
-      "url": "/ar/lesson/css-grid-columns/"
+      "url": "/devcode/ar/lesson/css-grid-columns/"
     },
     {
       "slug": "css-grid-placement",
@@ -3083,7 +3083,7 @@
         "CSS",
         "عنصرا عبر"
       ],
-      "url": "/ar/lesson/css-grid-placement/"
+      "url": "/devcode/ar/lesson/css-grid-placement/"
     },
     {
       "slug": "css-positioning",
@@ -3096,7 +3096,7 @@
         "CSS",
         "شارة نسبة"
       ],
-      "url": "/ar/lesson/css-positioning/"
+      "url": "/devcode/ar/lesson/css-positioning/"
     },
     {
       "slug": "css-sticky",
@@ -3109,7 +3109,7 @@
         "CSS",
         "أبق عنوان"
       ],
-      "url": "/ar/lesson/css-sticky/"
+      "url": "/devcode/ar/lesson/css-sticky/"
     },
     {
       "slug": "css-overflow",
@@ -3122,7 +3122,7 @@
         "CSS",
         "عالج المحتوى"
       ],
-      "url": "/ar/lesson/css-overflow/"
+      "url": "/devcode/ar/lesson/css-overflow/"
     },
     {
       "slug": "css-text-measure",
@@ -3135,7 +3135,7 @@
         "CSS",
         "اجعل الفقرات"
       ],
-      "url": "/ar/lesson/css-text-measure/"
+      "url": "/devcode/ar/lesson/css-text-measure/"
     },
     {
       "slug": "css-fluid-type",
@@ -3148,7 +3148,7 @@
         "CSS",
         "حجم العنوان"
       ],
-      "url": "/ar/lesson/css-fluid-type/"
+      "url": "/devcode/ar/lesson/css-fluid-type/"
     },
     {
       "slug": "css-focus-visible",
@@ -3161,7 +3161,7 @@
         "CSS",
         "اجعل تركيز"
       ],
-      "url": "/ar/lesson/css-focus-visible/"
+      "url": "/devcode/ar/lesson/css-focus-visible/"
     },
     {
       "slug": "css-state-pseudo-classes",
@@ -3174,7 +3174,7 @@
         "CSS",
         "حالات التفاعل"
       ],
-      "url": "/ar/lesson/css-state-pseudo-classes/"
+      "url": "/devcode/ar/lesson/css-state-pseudo-classes/"
     },
     {
       "slug": "css-transitions",
@@ -3187,7 +3187,7 @@
         "CSS",
         "تغييرا صغيرا"
       ],
-      "url": "/ar/lesson/css-transitions/"
+      "url": "/devcode/ar/lesson/css-transitions/"
     },
     {
       "slug": "css-reduced-motion",
@@ -3200,7 +3200,7 @@
         "CSS",
         "راع تفضيل"
       ],
-      "url": "/ar/lesson/css-reduced-motion/"
+      "url": "/devcode/ar/lesson/css-reduced-motion/"
     },
     {
       "slug": "css-media-queries",
@@ -3213,7 +3213,7 @@
         "CSS",
         "التخطيط باستخدام"
       ],
-      "url": "/ar/lesson/css-media-queries/"
+      "url": "/devcode/ar/lesson/css-media-queries/"
     },
     {
       "slug": "css-container-queries",
@@ -3226,7 +3226,7 @@
         "CSS",
         "العنصر يستجيب"
       ],
-      "url": "/ar/lesson/css-container-queries/"
+      "url": "/devcode/ar/lesson/css-container-queries/"
     },
     {
       "slug": "css-logical-properties",
@@ -3239,7 +3239,7 @@
         "CSS",
         "استخدم الخصائص"
       ],
-      "url": "/ar/lesson/css-logical-properties/"
+      "url": "/devcode/ar/lesson/css-logical-properties/"
     },
     {
       "slug": "css-color-scheme",
@@ -3252,7 +3252,7 @@
         "CSS",
         "ادعم نظام"
       ],
-      "url": "/ar/lesson/css-color-scheme/"
+      "url": "/devcode/ar/lesson/css-color-scheme/"
     },
     {
       "slug": "js-variables",
@@ -3265,7 +3265,7 @@
         "المتغيرات",
         "الصياغة"
       ],
-      "url": "/ar/lesson/js-variables/"
+      "url": "/devcode/ar/lesson/js-variables/"
     },
     {
       "slug": "js-functions",
@@ -3278,7 +3278,7 @@
         "الدوال",
         "إعادة الاستخدام"
       ],
-      "url": "/ar/lesson/js-functions/"
+      "url": "/devcode/ar/lesson/js-functions/"
     },
     {
       "slug": "js-array-map",
@@ -3291,7 +3291,7 @@
         "المصفوفات",
         "تحويل البيانات"
       ],
-      "url": "/ar/lesson/js-array-map/"
+      "url": "/devcode/ar/lesson/js-array-map/"
     },
     {
       "slug": "js-dom-events",
@@ -3304,7 +3304,7 @@
         "الأحداث",
         "DOM"
       ],
-      "url": "/ar/lesson/js-dom-events/"
+      "url": "/devcode/ar/lesson/js-dom-events/"
     },
     {
       "slug": "js-strings",
@@ -3317,7 +3317,7 @@
         "JavaScript",
         "استخدم دوال"
       ],
-      "url": "/ar/lesson/js-strings/"
+      "url": "/devcode/ar/lesson/js-strings/"
     },
     {
       "slug": "js-template-literals",
@@ -3330,7 +3330,7 @@
         "JavaScript",
         "أنشئ رسائل"
       ],
-      "url": "/ar/lesson/js-template-literals/"
+      "url": "/devcode/ar/lesson/js-template-literals/"
     },
     {
       "slug": "js-conditionals",
@@ -3343,7 +3343,7 @@
         "JavaScript",
         "اختر النتيجة"
       ],
-      "url": "/ar/lesson/js-conditionals/"
+      "url": "/devcode/ar/lesson/js-conditionals/"
     },
     {
       "slug": "js-comparisons",
@@ -3356,7 +3356,7 @@
         "JavaScript",
         "قارن القيم"
       ],
-      "url": "/ar/lesson/js-comparisons/"
+      "url": "/devcode/ar/lesson/js-comparisons/"
     },
     {
       "slug": "js-boolean-logic",
@@ -3369,7 +3369,7 @@
         "JavaScript",
         "اجمع الشروط"
       ],
-      "url": "/ar/lesson/js-boolean-logic/"
+      "url": "/devcode/ar/lesson/js-boolean-logic/"
     },
     {
       "slug": "js-array-filter",
@@ -3382,7 +3382,7 @@
         "JavaScript",
         "احتفظ بالعناصر"
       ],
-      "url": "/ar/lesson/js-array-filter/"
+      "url": "/devcode/ar/lesson/js-array-filter/"
     },
     {
       "slug": "js-array-find",
@@ -3395,7 +3395,7 @@
         "JavaScript",
         "اعثر على"
       ],
-      "url": "/ar/lesson/js-array-find/"
+      "url": "/devcode/ar/lesson/js-array-find/"
     },
     {
       "slug": "js-array-reduce",
@@ -3408,7 +3408,7 @@
         "JavaScript",
         "قائمة باستخدام"
       ],
-      "url": "/ar/lesson/js-array-reduce/"
+      "url": "/devcode/ar/lesson/js-array-reduce/"
     },
     {
       "slug": "js-objects",
@@ -3421,7 +3421,7 @@
         "JavaScript",
         "اجمع القيم"
       ],
-      "url": "/ar/lesson/js-objects/"
+      "url": "/devcode/ar/lesson/js-objects/"
     },
     {
       "slug": "js-destructuring",
@@ -3434,7 +3434,7 @@
         "JavaScript",
         "استخرج خصائص"
       ],
-      "url": "/ar/lesson/js-destructuring/"
+      "url": "/devcode/ar/lesson/js-destructuring/"
     },
     {
       "slug": "js-default-parameters",
@@ -3447,7 +3447,7 @@
         "JavaScript",
         "حدد قيمة"
       ],
-      "url": "/ar/lesson/js-default-parameters/"
+      "url": "/devcode/ar/lesson/js-default-parameters/"
     },
     {
       "slug": "js-loops",
@@ -3460,7 +3460,7 @@
         "JavaScript",
         "كرر مهمة"
       ],
-      "url": "/ar/lesson/js-loops/"
+      "url": "/devcode/ar/lesson/js-loops/"
     },
     {
       "slug": "js-for-of",
@@ -3473,7 +3473,7 @@
         "JavaScript",
         "اقرأ عنصر"
       ],
-      "url": "/ar/lesson/js-for-of/"
+      "url": "/devcode/ar/lesson/js-for-of/"
     },
     {
       "slug": "js-scope-closures",
@@ -3486,7 +3486,7 @@
         "JavaScript",
         "احتفظ بحالة"
       ],
-      "url": "/ar/lesson/js-scope-closures/"
+      "url": "/devcode/ar/lesson/js-scope-closures/"
     },
     {
       "slug": "js-error-handling",
@@ -3499,7 +3499,7 @@
         "JavaScript",
         "عالج الفشل"
       ],
-      "url": "/ar/lesson/js-error-handling/"
+      "url": "/devcode/ar/lesson/js-error-handling/"
     },
     {
       "slug": "js-json",
@@ -3512,7 +3512,7 @@
         "JavaScript",
         "البيانات باستخدام"
       ],
-      "url": "/ar/lesson/js-json/"
+      "url": "/devcode/ar/lesson/js-json/"
     },
     {
       "slug": "js-local-storage",
@@ -3525,7 +3525,7 @@
         "JavaScript",
         "احفظ تفضيلا"
       ],
-      "url": "/ar/lesson/js-local-storage/"
+      "url": "/devcode/ar/lesson/js-local-storage/"
     },
     {
       "slug": "js-dom-query",
@@ -3538,7 +3538,7 @@
         "JavaScript",
         "عناصر المستند"
       ],
-      "url": "/ar/lesson/js-dom-query/"
+      "url": "/devcode/ar/lesson/js-dom-query/"
     },
     {
       "slug": "js-dom-create",
@@ -3551,7 +3551,7 @@
         "JavaScript",
         "أنشئ محتوى"
       ],
-      "url": "/ar/lesson/js-dom-create/"
+      "url": "/devcode/ar/lesson/js-dom-create/"
     },
     {
       "slug": "js-event-delegation",
@@ -3564,7 +3564,7 @@
         "JavaScript",
         "عالج العناصر"
       ],
-      "url": "/ar/lesson/js-event-delegation/"
+      "url": "/devcode/ar/lesson/js-event-delegation/"
     },
     {
       "slug": "js-form-submit",
@@ -3577,7 +3577,7 @@
         "JavaScript",
         "اقرأ قيم"
       ],
-      "url": "/ar/lesson/js-form-submit/"
+      "url": "/devcode/ar/lesson/js-form-submit/"
     },
     {
       "slug": "js-fetch-basics",
@@ -3590,7 +3590,7 @@
         "JavaScript",
         "تحقق استجابة"
       ],
-      "url": "/ar/lesson/js-fetch-basics/"
+      "url": "/devcode/ar/lesson/js-fetch-basics/"
     },
     {
       "slug": "js-async-await",
@@ -3603,7 +3603,7 @@
         "JavaScript",
         "اقرأ الشيفرة"
       ],
-      "url": "/ar/lesson/js-async-await/"
+      "url": "/devcode/ar/lesson/js-async-await/"
     },
     {
       "slug": "js-promises-all",
@@ -3616,7 +3616,7 @@
         "JavaScript",
         "انتظر عدة"
       ],
-      "url": "/ar/lesson/js-promises-all/"
+      "url": "/devcode/ar/lesson/js-promises-all/"
     },
     {
       "slug": "js-modules",
@@ -3629,7 +3629,7 @@
         "JavaScript",
         "الشيفرة إلى"
       ],
-      "url": "/ar/lesson/js-modules/"
+      "url": "/devcode/ar/lesson/js-modules/"
     },
     {
       "slug": "js-debounce",
@@ -3642,7 +3642,7 @@
         "JavaScript",
         "معالجة سيل"
       ],
-      "url": "/ar/lesson/js-debounce/"
+      "url": "/devcode/ar/lesson/js-debounce/"
     },
     {
       "slug": "svg-viewbox",
@@ -3655,7 +3655,7 @@
         "SVG",
         "رسومات متجهة"
       ],
-      "url": "/ar/lesson/svg-viewbox/"
+      "url": "/devcode/ar/lesson/svg-viewbox/"
     },
     {
       "slug": "svg-path-basics",
@@ -3668,7 +3668,7 @@
         "SVG",
         "المسارات"
       ],
-      "url": "/ar/lesson/svg-path-basics/"
+      "url": "/devcode/ar/lesson/svg-path-basics/"
     },
     {
       "slug": "svg-circle-rectangle",
@@ -3681,7 +3681,7 @@
         "SVG",
         "ارسم دوائر"
       ],
-      "url": "/ar/lesson/svg-circle-rectangle/"
+      "url": "/devcode/ar/lesson/svg-circle-rectangle/"
     },
     {
       "slug": "svg-lines-polylines",
@@ -3694,7 +3694,7 @@
         "SVG",
         "النقاط باستخدام"
       ],
-      "url": "/ar/lesson/svg-lines-polylines/"
+      "url": "/devcode/ar/lesson/svg-lines-polylines/"
     },
     {
       "slug": "svg-fill-stroke",
@@ -3707,7 +3707,7 @@
         "SVG",
         "افصل تعبئة"
       ],
-      "url": "/ar/lesson/svg-fill-stroke/"
+      "url": "/devcode/ar/lesson/svg-fill-stroke/"
     },
     {
       "slug": "svg-groups",
@@ -3720,7 +3720,7 @@
         "SVG",
         "أشكال SVG"
       ],
-      "url": "/ar/lesson/svg-groups/"
+      "url": "/devcode/ar/lesson/svg-groups/"
     },
     {
       "slug": "svg-aspect-ratio",
@@ -3733,7 +3733,7 @@
         "SVG",
         "حافظ على"
       ],
-      "url": "/ar/lesson/svg-aspect-ratio/"
+      "url": "/devcode/ar/lesson/svg-aspect-ratio/"
     },
     {
       "slug": "svg-accessible-name",
@@ -3746,7 +3746,7 @@
         "SVG",
         "امنح SVG"
       ],
-      "url": "/ar/lesson/svg-accessible-name/"
+      "url": "/devcode/ar/lesson/svg-accessible-name/"
     },
     {
       "slug": "svg-gradients",
@@ -3759,7 +3759,7 @@
         "SVG",
         "تدرج SVG"
       ],
-      "url": "/ar/lesson/svg-gradients/"
+      "url": "/devcode/ar/lesson/svg-gradients/"
     },
     {
       "slug": "svg-symbol-use",
@@ -3772,7 +3772,7 @@
         "SVG",
         "أعد استخدام"
       ],
-      "url": "/ar/lesson/svg-symbol-use/"
+      "url": "/devcode/ar/lesson/svg-symbol-use/"
     },
     {
       "slug": "web-http-request",
@@ -3785,7 +3785,7 @@
         "HTTP",
         "المتصفح"
       ],
-      "url": "/ar/lesson/web-http-request/"
+      "url": "/devcode/ar/lesson/web-http-request/"
     },
     {
       "slug": "web-accessibility-start",
@@ -3798,7 +3798,7 @@
         "الإتاحة",
         "لوحة المفاتيح"
       ],
-      "url": "/ar/lesson/web-accessibility-start/"
+      "url": "/devcode/ar/lesson/web-accessibility-start/"
     },
     {
       "slug": "web-url-parts",
@@ -3811,7 +3811,7 @@
         "أساسيات الويب",
         "اقرأ أجزاء"
       ],
-      "url": "/ar/lesson/web-url-parts/"
+      "url": "/devcode/ar/lesson/web-url-parts/"
     },
     {
       "slug": "web-http-methods",
@@ -3824,7 +3824,7 @@
         "أساسيات الويب",
         "طابق طرق"
       ],
-      "url": "/ar/lesson/web-http-methods/"
+      "url": "/devcode/ar/lesson/web-http-methods/"
     },
     {
       "slug": "web-status-codes",
@@ -3837,7 +3837,7 @@
         "أساسيات الويب",
         "رموز HTTP"
       ],
-      "url": "/ar/lesson/web-status-codes/"
+      "url": "/devcode/ar/lesson/web-status-codes/"
     },
     {
       "slug": "web-request-headers",
@@ -3850,7 +3850,7 @@
         "أساسيات الويب",
         "استخدم الترويسات"
       ],
-      "url": "/ar/lesson/web-request-headers/"
+      "url": "/devcode/ar/lesson/web-request-headers/"
     },
     {
       "slug": "web-same-origin",
@@ -3863,7 +3863,7 @@
         "أساسيات الويب",
         "افهم حدود"
       ],
-      "url": "/ar/lesson/web-same-origin/"
+      "url": "/devcode/ar/lesson/web-same-origin/"
     },
     {
       "slug": "web-cache-control",
@@ -3876,7 +3876,7 @@
         "أساسيات الويب",
         "تعر متى"
       ],
-      "url": "/ar/lesson/web-cache-control/"
+      "url": "/devcode/ar/lesson/web-cache-control/"
     },
     {
       "slug": "web-rendering-steps",
@@ -3889,7 +3889,7 @@
         "أساسيات الويب",
         "تتب كيفية"
       ],
-      "url": "/ar/lesson/web-rendering-steps/"
+      "url": "/devcode/ar/lesson/web-rendering-steps/"
     },
     {
       "slug": "web-progressive-enhancement",
@@ -3902,7 +3902,7 @@
         "أساسيات الويب",
         "ابدأ بأساس"
       ],
-      "url": "/ar/lesson/web-progressive-enhancement/"
+      "url": "/devcode/ar/lesson/web-progressive-enhancement/"
     }
   ]
 }

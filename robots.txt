@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://achrafayaou.github.io/devcode/sitemap.xml

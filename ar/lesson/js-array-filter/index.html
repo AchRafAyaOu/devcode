@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl" data-base-path="">
+<html lang="ar" dir="rtl" data-base-path="/devcode">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,27 +12,27 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="احتفظ بالعناصر المطابقة باستخدام filter · Dev Code Resources">
     <meta name="twitter:description" content="أنشئ قائمة جديدة بالعناصر التي تحقق شرطاً.">
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/motion.css">
-    <link rel="stylesheet" href="/assets/site.css">
-    <script defer src="/assets/site.js"></script>
-  </head>
+<link rel="canonical" href="https://achrafayaou.github.io/devcode/ar/lesson/js-array-filter/">    <link rel="icon" href="/devcode/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/devcode/assets/motion.css">
+    <link rel="stylesheet" href="/devcode/assets/site.css">
+    <script defer src="/devcode/assets/site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "description": "\u0623\u0646\u0634\u0626 \u0642\u0627\u0626\u0645\u0629 \u062c\u062f\u064a\u062f\u0629 \u0628\u0627\u0644\u0639\u0646\u0627\u0635\u0631 \u0627\u0644\u062a\u064a \u062a\u062d\u0642\u0642 \u0634\u0631\u0637\u0627\u064b.", "name": "Dev Code Resources", "url": "https://achrafayaou.github.io/devcode/ar/lesson/js-array-filter/"}</script>  </head>
   <body>
     <a class="skip-link" href="#main">ابدأ من هنا</a>
     <header class="topbar">
       <div class="topbar-inner">
-        <a class="brand" href="/ar/" aria-label="Dev Code Resources">
+        <a class="brand" href="/devcode/ar/" aria-label="Dev Code Resources">
           <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
           <span>dev/code<span class="brand-dot">.</span></span>
         </a>
         <nav class="primary-nav" aria-label="التنقل الرئيسي">
-          <a href="/ar/">الرئيسية</a>
-          <a href="/ar/learn/">الدروس</a>
-          <a href="/ar/paths/">مسارات التعلم</a>
-          <a href="/ar/projects/">المشاريع</a>
-          <a href="/ar/docs/">مركز المساعدة</a>
+          <a href="/devcode/ar/">الرئيسية</a>
+          <a href="/devcode/ar/learn/">الدروس</a>
+          <a href="/devcode/ar/paths/">مسارات التعلم</a>
+          <a href="/devcode/ar/projects/">المشاريع</a>
+          <a href="/devcode/ar/docs/">مركز المساعدة</a>
         </nav>
-        <form class="top-search" action="/ar/search/" method="get" role="search">
+        <form class="top-search" action="/devcode/ar/search/" method="get" role="search">
           <label class="visually-hidden" for="global-search">ابحث في الدروس…</label>
           <input id="global-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off" data-global-search>
           <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
@@ -40,33 +40,33 @@
         <div class="header-actions">
           <label class="visually-hidden" for="language-switch">لغة الواجهة</label>
           <select id="language-switch" data-language-switch aria-label="لغة الواجهة">
-            <option value="/lesson/js-array-filter/" >EN · English</option>
-            <option value="/fr/lesson/js-array-filter/" >FR · Français</option>
-            <option value="/ar/lesson/js-array-filter/" selected>ع · العربية</option>
+            <option value="/devcode/lesson/js-array-filter/" >EN · English</option>
+            <option value="/devcode/fr/lesson/js-array-filter/" >FR · Français</option>
+            <option value="/devcode/ar/lesson/js-array-filter/" selected>ع · العربية</option>
           </select>
           <button class="icon-button" type="button" data-theme-toggle aria-label="تغيير المظهر" title="تغيير المظهر">◐</button>
           <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="افتح قائمة التنقل" aria-expanded="false">☰</button>
         </div>
       </div>
       <div class="mobile-nav" data-mobile-nav hidden>
-        <form class="mobile-search" action="/ar/search/" method="get" role="search">
+        <form class="mobile-search" action="/devcode/ar/search/" method="get" role="search">
           <label class="visually-hidden" for="mobile-search">ابحث في الدروس…</label>
           <input id="mobile-search" type="search" name="q" placeholder="ابحث في الدروس…" data-global-search>
           <button type="submit">ابحث في الدروس…</button>
         </form>
         <nav aria-label="التنقل الرئيسي">
-          <a href="/ar/">الرئيسية</a>
-          <a href="/ar/learn/">الدروس</a>
-          <a href="/ar/paths/">مسارات التعلم</a>
-          <a href="/ar/projects/">المشاريع</a>
-          <a href="/ar/docs/">مركز المساعدة</a>
+          <a href="/devcode/ar/">الرئيسية</a>
+          <a href="/devcode/ar/learn/">الدروس</a>
+          <a href="/devcode/ar/paths/">مسارات التعلم</a>
+          <a href="/devcode/ar/projects/">المشاريع</a>
+          <a href="/devcode/ar/docs/">مركز المساعدة</a>
         </nav>
       </div>
     </header>
     <main id="main" class="main-content">
 <div class="page-width page-section lesson-page">
   <nav class="breadcrumbs" aria-label="التنقل الرئيسي">
-    <a href="/ar/learn/">الدروس</a><span aria-hidden="true">/</span>
+    <a href="/devcode/ar/learn/">الدروس</a><span aria-hidden="true">/</span>
     <span>JavaScript</span><span aria-hidden="true">/</span>
     <span aria-current="page">احتفظ بالعناصر المطابقة باستخدام filter</span>
   </nav>
@@ -97,7 +97,7 @@
         <div class="section-heading compact"><h2>مثال برمجي</h2><span>مثال أصلي</span></div>
         <div class="code-box">
           <div class="code-title"><span>example.js</span>
-            <button class="copy-button" type="button" data-copy-code data-copied-label="تم النسخ">&lt;built-in method copy of dict object at 0x7c63b95cb3c0&gt;</button>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="تم النسخ">&lt;built-in method copy of dict object at 0x000001CCFAC87C40&gt;</button>
           </div>
           <pre dir="ltr"><code><span class="syntax-keyword">const</span> minutes = [<span class="syntax-value">4</span>, <span class="syntax-value">9</span>, <span class="syntax-value">6</span>, <span class="syntax-value">12</span>];
 <span class="syntax-keyword">const</span> shortLessons = minutes.filter(value =&gt; value &lt; <span class="syntax-value">8</span>);</code></pre>
@@ -122,12 +122,12 @@
       <section class="lesson-section">
         <h2>تابع التعلم</h2>
         <div class="related-grid">
-            <a class="related-card" href="/ar/lesson/js-variables/">تسمية القيم باستخدام const وlet →</a>
-            <a class="related-card" href="/ar/lesson/js-functions/">إنشاء دالة قابلة لإعادة الاستخدام →</a>
+            <a class="related-card" href="/devcode/ar/lesson/js-variables/">تسمية القيم باستخدام const وlet →</a>
+            <a class="related-card" href="/devcode/ar/lesson/js-functions/">إنشاء دالة قابلة لإعادة الاستخدام →</a>
         </div>
       </section>
       <nav class="lesson-pager" aria-label="التنقل الرئيسي">
-<a href="/ar/lesson/js-boolean-logic/"><span>الدرس السابق</span><strong>اجمع الشروط بالمنطق البولياني</strong></a><a class="pager-next" href="/ar/lesson/js-array-find/"><span>الدرس التالي</span><strong>اعثر على أول عنصر مطابق</strong></a>      </nav>
+<a href="/devcode/ar/lesson/js-boolean-logic/"><span>الدرس السابق</span><strong>اجمع الشروط بالمنطق البولياني</strong></a><a class="pager-next" href="/devcode/ar/lesson/js-array-find/"><span>الدرس التالي</span><strong>اعثر على أول عنصر مطابق</strong></a>      </nav>
     </article>
     <aside class="lesson-aside">
       <p class="eyebrow">في هذه الصفحة</p>
@@ -142,14 +142,14 @@
     </main>
     <footer class="site-footer">
       <div class="footer-inner">
-        <a class="brand" href="/ar/">
+        <a class="brand" href="/devcode/ar/">
           <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
           <span>dev/code<span class="brand-dot">.</span></span>
         </a>
         <nav aria-label="التنقل الرئيسي">
-          <a href="/ar/references/">المراجع</a>
-          <a href="/ar/about/">عن الموقع</a>
-          <a href="/ar/contact/">أرسل ملاحظاتك</a>
+          <a href="/devcode/ar/references/">المراجع</a>
+          <a href="/devcode/ar/about/">عن الموقع</a>
+          <a href="/devcode/ar/contact/">أرسل ملاحظاتك</a>
         </nav>
         <span class="footer-note">يبقى تقدمك ومفضلاتك في هذا المتصفح.</span>
       </div>
