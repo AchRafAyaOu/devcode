@@ -37,6 +37,14 @@
           <input id="global-search" type="search" name="q" placeholder="Rechercher une leçon…" autocomplete="off" data-global-search>
           <button type="submit" aria-label="Rechercher une leçon…">⌕</button>
         </form>
+        <details class="top-search-disclosure">
+          <summary class="icon-button" aria-label="Rechercher une leçon…" title="Rechercher une leçon…">⌕</summary>
+          <form class="top-search-panel" action="/devcode/fr/search/" method="get" role="search">
+            <label class="visually-hidden" for="header-search">Rechercher une leçon…</label>
+            <input id="header-search" type="search" name="q" placeholder="Rechercher une leçon…" autocomplete="off">
+            <button type="submit" aria-label="Rechercher une leçon…">⌕</button>
+          </form>
+        </details>
         <div class="header-actions">
           <label class="visually-hidden" for="language-switch">Langue de l’interface</label>
           <select id="language-switch" data-language-switch aria-label="Langue de l’interface">
@@ -97,7 +105,7 @@
         <div class="section-heading compact"><h2>EXTRAIT DE CODE</h2><span>Exemple original</span></div>
         <div class="code-box">
           <div class="code-title"><span>example.svg</span>
-            <button class="copy-button" type="button" data-copy-code data-copied-label="Copié">&lt;built-in method copy of dict object at 0x000001CCF8AEE600&gt;</button>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="Copié">&lt;built-in method copy of dict object at 0x000001AD1D8A4900&gt;</button>
           </div>
           <pre dir="ltr"><code><span class="syntax-tag">&lt;svg viewBox=&quot;0 0 160 90&quot;
   preserveAspectRatio=&quot;xMidYMid meet&quot;&gt;</span>

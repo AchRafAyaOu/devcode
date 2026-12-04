@@ -37,6 +37,14 @@
           <input id="global-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off" data-global-search>
           <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
         </form>
+        <details class="top-search-disclosure">
+          <summary class="icon-button" aria-label="ابحث في الدروس…" title="ابحث في الدروس…">⌕</summary>
+          <form class="top-search-panel" action="/devcode/ar/search/" method="get" role="search">
+            <label class="visually-hidden" for="header-search">ابحث في الدروس…</label>
+            <input id="header-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off">
+            <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
+          </form>
+        </details>
         <div class="header-actions">
           <label class="visually-hidden" for="language-switch">لغة الواجهة</label>
           <select id="language-switch" data-language-switch aria-label="لغة الواجهة">
@@ -215,7 +223,7 @@
   </section>
   <div class="results-heading">
     <p><strong data-result-count>100</strong> دروس</p>
-    <button class="text-button" type="button" data-clear-filters hidden>&lt;built-in method clear of dict object at 0x000001CCFAC87C40&gt;</button>
+    <button class="text-button" type="button" data-clear-filters hidden>&lt;built-in method clear of dict object at 0x000001AD1D86BD80&gt;</button>
   </div>
   <div class="lesson-grid" data-lesson-grid>
 <article class="lesson-card" data-lesson-card

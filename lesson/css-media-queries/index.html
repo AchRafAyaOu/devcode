@@ -37,6 +37,14 @@
           <input id="global-search" type="search" name="q" placeholder="Search lessons…" autocomplete="off" data-global-search>
           <button type="submit" aria-label="Search lessons…">⌕</button>
         </form>
+        <details class="top-search-disclosure">
+          <summary class="icon-button" aria-label="Search lessons…" title="Search lessons…">⌕</summary>
+          <form class="top-search-panel" action="/devcode/search/" method="get" role="search">
+            <label class="visually-hidden" for="header-search">Search lessons…</label>
+            <input id="header-search" type="search" name="q" placeholder="Search lessons…" autocomplete="off">
+            <button type="submit" aria-label="Search lessons…">⌕</button>
+          </form>
+        </details>
         <div class="header-actions">
           <label class="visually-hidden" for="language-switch">Interface language</label>
           <select id="language-switch" data-language-switch aria-label="Interface language">
@@ -97,7 +105,7 @@
         <div class="section-heading compact"><h2>CODE EXAMPLE</h2><span>Original example</span></div>
         <div class="code-box">
           <div class="code-title"><span>example.css</span>
-            <button class="copy-button" type="button" data-copy-code data-copied-label="Copied">&lt;built-in method copy of dict object at 0x000001CCFACDE7C0&gt;</button>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="Copied">&lt;built-in method copy of dict object at 0x000001AD1D8BE600&gt;</button>
           </div>
           <pre dir="ltr"><code>.sidebar-layout { <span class="syntax-keyword">display</span>: block; }
 @media (min-<span class="syntax-keyword">width</span>: 52rem) {

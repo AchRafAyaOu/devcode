@@ -37,6 +37,14 @@
           <input id="global-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off" data-global-search>
           <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
         </form>
+        <details class="top-search-disclosure">
+          <summary class="icon-button" aria-label="ابحث في الدروس…" title="ابحث في الدروس…">⌕</summary>
+          <form class="top-search-panel" action="/devcode/ar/search/" method="get" role="search">
+            <label class="visually-hidden" for="header-search">ابحث في الدروس…</label>
+            <input id="header-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off">
+            <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
+          </form>
+        </details>
         <div class="header-actions">
           <label class="visually-hidden" for="language-switch">لغة الواجهة</label>
           <select id="language-switch" data-language-switch aria-label="لغة الواجهة">

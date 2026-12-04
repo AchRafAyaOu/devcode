@@ -37,6 +37,14 @@
           <input id="global-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off" data-global-search>
           <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
         </form>
+        <details class="top-search-disclosure">
+          <summary class="icon-button" aria-label="ابحث في الدروس…" title="ابحث في الدروس…">⌕</summary>
+          <form class="top-search-panel" action="/devcode/ar/search/" method="get" role="search">
+            <label class="visually-hidden" for="header-search">ابحث في الدروس…</label>
+            <input id="header-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off">
+            <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
+          </form>
+        </details>
         <div class="header-actions">
           <label class="visually-hidden" for="language-switch">لغة الواجهة</label>
           <select id="language-switch" data-language-switch aria-label="لغة الواجهة">
@@ -97,7 +105,7 @@
         <div class="section-heading compact"><h2>مثال برمجي</h2><span>مثال أصلي</span></div>
         <div class="code-box">
           <div class="code-title"><span>example.txt</span>
-            <button class="copy-button" type="button" data-copy-code data-copied-label="تم النسخ">&lt;built-in method copy of dict object at 0x000001CCFAC87C40&gt;</button>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="تم النسخ">&lt;built-in method copy of dict object at 0x000001AD1D86BD80&gt;</button>
           </div>
           <pre dir="ltr"><code>HTTP/<span class="syntax-value">1.1</span> <span class="syntax-value">200</span> OK
 Content-Type: application/json
