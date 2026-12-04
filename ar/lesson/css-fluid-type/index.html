@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>غيّر حجم العنوان بسلاسة باستخدام clamp · Dev Code Resources</title>
+    <meta name="description" content="حدد حجماً أدنى ومتدرجاً وأقصى للخط.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="غيّر حجم العنوان بسلاسة باستخدام clamp · Dev Code Resources">
+    <meta property="og:description" content="حدد حجماً أدنى ومتدرجاً وأقصى للخط.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="غيّر حجم العنوان بسلاسة باستخدام clamp · Dev Code Resources">
+    <meta name="twitter:description" content="حدد حجماً أدنى ومتدرجاً وأقصى للخط.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">ابدأ من هنا</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/ar/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="التنقل الرئيسي">
+          <a href="/ar/">الرئيسية</a>
+          <a href="/ar/learn/">الدروس</a>
+          <a href="/ar/paths/">مسارات التعلم</a>
+          <a href="/ar/projects/">المشاريع</a>
+          <a href="/ar/docs/">مركز المساعدة</a>
+        </nav>
+        <form class="top-search" action="/ar/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">ابحث في الدروس…</label>
+          <input id="global-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">لغة الواجهة</label>
+          <select id="language-switch" data-language-switch aria-label="لغة الواجهة">
+            <option value="/lesson/css-fluid-type/" >EN · English</option>
+            <option value="/fr/lesson/css-fluid-type/" >FR · Français</option>
+            <option value="/ar/lesson/css-fluid-type/" selected>ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="تغيير المظهر" title="تغيير المظهر">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="افتح قائمة التنقل" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/ar/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">ابحث في الدروس…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="ابحث في الدروس…" data-global-search>
+          <button type="submit">ابحث في الدروس…</button>
+        </form>
+        <nav aria-label="التنقل الرئيسي">
+          <a href="/ar/">الرئيسية</a>
+          <a href="/ar/learn/">الدروس</a>
+          <a href="/ar/paths/">مسارات التعلم</a>
+          <a href="/ar/projects/">المشاريع</a>
+          <a href="/ar/docs/">مركز المساعدة</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section lesson-page">
+  <nav class="breadcrumbs" aria-label="التنقل الرئيسي">
+    <a href="/ar/learn/">الدروس</a><span aria-hidden="true">/</span>
+    <span>CSS</span><span aria-hidden="true">/</span>
+    <span aria-current="page">غيّر حجم العنوان بسلاسة باستخدام clamp</span>
+  </nav>
+  <header class="lesson-header">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+      <span class="badge">6 دقائق قراءة</span>
+    </div>
+    <h1>غيّر حجم العنوان بسلاسة باستخدام clamp</h1>
+    <p class="lead">تحوّل CSS هذه القاعدة إلى تغيير مرئي. افحص التتالي ثم جرّب قيمة أخرى.</p>
+    <div class="button-row">
+      <button class="button button-secondary" type="button" data-favorite="css-fluid-type" data-save-label="حفظ الدرس" data-saved-label="محفوظ" aria-pressed="false">حفظ الدرس</button>
+      <button class="button button-primary" type="button" data-complete="css-fluid-type" data-complete-label="وضع علامة مكتمل" data-completed-label="مكتمل" aria-pressed="false">وضع علامة مكتمل</button>
+    </div>
+  </header>
+  <div class="lesson-layout">
+    <article class="lesson-content">
+      <section id="objective" class="lesson-section">
+        <h2>ما ستتعلمه</h2>
+        <div class="objective-box">حدد حجماً أدنى ومتدرجاً وأقصى للخط.</div>
+      </section>
+      <section id="lesson" class="lesson-section prose">
+        <h2>الدرس</h2>
+        <p>تحصر clamp() القيمة بين حدين مع جزء وسطي يستجيب لإطار العرض. تحمي الحدود سهولة القراءة.</p>
+      </section>
+      <section id="example" class="lesson-section">
+        <div class="section-heading compact"><h2>مثال برمجي</h2><span>مثال أصلي</span></div>
+        <div class="code-box">
+          <div class="code-title"><span>example.css</span>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="تم النسخ">&lt;built-in method copy of dict object at 0x7c63b95cb3c0&gt;</button>
+          </div>
+          <pre dir="ltr"><code>.page-title {
+  font-size: clamp(2rem, 5vw, <span class="syntax-value">4</span>.5rem);
+}</code></pre>
+        </div>
+      </section>
+      <section class="result-box">
+        <h2>النتيجة المتوقعة</h2><p>يكبر العنوان مع إطار العرض دون تجاوز الحدود المحددة.</p>
+      </section>
+      <section id="exercise" class="exercise-box">
+        <h2>طبّق بنفسك</h2><p>أنشئ مسافة متدرجة وتحقق من صلاحيتها عند الحدين.</p>
+      </section>
+      <section class="lesson-section">
+        <h2>نقاط مهمة</h2>
+        <ul class="key-points"><li>اجعل القاعدة مسؤولة عن مهمة مرئية واحدة.</li><li>فضّل الخصائص المتجاوبة والمنطقية.</li><li>تحقق من النتيجة على عروض مختلفة.</li></ul>
+      </section>
+      <section id="references" class="lesson-section">
+        <h2>للمزيد</h2>
+        <ul class="reference-list">
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">MDN: CSS reference <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <h2>تابع التعلم</h2>
+        <div class="related-grid">
+            <a class="related-card" href="/ar/lesson/css-selectors/">استهداف العناصر بمحددات CSS →</a>
+            <a class="related-card" href="/ar/lesson/box-model/">فهم نموذج الصندوق في CSS →</a>
+        </div>
+      </section>
+      <nav class="lesson-pager" aria-label="التنقل الرئيسي">
+<a href="/ar/lesson/css-text-measure/"><span>الدرس السابق</span><strong>اجعل الفقرات مريحة للقراءة</strong></a><a class="pager-next" href="/ar/lesson/css-focus-visible/"><span>الدرس التالي</span><strong>اجعل تركيز لوحة المفاتيح واضحاً</strong></a>      </nav>
+    </article>
+    <aside class="lesson-aside">
+      <p class="eyebrow">في هذه الصفحة</p>
+      <a href="#objective">ما ستتعلمه</a>
+      <a href="#lesson">الدرس</a>
+      <a href="#example">مثال برمجي</a>
+      <a href="#exercise">طبّق بنفسك</a>
+      <a href="#references">للمزيد</a>
+    </aside>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/ar/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="التنقل الرئيسي">
+          <a href="/ar/references/">المراجع</a>
+          <a href="/ar/about/">عن الموقع</a>
+          <a href="/ar/contact/">أرسل ملاحظاتك</a>
+        </nav>
+        <span class="footer-note">يبقى تقدمك ومفضلاتك في هذا المتصفح.</span>
+      </div>
+    </footer>
+  </body>
+</html>

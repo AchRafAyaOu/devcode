@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A small help center for your learning flow · Dev Code Resources</title>
+    <meta name="description" content="Find your way around lessons, paths, saved progress, and the code examples.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="A small help center for your learning flow · Dev Code Resources">
+    <meta property="og:description" content="Find your way around lessons, paths, saved progress, and the code examples.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="A small help center for your learning flow · Dev Code Resources">
+    <meta name="twitter:description" content="Find your way around lessons, paths, saved progress, and the code examples.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Start here</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+        <form class="top-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">Search lessons…</label>
+          <input id="global-search" type="search" name="q" placeholder="Search lessons…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="Search lessons…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">Interface language</label>
+          <select id="language-switch" data-language-switch aria-label="Interface language">
+            <option value="/docs/" selected>EN · English</option>
+            <option value="/fr/docs/" >FR · Français</option>
+            <option value="/ar/docs/" >ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">Search lessons…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="Search lessons…" data-global-search>
+          <button type="submit">Search lessons…</button>
+        </form>
+        <nav aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section">
+  <header class="page-heading">
+    <p class="eyebrow">Need a hand?</p>
+    <h1>A small help center for your learning flow</h1>
+    <p class="lead">A quick field guide to the tools and workflow behind your learning workspace.</p>
+  </header>
+    <section class="help-group">
+      <h2>Getting started</h2>
+      <div class="help-grid">
+          <article class="help-card">
+            <h3>Create a project</h3>
+            <p>Start with a small goal. Choose a starter or an empty project when available, then name it so the purpose is easy to recognize.</p>
+          </article>
+          <article class="help-card">
+            <h3>Files and folders</h3>
+            <p>Use the file tree to find your work. Create folders for related assets, keep names descriptive, and open a file to edit it.</p>
+          </article>
+      </div>
+    </section>
+    <section class="help-group">
+      <h2>Writing and previewing</h2>
+      <div class="help-grid">
+          <article class="help-card">
+            <h3>Edit and save</h3>
+            <p>Select a file, make a focused change, and save it. Keep a working version before experimenting with a larger change.</p>
+          </article>
+          <article class="help-card">
+            <h3>Preview your project</h3>
+            <p>Open the preview to see the page as it runs. Refresh after saving and compare the result with the code you expect to be active.</p>
+          </article>
+      </div>
+    </section>
+    <section class="help-group">
+      <h2>Debugging and moving work</h2>
+      <div class="help-grid">
+          <article class="help-card">
+            <h3>Use the console</h3>
+            <p>Read browser or workspace console messages to find errors. Start with the earliest useful message, since later errors may be consequences.</p>
+          </article>
+          <article class="help-card">
+            <h3>Import and export</h3>
+            <p>Use the available project file controls to bring in or save a copy of your work. Check that linked assets and folders are included when moving a project.</p>
+          </article>
+      </div>
+    </section>
+    <section class="help-group">
+      <h2>Working with assets</h2>
+      <div class="help-grid">
+          <article class="help-card">
+            <h3>File types</h3>
+            <p>HTML describes structure, CSS controls presentation, JavaScript adds behavior, and SVG stores scalable vector artwork. Images and text files can support a project too.</p>
+          </article>
+          <article class="help-card">
+            <h3>Project settings</h3>
+            <p>Review available editor and preview options before changing a project. Keep a note of settings that affect how the workspace behaves.</p>
+          </article>
+      </div>
+    </section>
+    <section class="help-group">
+      <h2>Mobile and troubleshooting</h2>
+      <div class="help-grid">
+          <article class="help-card">
+            <h3>Use Dev Code on mobile</h3>
+            <p>Check the preview at a narrow viewport. Keep controls easy to tap, text readable, and the file-editing flow clear on a small screen.</p>
+          </article>
+          <article class="help-card">
+            <h3>Troubleshooting</h3>
+            <p>If the preview looks stale, save and refresh it. If it fails, check file paths, spelling, console messages, and whether the expected entry file exists.</p>
+          </article>
+      </div>
+    </section>
+  <aside class="storage-note">
+    <h2>Your progress and favorites stay in this browser.</h2>
+      <p>Favorites and completion marks are stored in this browser on this device. Clearing site data will remove them.</p>
+    <a href="/contact/">Feedback →</a>
+  </aside>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="/references/">References</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Feedback</a>
+        </nav>
+        <span class="footer-note">Your progress and favorites stay in this browser.</span>
+      </div>
+    </footer>
+  </body>
+</html>

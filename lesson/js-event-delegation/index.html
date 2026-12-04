@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Handle repeated controls with event delegation · Dev Code Resources</title>
+    <meta name="description" content="Listen on a stable parent and identify the activated child control.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Handle repeated controls with event delegation · Dev Code Resources">
+    <meta property="og:description" content="Listen on a stable parent and identify the activated child control.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Handle repeated controls with event delegation · Dev Code Resources">
+    <meta name="twitter:description" content="Listen on a stable parent and identify the activated child control.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Start here</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+        <form class="top-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">Search lessons…</label>
+          <input id="global-search" type="search" name="q" placeholder="Search lessons…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="Search lessons…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">Interface language</label>
+          <select id="language-switch" data-language-switch aria-label="Interface language">
+            <option value="/lesson/js-event-delegation/" selected>EN · English</option>
+            <option value="/fr/lesson/js-event-delegation/" >FR · Français</option>
+            <option value="/ar/lesson/js-event-delegation/" >ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">Search lessons…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="Search lessons…" data-global-search>
+          <button type="submit">Search lessons…</button>
+        </form>
+        <nav aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section lesson-page">
+  <nav class="breadcrumbs" aria-label="Primary navigation">
+    <a href="/learn/">Lessons</a><span aria-hidden="true">/</span>
+    <span>JavaScript</span><span aria-hidden="true">/</span>
+    <span aria-current="page">Handle repeated controls with event delegation</span>
+  </nav>
+  <header class="lesson-header">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Advanced</span>
+      <span class="badge">7 min read</span>
+    </div>
+    <h1>Handle repeated controls with event delegation</h1>
+    <p class="lead">JavaScript connects this behavior to data or user input. Read the example from top to bottom.</p>
+    <div class="button-row">
+      <button class="button button-secondary" type="button" data-favorite="js-event-delegation" data-save-label="Save lesson" data-saved-label="Saved" aria-pressed="false">Save lesson</button>
+      <button class="button button-primary" type="button" data-complete="js-event-delegation" data-complete-label="Mark as complete" data-completed-label="Completed" aria-pressed="false">Mark as complete</button>
+    </div>
+  </header>
+  <div class="lesson-layout">
+    <article class="lesson-content">
+      <section id="objective" class="lesson-section">
+        <h2>What you’ll learn</h2>
+        <div class="objective-box">Listen on a stable parent and identify the activated child control.</div>
+      </section>
+      <section id="lesson" class="lesson-section prose">
+        <h2>Lesson</h2>
+        <p>Events bubble from many child controls to a parent. Check that the target is an Element, find a matching control with closest, and ensure it belongs to the listener before acting.</p>
+      </section>
+      <section id="example" class="lesson-section">
+        <div class="section-heading compact"><h2>CODE EXAMPLE</h2><span>Original example</span></div>
+        <div class="code-box">
+          <div class="code-title"><span>example.js</span>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="Copied">&lt;built-in method copy of dict object at 0x7c63b9621d80&gt;</button>
+          </div>
+          <pre dir="ltr"><code>list.addEventListener(<span class="syntax-string">&quot;click&quot;</span>, event =&gt; {
+  <span class="syntax-keyword">if</span> (!(event.target instanceof Element)) <span class="syntax-keyword">return</span>;
+  <span class="syntax-keyword">const</span> button = event.target.closest(<span class="syntax-string">&quot;[data-remove]&quot;</span>);
+  <span class="syntax-keyword">if</span> (button &amp;&amp; list.contains(button)) removeItem(button);
+});</code></pre>
+        </div>
+      </section>
+      <section class="result-box">
+        <h2>Expected result</h2><p>One listener handles current and newly added remove buttons safely.</p>
+      </section>
+      <section id="exercise" class="exercise-box">
+        <h2>Make it yours</h2><p>Delegate a selection action from a list and ignore clicks outside its items.</p>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep in mind</h2>
+        <ul class="key-points"><li>Name values and actions clearly.</li><li>Prefer predictable state changes.</li><li>Test empty, repeated, and boundary cases.</li></ul>
+      </section>
+      <section id="references" class="lesson-section">
+        <h2>Further reading</h2>
+        <ul class="reference-list">
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" target="_blank" rel="noopener noreferrer">MDN: JavaScript guide <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep going</h2>
+        <div class="related-grid">
+            <a class="related-card" href="/lesson/js-variables/">Name values with const and let →</a>
+            <a class="related-card" href="/lesson/js-functions/">Package a reusable function →</a>
+        </div>
+      </section>
+      <nav class="lesson-pager" aria-label="Primary navigation">
+<a href="/lesson/js-dom-create/"><span>Previous lesson</span><strong>Create DOM content with textContent</strong></a><a class="pager-next" href="/lesson/js-form-submit/"><span>Next lesson</span><strong>Read form values at submission</strong></a>      </nav>
+    </article>
+    <aside class="lesson-aside">
+      <p class="eyebrow">On this page</p>
+      <a href="#objective">What you’ll learn</a>
+      <a href="#lesson">Lesson</a>
+      <a href="#example">CODE EXAMPLE</a>
+      <a href="#exercise">Make it yours</a>
+      <a href="#references">Further reading</a>
+    </aside>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="/references/">References</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Feedback</a>
+        </nav>
+        <span class="footer-note">Your progress and favorites stay in this browser.</span>
+      </div>
+    </footer>
+  </body>
+</html>

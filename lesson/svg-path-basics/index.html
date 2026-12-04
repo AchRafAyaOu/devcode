@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Read a compact SVG path · Dev Code Resources</title>
+    <meta name="description" content="Understand the move and line commands used in a path.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Read a compact SVG path · Dev Code Resources">
+    <meta property="og:description" content="Understand the move and line commands used in a path.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Read a compact SVG path · Dev Code Resources">
+    <meta name="twitter:description" content="Understand the move and line commands used in a path.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Start here</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+        <form class="top-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">Search lessons…</label>
+          <input id="global-search" type="search" name="q" placeholder="Search lessons…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="Search lessons…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">Interface language</label>
+          <select id="language-switch" data-language-switch aria-label="Interface language">
+            <option value="/lesson/svg-path-basics/" selected>EN · English</option>
+            <option value="/fr/lesson/svg-path-basics/" >FR · Français</option>
+            <option value="/ar/lesson/svg-path-basics/" >ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">Search lessons…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="Search lessons…" data-global-search>
+          <button type="submit">Search lessons…</button>
+        </form>
+        <nav aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section lesson-page">
+  <nav class="breadcrumbs" aria-label="Primary navigation">
+    <a href="/learn/">Lessons</a><span aria-hidden="true">/</span>
+    <span>SVG</span><span aria-hidden="true">/</span>
+    <span aria-current="page">Read a compact SVG path</span>
+  </nav>
+  <header class="lesson-header">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermediate</span>
+      <span class="badge">8 min read</span>
+    </div>
+    <h1>Read a compact SVG path</h1>
+    <p class="lead">A path can describe complex artwork in a short string. Learning a few commands makes icons and diagrams less mysterious.</p>
+    <div class="button-row">
+      <button class="button button-secondary" type="button" data-favorite="svg-path-basics" data-save-label="Save lesson" data-saved-label="Saved" aria-pressed="false">Save lesson</button>
+      <button class="button button-primary" type="button" data-complete="svg-path-basics" data-complete-label="Mark as complete" data-completed-label="Completed" aria-pressed="false">Mark as complete</button>
+    </div>
+  </header>
+  <div class="lesson-layout">
+    <article class="lesson-content">
+      <section id="objective" class="lesson-section">
+        <h2>What you’ll learn</h2>
+        <div class="objective-box">Understand the move and line commands used in a path.</div>
+      </section>
+      <section id="lesson" class="lesson-section prose">
+        <h2>Lesson</h2>
+        <p>M moves to a coordinate. L draws a straight line. Z closes the shape. Uppercase commands use absolute coordinates; lowercase ones are relative.</p>
+      </section>
+      <section id="example" class="lesson-section">
+        <div class="section-heading compact"><h2>CODE EXAMPLE</h2><span>Original example</span></div>
+        <div class="code-box">
+          <div class="code-title"><span>example.svg</span>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="Copied">&lt;built-in method copy of dict object at 0x7c63b9621d80&gt;</button>
+          </div>
+          <pre dir="ltr"><code><span class="syntax-tag">&lt;svg viewBox=&quot;0 0 100 80&quot;
+  aria-label=&quot;Outlined mountain&quot;&gt;</span>
+  <span class="syntax-tag">&lt;path d=&quot;M10 68 L39 20 L55 44
+    L68 30 L92 68 Z&quot;
+    fill=&quot;none&quot; stroke=&quot;currentColor&quot;
+    stroke-width=&quot;4&quot; stroke-linejoin=&quot;round&quot; /&gt;</span>
+<span class="syntax-tag">&lt;/svg&gt;</span></code></pre>
+        </div>
+      </section>
+      <section class="result-box">
+        <h2>Expected result</h2><p>A simple outlined mountain made from four straight segments.</p>
+      </section>
+      <section id="exercise" class="exercise-box">
+        <h2>Make it yours</h2><p>Change one coordinate to make the peak taller. Add a second path for a small sun.</p>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep in mind</h2>
+        <ul class="key-points"><li>M begins a subpath.</li><li>Z closes back to its start.</li><li>Keep path data readable with line breaks.</li></ul>
+      </section>
+      <section id="references" class="lesson-section">
+        <h2>Further reading</h2>
+        <ul class="reference-list">
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths" target="_blank" rel="noopener noreferrer">MDN: Paths <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep going</h2>
+        <div class="related-grid">
+            <a class="related-card" href="/lesson/svg-viewbox/">Give an SVG a scalable coordinate space →</a>
+            <a class="related-card" href="/lesson/svg-circle-rectangle/">Draw basic circles and rectangles →</a>
+        </div>
+      </section>
+      <nav class="lesson-pager" aria-label="Primary navigation">
+<a href="/lesson/svg-viewbox/"><span>Previous lesson</span><strong>Give an SVG a scalable coordinate space</strong></a><a class="pager-next" href="/lesson/svg-circle-rectangle/"><span>Next lesson</span><strong>Draw basic circles and rectangles</strong></a>      </nav>
+    </article>
+    <aside class="lesson-aside">
+      <p class="eyebrow">On this page</p>
+      <a href="#objective">What you’ll learn</a>
+      <a href="#lesson">Lesson</a>
+      <a href="#example">CODE EXAMPLE</a>
+      <a href="#exercise">Make it yours</a>
+      <a href="#references">Further reading</a>
+    </aside>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="/references/">References</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Feedback</a>
+        </nav>
+        <span class="footer-note">Your progress and favorites stay in this browser.</span>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,2440 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>مكتبة الدروس · Dev Code Resources</title>
+    <meta name="description" content="شروحات قصيرة ومركزة لما تبنيه كل يوم.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="مكتبة الدروس · Dev Code Resources">
+    <meta property="og:description" content="شروحات قصيرة ومركزة لما تبنيه كل يوم.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="مكتبة الدروس · Dev Code Resources">
+    <meta name="twitter:description" content="شروحات قصيرة ومركزة لما تبنيه كل يوم.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">ابدأ من هنا</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/ar/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="التنقل الرئيسي">
+          <a href="/ar/">الرئيسية</a>
+          <a href="/ar/learn/">الدروس</a>
+          <a href="/ar/paths/">مسارات التعلم</a>
+          <a href="/ar/projects/">المشاريع</a>
+          <a href="/ar/docs/">مركز المساعدة</a>
+        </nav>
+        <form class="top-search" action="/ar/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">ابحث في الدروس…</label>
+          <input id="global-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">لغة الواجهة</label>
+          <select id="language-switch" data-language-switch aria-label="لغة الواجهة">
+            <option value="/learn/" >EN · English</option>
+            <option value="/fr/learn/" >FR · Français</option>
+            <option value="/ar/learn/" selected>ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="تغيير المظهر" title="تغيير المظهر">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="افتح قائمة التنقل" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/ar/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">ابحث في الدروس…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="ابحث في الدروس…" data-global-search>
+          <button type="submit">ابحث في الدروس…</button>
+        </form>
+        <nav aria-label="التنقل الرئيسي">
+          <a href="/ar/">الرئيسية</a>
+          <a href="/ar/learn/">الدروس</a>
+          <a href="/ar/paths/">مسارات التعلم</a>
+          <a href="/ar/projects/">المشاريع</a>
+          <a href="/ar/docs/">مركز المساعدة</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section">
+  <header class="page-heading">
+    <p class="eyebrow">درساً منشوراً · 100</p>
+    <h1>مكتبة الدروس</h1>
+    <p class="lead">شروحات قصيرة ومركزة لما تبنيه كل يوم.</p>
+  </header>
+  <section class="filter-panel" aria-label="ابحث حسب الموضوع أو المهارة أو الكلمة">
+    <label class="field field-search">ابحث حسب الموضوع أو المهارة أو الكلمة
+      <input type="search" data-filter-search placeholder="ابحث في الدروس…">
+    </label>
+    <label class="field">التصفية حسب الموضوع
+      <select data-filter-category>
+        <option value="">كل الموضوعات</option>
+          <option value="All topics">All topics</option>
+          <option value="HTML">HTML</option>
+          <option value="CSS">CSS</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="SVG">SVG</option>
+          <option value="Web Fundamentals">أساسيات الويب</option>
+      </select>
+    </label>
+    <label class="field">التصفية حسب المستوى
+      <select data-filter-level>
+        <option value="">كل المستويات</option>
+        <option value="Beginner">مبتدئ</option>
+        <option value="Intermediate">متوسط</option>
+        <option value="Advanced">متقدم</option>
+      </select>
+    </label>
+  </section>
+  <section class="tag-filter-panel" aria-label="التصفية حسب الوسم">
+    <div class="eyebrow">التصفية حسب الوسم</div>
+    <div class="tag-options">
+        <button type="button" class="tag-choice" data-filter-tag="CSS" aria-pressed="false">CSS</button>
+        <button type="button" class="tag-choice" data-filter-tag="DOM" aria-pressed="false">DOM</button>
+        <button type="button" class="tag-choice" data-filter-tag="flexbox" aria-pressed="false">flexbox</button>
+        <button type="button" class="tag-choice" data-filter-tag="HTML" aria-pressed="false">HTML</button>
+        <button type="button" class="tag-choice" data-filter-tag="HTTP" aria-pressed="false">HTTP</button>
+        <button type="button" class="tag-choice" data-filter-tag="JavaScript" aria-pressed="false">JavaScript</button>
+        <button type="button" class="tag-choice" data-filter-tag="SVG" aria-pressed="false">SVG</button>
+        <button type="button" class="tag-choice" data-filter-tag="أبق عنوان" aria-pressed="false">أبق عنوان</button>
+        <button type="button" class="tag-choice" data-filter-tag="أدوات تحكم" aria-pressed="false">أدوات تحكم</button>
+        <button type="button" class="tag-choice" data-filter-tag="أساسيات الويب" aria-pressed="false">أساسيات الويب</button>
+        <button type="button" class="tag-choice" data-filter-tag="أشكال SVG" aria-pressed="false">أشكال SVG</button>
+        <button type="button" class="tag-choice" data-filter-tag="أضف عنصرا" aria-pressed="false">أضف عنصرا</button>
+        <button type="button" class="tag-choice" data-filter-tag="أعد استخدام" aria-pressed="false">أعد استخدام</button>
+        <button type="button" class="tag-choice" data-filter-tag="أنشئ رسائل" aria-pressed="false">أنشئ رسائل</button>
+        <button type="button" class="tag-choice" data-filter-tag="أنشئ شبكة" aria-pressed="false">أنشئ شبكة</button>
+        <button type="button" class="tag-choice" data-filter-tag="أنشئ قائمة" aria-pressed="false">أنشئ قائمة</button>
+        <button type="button" class="tag-choice" data-filter-tag="أنشئ محتوى" aria-pressed="false">أنشئ محتوى</button>
+        <button type="button" class="tag-choice" data-filter-tag="إعادة الاستخدام" aria-pressed="false">إعادة الاستخدام</button>
+        <button type="button" class="tag-choice" data-filter-tag="ابدأ بأساس" aria-pressed="false">ابدأ بأساس</button>
+        <button type="button" class="tag-choice" data-filter-tag="اجعل الفقرات" aria-pressed="false">اجعل الفقرات</button>
+        <button type="button" class="tag-choice" data-filter-tag="اجعل تركيز" aria-pressed="false">اجعل تركيز</button>
+        <button type="button" class="tag-choice" data-filter-tag="اجمع الشروط" aria-pressed="false">اجمع الشروط</button>
+        <button type="button" class="tag-choice" data-filter-tag="اجمع القيم" aria-pressed="false">اجمع القيم</button>
+        <button type="button" class="tag-choice" data-filter-tag="اجمع خيارات" aria-pressed="false">اجمع خيارات</button>
+        <button type="button" class="tag-choice" data-filter-tag="اجمع نصا" aria-pressed="false">اجمع نصا</button>
+        <button type="button" class="tag-choice" data-filter-tag="احتفظ بالعناصر" aria-pressed="false">احتفظ بالعناصر</button>
+        <button type="button" class="tag-choice" data-filter-tag="احتفظ بحالة" aria-pressed="false">احتفظ بحالة</button>
+        <button type="button" class="tag-choice" data-filter-tag="احتفظ بعلامات" aria-pressed="false">احتفظ بعلامات</button>
+        <button type="button" class="tag-choice" data-filter-tag="احفظ تفضيلا" aria-pressed="false">احفظ تفضيلا</button>
+        <button type="button" class="tag-choice" data-filter-tag="اختر النتيجة" aria-pressed="false">اختر النتيجة</button>
+        <button type="button" class="tag-choice" data-filter-tag="اختر نوع" aria-pressed="false">اختر نوع</button>
+        <button type="button" class="tag-choice" data-filter-tag="اختر وحدة" aria-pressed="false">اختر وحدة</button>
+        <button type="button" class="tag-choice" data-filter-tag="ادعم نظام" aria-pressed="false">ادعم نظام</button>
+        <button type="button" class="tag-choice" data-filter-tag="اربط الشكل" aria-pressed="false">اربط الشكل</button>
+        <button type="button" class="tag-choice" data-filter-tag="اربط رؤوس" aria-pressed="false">اربط رؤوس</button>
+        <button type="button" class="tag-choice" data-filter-tag="ارسم دوائر" aria-pressed="false">ارسم دوائر</button>
+        <button type="button" class="tag-choice" data-filter-tag="استخدم الترويسات" aria-pressed="false">استخدم الترويسات</button>
+        <button type="button" class="tag-choice" data-filter-tag="استخدم الخصائص" aria-pressed="false">استخدم الخصائص</button>
+        <button type="button" class="tag-choice" data-filter-tag="استخدم الوراثة" aria-pressed="false">استخدم الوراثة</button>
+        <button type="button" class="tag-choice" data-filter-tag="استخدم دوال" aria-pressed="false">استخدم دوال</button>
+        <button type="button" class="tag-choice" data-filter-tag="استخدم قيود" aria-pressed="false">استخدم قيود</button>
+        <button type="button" class="tag-choice" data-filter-tag="استخرج خصائص" aria-pressed="false">استخرج خصائص</button>
+        <button type="button" class="tag-choice" data-filter-tag="اعثر على" aria-pressed="false">اعثر على</button>
+        <button type="button" class="tag-choice" data-filter-tag="افتح مربع" aria-pressed="false">افتح مربع</button>
+        <button type="button" class="tag-choice" data-filter-tag="افصل تعبئة" aria-pressed="false">افصل تعبئة</button>
+        <button type="button" class="tag-choice" data-filter-tag="افهم تتالي" aria-pressed="false">افهم تتالي</button>
+        <button type="button" class="tag-choice" data-filter-tag="افهم حدود" aria-pressed="false">افهم حدود</button>
+        <button type="button" class="tag-choice" data-filter-tag="اقرأ أجزاء" aria-pressed="false">اقرأ أجزاء</button>
+        <button type="button" class="tag-choice" data-filter-tag="اقرأ الشيفرة" aria-pressed="false">اقرأ الشيفرة</button>
+        <button type="button" class="tag-choice" data-filter-tag="اقرأ عنصر" aria-pressed="false">اقرأ عنصر</button>
+        <button type="button" class="tag-choice" data-filter-tag="اقرأ قيم" aria-pressed="false">اقرأ قيم</button>
+        <button type="button" class="tag-choice" data-filter-tag="اكتب نصا" aria-pressed="false">اكتب نصا</button>
+        <button type="button" class="tag-choice" data-filter-tag="الأحداث" aria-pressed="false">الأحداث</button>
+        <button type="button" class="tag-choice" data-filter-tag="الإتاحة" aria-pressed="false">الإتاحة</button>
+        <button type="button" class="tag-choice" data-filter-tag="البيانات الجدولية" aria-pressed="false">البيانات الجدولية</button>
+        <button type="button" class="tag-choice" data-filter-tag="البيانات باستخدام" aria-pressed="false">البيانات باستخدام</button>
+        <button type="button" class="tag-choice" data-filter-tag="التخطيط" aria-pressed="false">التخطيط</button>
+        <button type="button" class="tag-choice" data-filter-tag="التخطيط باستخدام" aria-pressed="false">التخطيط باستخدام</button>
+        <button type="button" class="tag-choice" data-filter-tag="التنسيق" aria-pressed="false">التنسيق</button>
+        <button type="button" class="tag-choice" data-filter-tag="الدلالات" aria-pressed="false">الدلالات</button>
+        <button type="button" class="tag-choice" data-filter-tag="الدوال" aria-pressed="false">الدوال</button>
+        <button type="button" class="tag-choice" data-filter-tag="الروابط" aria-pressed="false">الروابط</button>
+        <button type="button" class="tag-choice" data-filter-tag="الشبكات" aria-pressed="false">الشبكات</button>
+        <button type="button" class="tag-choice" data-filter-tag="الشيفرة إلى" aria-pressed="false">الشيفرة إلى</button>
+        <button type="button" class="tag-choice" data-filter-tag="الصفحة بياناتها" aria-pressed="false">الصفحة بياناتها</button>
+        <button type="button" class="tag-choice" data-filter-tag="الصياغة" aria-pressed="false">الصياغة</button>
+        <button type="button" class="tag-choice" data-filter-tag="العناوين ترتيبا" aria-pressed="false">العناوين ترتيبا</button>
+        <button type="button" class="tag-choice" data-filter-tag="العنصر يستجيب" aria-pressed="false">العنصر يستجيب</button>
+        <button type="button" class="tag-choice" data-filter-tag="المتصفح" aria-pressed="false">المتصفح</button>
+        <button type="button" class="tag-choice" data-filter-tag="المتغيرات" aria-pressed="false">المتغيرات</button>
+        <button type="button" class="tag-choice" data-filter-tag="المحددات" aria-pressed="false">المحددات</button>
+        <button type="button" class="tag-choice" data-filter-tag="المسارات" aria-pressed="false">المسارات</button>
+        <button type="button" class="tag-choice" data-filter-tag="المسافات" aria-pressed="false">المسافات</button>
+        <button type="button" class="tag-choice" data-filter-tag="المصفوفات" aria-pressed="false">المصفوفات</button>
+        <button type="button" class="tag-choice" data-filter-tag="النقاط باستخدام" aria-pressed="false">النقاط باستخدام</button>
+        <button type="button" class="tag-choice" data-filter-tag="النماذج" aria-pressed="false">النماذج</button>
+        <button type="button" class="tag-choice" data-filter-tag="امنح SVG" aria-pressed="false">امنح SVG</button>
+        <button type="button" class="tag-choice" data-filter-tag="امنح التواريخ" aria-pressed="false">امنح التواريخ</button>
+        <button type="button" class="tag-choice" data-filter-tag="انتظر عدة" aria-pressed="false">انتظر عدة</button>
+        <button type="button" class="tag-choice" data-filter-tag="بنية المستند" aria-pressed="false">بنية المستند</button>
+        <button type="button" class="tag-choice" data-filter-tag="بيانات وصفية" aria-pressed="false">بيانات وصفية</button>
+        <button type="button" class="tag-choice" data-filter-tag="تتب كيفية" aria-pressed="false">تتب كيفية</button>
+        <button type="button" class="tag-choice" data-filter-tag="تحقق استجابة" aria-pressed="false">تحقق استجابة</button>
+        <button type="button" class="tag-choice" data-filter-tag="تحويل البيانات" aria-pressed="false">تحويل البيانات</button>
+        <button type="button" class="tag-choice" data-filter-tag="تدرج SVG" aria-pressed="false">تدرج SVG</button>
+        <button type="button" class="tag-choice" data-filter-tag="تعر متى" aria-pressed="false">تعر متى</button>
+        <button type="button" class="tag-choice" data-filter-tag="تغييرا صغيرا" aria-pressed="false">تغييرا صغيرا</button>
+        <button type="button" class="tag-choice" data-filter-tag="حافظ على" aria-pressed="false">حافظ على</button>
+        <button type="button" class="tag-choice" data-filter-tag="حالات التفاعل" aria-pressed="false">حالات التفاعل</button>
+        <button type="button" class="tag-choice" data-filter-tag="حجم العنوان" aria-pressed="false">حجم العنوان</button>
+        <button type="button" class="tag-choice" data-filter-tag="حدد قيمة" aria-pressed="false">حدد قيمة</button>
+        <button type="button" class="tag-choice" data-filter-tag="راع تفضيل" aria-pressed="false">راع تفضيل</button>
+        <button type="button" class="tag-choice" data-filter-tag="رسومات متجهة" aria-pressed="false">رسومات متجهة</button>
+        <button type="button" class="tag-choice" data-filter-tag="رموز HTTP" aria-pressed="false">رموز HTTP</button>
+        <button type="button" class="tag-choice" data-filter-tag="شارة نسبة" aria-pressed="false">شارة نسبة</button>
+        <button type="button" class="tag-choice" data-filter-tag="شارك القيم" aria-pressed="false">شارك القيم</button>
+        <button type="button" class="tag-choice" data-filter-tag="طابق طرق" aria-pressed="false">طابق طرق</button>
+        <button type="button" class="tag-choice" data-filter-tag="طابق نوع" aria-pressed="false">طابق نوع</button>
+        <button type="button" class="tag-choice" data-filter-tag="عالج العناصر" aria-pressed="false">عالج العناصر</button>
+        <button type="button" class="tag-choice" data-filter-tag="عالج الفشل" aria-pressed="false">عالج الفشل</button>
+        <button type="button" class="tag-choice" data-filter-tag="عالج المحتوى" aria-pressed="false">عالج المحتوى</button>
+        <button type="button" class="tag-choice" data-filter-tag="عناصر المستند" aria-pressed="false">عناصر المستند</button>
+        <button type="button" class="tag-choice" data-filter-tag="عنصرا عبر" aria-pressed="false">عنصرا عبر</button>
+        <button type="button" class="tag-choice" data-filter-tag="قائمة باستخدام" aria-pressed="false">قائمة باستخدام</button>
+        <button type="button" class="tag-choice" data-filter-tag="قارن block" aria-pressed="false">قارن block</button>
+        <button type="button" class="tag-choice" data-filter-tag="قارن القيم" aria-pressed="false">قارن القيم</button>
+        <button type="button" class="tag-choice" data-filter-tag="قارن تخصيص" aria-pressed="false">قارن تخصيص</button>
+        <button type="button" class="tag-choice" data-filter-tag="قيمة مخصصة" aria-pressed="false">قيمة مخصصة</button>
+        <button type="button" class="tag-choice" data-filter-tag="كرر مهمة" aria-pressed="false">كرر مهمة</button>
+        <button type="button" class="tag-choice" data-filter-tag="لغة محتوى" aria-pressed="false">لغة محتوى</button>
+        <button type="button" class="tag-choice" data-filter-tag="لوحة المفاتيح" aria-pressed="false">لوحة المفاتيح</button>
+        <button type="button" class="tag-choice" data-filter-tag="متجاوب" aria-pressed="false">متجاوب</button>
+        <button type="button" class="tag-choice" data-filter-tag="مصادر صور" aria-pressed="false">مصادر صور</button>
+        <button type="button" class="tag-choice" data-filter-tag="معالجة سيل" aria-pressed="false">معالجة سيل</button>
+    </div>
+  </section>
+  <div class="results-heading">
+    <p><strong data-result-count>100</strong> دروس</p>
+    <button class="text-button" type="button" data-clear-filters hidden>&lt;built-in method clear of dict object at 0x7c63b95cb3c0&gt;</button>
+  </div>
+  <div class="lesson-grid" data-lesson-grid>
+<article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="إنشاء مستند HTML دلالي امنح كل صفحة بنية واضحة يفهمها المتصفح وتقنيات المساعدة. HTML بنية المستند بيانات وصفية">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-document" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="إنشاء مستند HTML دلالي" aria-pressed="false" aria-label="حفظ الدرس: إنشاء مستند HTML دلالي">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-document/">إنشاء مستند HTML دلالي</a>
+  <p>امنح كل صفحة بنية واضحة يفهمها المتصفح وتقنيات المساعدة.</p>
+  <div class="tag-list">
+      <span class="tag">بنية المستند</span>
+      <span class="tag">بيانات وصفية</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/html-document/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-document" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="اختيار معالم دلالية صف وظيفة مناطق الصفحة باستخدام عناصر HTML الأصلية. HTML الدلالات الإتاحة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="semantic-landmarks" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اختيار معالم دلالية" aria-pressed="false" aria-label="حفظ الدرس: اختيار معالم دلالية">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/semantic-landmarks/">اختيار معالم دلالية</a>
+  <p>صف وظيفة مناطق الصفحة باستخدام عناصر HTML الأصلية.</p>
+  <div class="tag-list">
+      <span class="tag">الدلالات</span>
+      <span class="tag">الإتاحة</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/semantic-landmarks/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="semantic-landmarks" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="كتابة روابط واضحة بذاتها اجعل غرض الرابط مفهوماً من نصه وسياقه. HTML الإتاحة الروابط">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="accessible-links" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="كتابة روابط واضحة بذاتها" aria-pressed="false" aria-label="حفظ الدرس: كتابة روابط واضحة بذاتها">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/accessible-links/">كتابة روابط واضحة بذاتها</a>
+  <p>اجعل غرض الرابط مفهوماً من نصه وسياقه.</p>
+  <div class="tag-list">
+      <span class="tag">الإتاحة</span>
+      <span class="tag">الروابط</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/accessible-links/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="accessible-links" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="ربط تسميات النماذج بالحقول أنشئ نموذجاً صغيراً يسهل فهمه واستخدامه. HTML النماذج الإتاحة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="forms-labels" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="ربط تسميات النماذج بالحقول" aria-pressed="false" aria-label="حفظ الدرس: ربط تسميات النماذج بالحقول">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/forms-labels/">ربط تسميات النماذج بالحقول</a>
+  <p>أنشئ نموذجاً صغيراً يسهل فهمه واستخدامه.</p>
+  <div class="tag-list">
+      <span class="tag">النماذج</span>
+      <span class="tag">الإتاحة</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/forms-labels/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="forms-labels" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="رتّب العناوين ترتيباً مفيداً استخدم العناوين لوصف مخطط الصفحة. HTML HTML العناوين ترتيبا">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-heading-hierarchy" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="رتّب العناوين ترتيباً مفيداً" aria-pressed="false" aria-label="حفظ الدرس: رتّب العناوين ترتيباً مفيداً">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-heading-hierarchy/">رتّب العناوين ترتيباً مفيداً</a>
+  <p>استخدم العناوين لوصف مخطط الصفحة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">العناوين ترتيبا</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/html-heading-hierarchy/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-heading-hierarchy" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="اختر نوع القائمة المناسب ميّز الخطوات المرتبة والمجموعات باستخدام العناصر المناسبة. HTML HTML اختر نوع">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-lists" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اختر نوع القائمة المناسب" aria-pressed="false" aria-label="حفظ الدرس: اختر نوع القائمة المناسب">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-lists/">اختر نوع القائمة المناسب</a>
+  <p>ميّز الخطوات المرتبة والمجموعات باستخدام العناصر المناسبة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">اختر نوع</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/html-lists/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-lists" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="اكتب نصاً بديلاً مفيداً صف المعلومة التي تضيفها الصورة إلى الصفحة. HTML HTML اكتب نصا">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-images-alt" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اكتب نصاً بديلاً مفيداً" aria-pressed="false" aria-label="حفظ الدرس: اكتب نصاً بديلاً مفيداً">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-images-alt/">اكتب نصاً بديلاً مفيداً</a>
+  <p>صف المعلومة التي تضيفها الصورة إلى الصفحة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">اكتب نصا</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/html-images-alt/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-images-alt" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="اربط الشكل بتعليقه أبقِ الرسم وشرحه معاً في المستند. HTML HTML اربط الشكل">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-figure-caption" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اربط الشكل بتعليقه" aria-pressed="false" aria-label="حفظ الدرس: اربط الشكل بتعليقه">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-figure-caption/">اربط الشكل بتعليقه</a>
+  <p>أبقِ الرسم وشرحه معاً في المستند.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">اربط الشكل</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/html-figure-caption/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-figure-caption" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="امنح التواريخ معنى قابلاً للقراءة آلياً اربط التاريخ المقروء بقيمة datetime قابلة للمعالجة. HTML HTML امنح التواريخ">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-time-element" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="امنح التواريخ معنى قابلاً للقراءة آلياً" aria-pressed="false" aria-label="حفظ الدرس: امنح التواريخ معنى قابلاً للقراءة آلياً">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-time-element/">امنح التواريخ معنى قابلاً للقراءة آلياً</a>
+  <p>اربط التاريخ المقروء بقيمة datetime قابلة للمعالجة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">امنح التواريخ</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/html-time-element/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-time-element" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="أضف عنصراً أصلياً لإظهار التفاصيل اسمح للقارئ بإظهار معلومات إضافية باستخدام details وsummary. HTML HTML أضف عنصرا">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-details-summary" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="أضف عنصراً أصلياً لإظهار التفاصيل" aria-pressed="false" aria-label="حفظ الدرس: أضف عنصراً أصلياً لإظهار التفاصيل">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-details-summary/">أضف عنصراً أصلياً لإظهار التفاصيل</a>
+  <p>اسمح للقارئ بإظهار معلومات إضافية باستخدام details وsummary.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">أضف عنصرا</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/html-details-summary/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-details-summary" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="مثّل البيانات الجدولية باستخدام جدول استخدم الجدول عندما تعبّر الصفوف والأعمدة عن علاقات فعلية. HTML HTML البيانات الجدولية">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-data-tables" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="مثّل البيانات الجدولية باستخدام جدول" aria-pressed="false" aria-label="حفظ الدرس: مثّل البيانات الجدولية باستخدام جدول">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-data-tables/">مثّل البيانات الجدولية باستخدام جدول</a>
+  <p>استخدم الجدول عندما تعبّر الصفوف والأعمدة عن علاقات فعلية.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">البيانات الجدولية</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/html-data-tables/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-data-tables" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="اربط رؤوس الجدول بخلايا البيانات اجعل الجدول الأكبر مفهوماً عند قراءة كل خلية. HTML HTML اربط رؤوس">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-table-headers" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اربط رؤوس الجدول بخلايا البيانات" aria-pressed="false" aria-label="حفظ الدرس: اربط رؤوس الجدول بخلايا البيانات">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-table-headers/">اربط رؤوس الجدول بخلايا البيانات</a>
+  <p>اجعل الجدول الأكبر مفهوماً عند قراءة كل خلية.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">اربط رؤوس</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/html-table-headers/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-table-headers" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="اجمع خيارات النموذج المرتبطة امنح مجموعة أزرار الاختيار المرتبطة تسمية موحدة. HTML HTML اجمع خيارات">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-fieldset-legend" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اجمع خيارات النموذج المرتبطة" aria-pressed="false" aria-label="حفظ الدرس: اجمع خيارات النموذج المرتبطة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-fieldset-legend/">اجمع خيارات النموذج المرتبطة</a>
+  <p>امنح مجموعة أزرار الاختيار المرتبطة تسمية موحدة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">اجمع خيارات</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/html-fieldset-legend/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-fieldset-legend" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="أنشئ قائمة select مع تسمية اعرض مجموعة صغيرة من الخيارات المتبادلة. HTML HTML أنشئ قائمة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-select-options" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="أنشئ قائمة select مع تسمية" aria-pressed="false" aria-label="حفظ الدرس: أنشئ قائمة select مع تسمية">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-select-options/">أنشئ قائمة select مع تسمية</a>
+  <p>اعرض مجموعة صغيرة من الخيارات المتبادلة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">أنشئ قائمة</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/html-select-options/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-select-options" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="اجمع نصاً طويلاً باستخدام textarea أنشئ حقلاً متعدد الأسطر ومسمى لإجابة طويلة. HTML HTML اجمع نصا">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-textarea" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اجمع نصاً طويلاً باستخدام textarea" aria-pressed="false" aria-label="حفظ الدرس: اجمع نصاً طويلاً باستخدام textarea">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-textarea/">اجمع نصاً طويلاً باستخدام textarea</a>
+  <p>أنشئ حقلاً متعدد الأسطر ومسمى لإجابة طويلة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">اجمع نصا</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/html-textarea/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-textarea" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="اختر نوع الزر المناسب امنع الزر غير المخصص للإرسال من إرسال النموذج خطأً. HTML HTML اختر نوع">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-button-types" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اختر نوع الزر المناسب" aria-pressed="false" aria-label="حفظ الدرس: اختر نوع الزر المناسب">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-button-types/">اختر نوع الزر المناسب</a>
+  <p>امنع الزر غير المخصص للإرسال من إرسال النموذج خطأً.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">اختر نوع</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/html-button-types/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-button-types" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="طابق نوع الحقل مع القيمة استخدم أنواع الحقول الأصلية لتحسين الإدخال والتحقق. HTML HTML طابق نوع">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-input-types" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="طابق نوع الحقل مع القيمة" aria-pressed="false" aria-label="حفظ الدرس: طابق نوع الحقل مع القيمة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-input-types/">طابق نوع الحقل مع القيمة</a>
+  <p>استخدم أنواع الحقول الأصلية لتحسين الإدخال والتحقق.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">طابق نوع</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/html-input-types/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-input-types" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="استخدم قيود النماذج المدمجة زوّد المتصفح بقيود مفيدة قبل كتابة تحقق مخصص. HTML HTML استخدم قيود">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-form-validation" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="استخدم قيود النماذج المدمجة" aria-pressed="false" aria-label="حفظ الدرس: استخدم قيود النماذج المدمجة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-form-validation/">استخدم قيود النماذج المدمجة</a>
+  <p>زوّد المتصفح بقيود مفيدة قبل كتابة تحقق مخصص.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">استخدم قيود</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/html-form-validation/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-form-validation" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="لخّص الصفحة في بياناتها الوصفية أضف وصفاً موجزاً يمثّل محتوى الصفحة. HTML HTML الصفحة بياناتها">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-meta-description" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="لخّص الصفحة في بياناتها الوصفية" aria-pressed="false" aria-label="حفظ الدرس: لخّص الصفحة في بياناتها الوصفية">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-meta-description/">لخّص الصفحة في بياناتها الوصفية</a>
+  <p>أضف وصفاً موجزاً يمثّل محتوى الصفحة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">الصفحة بياناتها</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/html-meta-description/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-meta-description" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="حدّد لغة محتوى الصفحة ساعد المتصفح والتقنيات المساعدة على نطق النص بطريقة صحيحة. HTML HTML لغة محتوى">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-language-attributes" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="حدّد لغة محتوى الصفحة" aria-pressed="false" aria-label="حفظ الدرس: حدّد لغة محتوى الصفحة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-language-attributes/">حدّد لغة محتوى الصفحة</a>
+  <p>ساعد المتصفح والتقنيات المساعدة على نطق النص بطريقة صحيحة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">لغة محتوى</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/html-language-attributes/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-language-attributes" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="خزّن قيمة مخصصة صغيرة أرفق قيمة مخصصة غير مرئية لتقرأها الشيفرة. HTML HTML قيمة مخصصة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-data-attributes" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="خزّن قيمة مخصصة صغيرة" aria-pressed="false" aria-label="حفظ الدرس: خزّن قيمة مخصصة صغيرة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-data-attributes/">خزّن قيمة مخصصة صغيرة</a>
+  <p>أرفق قيمة مخصصة غير مرئية لتقرأها الشيفرة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">قيمة مخصصة</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/html-data-attributes/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-data-attributes" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="افتح مربع حوار أصلياً بطريقة متاحة استخدم dialog لتفاعل مؤقت ومحدد. HTML HTML افتح مربع">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-native-dialog" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="افتح مربع حوار أصلياً بطريقة متاحة" aria-pressed="false" aria-label="حفظ الدرس: افتح مربع حوار أصلياً بطريقة متاحة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-native-dialog/">افتح مربع حوار أصلياً بطريقة متاحة</a>
+  <p>استخدم dialog لتفاعل مؤقت ومحدد.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">افتح مربع</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/html-native-dialog/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-native-dialog" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="احتفظ بعلامات قابلة لإعادة الاستخدام في template خزّن HTML غير نشط لتنسخه JavaScript عند الحاجة. HTML HTML احتفظ بعلامات">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-template-element" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="احتفظ بعلامات قابلة لإعادة الاستخدام في template" aria-pressed="false" aria-label="حفظ الدرس: احتفظ بعلامات قابلة لإعادة الاستخدام في template">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-template-element/">احتفظ بعلامات قابلة لإعادة الاستخدام في template</a>
+  <p>خزّن HTML غير نشط لتنسخه JavaScript عند الحاجة.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">احتفظ بعلامات</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/html-template-element/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-template-element" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="وفّر مصادر صور متجاوبة دع المتصفح يختار مصدر الصورة المناسب لظروف العرض. HTML HTML مصادر صور">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-picture-sources" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="وفّر مصادر صور متجاوبة" aria-pressed="false" aria-label="حفظ الدرس: وفّر مصادر صور متجاوبة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-picture-sources/">وفّر مصادر صور متجاوبة</a>
+  <p>دع المتصفح يختار مصدر الصورة المناسب لظروف العرض.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">مصادر صور</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/html-picture-sources/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-picture-sources" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="وفّر أدوات تحكم بالوسائط ومتاحة ضمّن الصوت أو الفيديو مع أدوات تحكم وبديل نصي. HTML HTML أدوات تحكم">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-audio-video" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="وفّر أدوات تحكم بالوسائط ومتاحة" aria-pressed="false" aria-label="حفظ الدرس: وفّر أدوات تحكم بالوسائط ومتاحة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/html-audio-video/">وفّر أدوات تحكم بالوسائط ومتاحة</a>
+  <p>ضمّن الصوت أو الفيديو مع أدوات تحكم وبديل نصي.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">أدوات تحكم</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/html-audio-video/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-audio-video" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="استهداف العناصر بمحددات CSS استهدف عناصر الصفحة بوضوح واجعل الأنماط سهلة التعديل. CSS المحددات التنسيق">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-selectors" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="استهداف العناصر بمحددات CSS" aria-pressed="false" aria-label="حفظ الدرس: استهداف العناصر بمحددات CSS">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-selectors/">استهداف العناصر بمحددات CSS</a>
+  <p>استهدف عناصر الصفحة بوضوح واجعل الأنماط سهلة التعديل.</p>
+  <div class="tag-list">
+      <span class="tag">المحددات</span>
+      <span class="tag">التنسيق</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-selectors/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-selectors" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="فهم نموذج الصندوق في CSS توقّع المساحة التي يشغلها العنصر في الصفحة. CSS التخطيط المسافات">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="box-model" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="فهم نموذج الصندوق في CSS" aria-pressed="false" aria-label="حفظ الدرس: فهم نموذج الصندوق في CSS">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/box-model/">فهم نموذج الصندوق في CSS</a>
+  <p>توقّع المساحة التي يشغلها العنصر في الصفحة.</p>
+  <div class="tag-list">
+      <span class="tag">التخطيط</span>
+      <span class="tag">المسافات</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/box-model/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="box-model" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="محاذاة صف باستخدام Flexbox استخدم Flexbox لتوزيع العناصر على محور واحد. CSS التخطيط flexbox">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="flexbox-alignment" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="محاذاة صف باستخدام Flexbox" aria-pressed="false" aria-label="حفظ الدرس: محاذاة صف باستخدام Flexbox">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/flexbox-alignment/">محاذاة صف باستخدام Flexbox</a>
+  <p>استخدم Flexbox لتوزيع العناصر على محور واحد.</p>
+  <div class="tag-list">
+      <span class="tag">التخطيط</span>
+      <span class="tag">flexbox</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/flexbox-alignment/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="flexbox-alignment" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="تكييف التخطيط مع الحاوية أنشئ شبكة بطاقات تتكيف مع المساحة دون افتراض جهاز معين. CSS متجاوب الشبكات">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="responsive-layout" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="تكييف التخطيط مع الحاوية" aria-pressed="false" aria-label="حفظ الدرس: تكييف التخطيط مع الحاوية">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/responsive-layout/">تكييف التخطيط مع الحاوية</a>
+  <p>أنشئ شبكة بطاقات تتكيف مع المساحة دون افتراض جهاز معين.</p>
+  <div class="tag-list">
+      <span class="tag">متجاوب</span>
+      <span class="tag">الشبكات</span>
+  </div>
+  <div class="card-foot">
+    <span>8 دقائق قراءة</span>
+    <a href="/ar/lesson/responsive-layout/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="responsive-layout" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="افهم تتالي CSS اشرح سبب تغلّب تصريح مطابق على آخر. CSS CSS افهم تتالي">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-cascade-order" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="افهم تتالي CSS" aria-pressed="false" aria-label="حفظ الدرس: افهم تتالي CSS">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-cascade-order/">افهم تتالي CSS</a>
+  <p>اشرح سبب تغلّب تصريح مطابق على آخر.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">افهم تتالي</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-cascade-order/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-cascade-order" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="قارن تخصيص المحددات اختر محدداً ينسق العنصر المقصود دون وزن زائد. CSS CSS قارن تخصيص">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-specificity" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="قارن تخصيص المحددات" aria-pressed="false" aria-label="حفظ الدرس: قارن تخصيص المحددات">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-specificity/">قارن تخصيص المحددات</a>
+  <p>اختر محدداً ينسق العنصر المقصود دون وزن زائد.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">قارن تخصيص</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/css-specificity/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-specificity" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="استخدم الوراثة لأنماط النص المشتركة اضبط خصائص النص المشتركة مرة واحدة على عنصر أب مناسب. CSS CSS استخدم الوراثة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-inheritance" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="استخدم الوراثة لأنماط النص المشتركة" aria-pressed="false" aria-label="حفظ الدرس: استخدم الوراثة لأنماط النص المشتركة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-inheritance/">استخدم الوراثة لأنماط النص المشتركة</a>
+  <p>اضبط خصائص النص المشتركة مرة واحدة على عنصر أب مناسب.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">استخدم الوراثة</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-inheritance/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-inheritance" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="شارك القيم باستخدام الخصائص المخصصة عرّف قيمة تصميم مرة واحدة وأعد استخدامها في القواعد. CSS CSS شارك القيم">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-custom-properties" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="شارك القيم باستخدام الخصائص المخصصة" aria-pressed="false" aria-label="حفظ الدرس: شارك القيم باستخدام الخصائص المخصصة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-custom-properties/">شارك القيم باستخدام الخصائص المخصصة</a>
+  <p>عرّف قيمة تصميم مرة واحدة وأعد استخدامها في القواعد.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">شارك القيم</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/css-custom-properties/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-custom-properties" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="اختر وحدة تناسب الغرض استخدم الوحدات النسبية عندما يتحكم المحتوى أو إطار العرض بالحجم. CSS CSS اختر وحدة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-relative-units" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اختر وحدة تناسب الغرض" aria-pressed="false" aria-label="حفظ الدرس: اختر وحدة تناسب الغرض">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-relative-units/">اختر وحدة تناسب الغرض</a>
+  <p>استخدم الوحدات النسبية عندما يتحكم المحتوى أو إطار العرض بالحجم.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">اختر وحدة</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-relative-units/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-relative-units" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="قارن block وinline وinline-block توقع كيفية مشاركة العنصر في التدفق العادي. CSS CSS قارن block">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-display-modes" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="قارن block وinline وinline-block" aria-pressed="false" aria-label="حفظ الدرس: قارن block وinline وinline-block">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-display-modes/">قارن block وinline وinline-block</a>
+  <p>توقع كيفية مشاركة العنصر في التدفق العادي.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">قارن block</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-display-modes/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-display-modes" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="أنشئ شبكة بطاقات متجاوبة دع الشبكة تختار عدد الأعمدة التي تناسب الحاوية. CSS CSS أنشئ شبكة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-grid-columns" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="أنشئ شبكة بطاقات متجاوبة" aria-pressed="false" aria-label="حفظ الدرس: أنشئ شبكة بطاقات متجاوبة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-grid-columns/">أنشئ شبكة بطاقات متجاوبة</a>
+  <p>دع الشبكة تختار عدد الأعمدة التي تناسب الحاوية.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">أنشئ شبكة</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/css-grid-columns/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-grid-columns" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="مدّد عنصراً عبر مسارات الشبكة تحكم في موضع بطاقة مميزة ضمن تخطيط ثنائي الأبعاد. CSS CSS عنصرا عبر">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-grid-placement" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="مدّد عنصراً عبر مسارات الشبكة" aria-pressed="false" aria-label="حفظ الدرس: مدّد عنصراً عبر مسارات الشبكة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-grid-placement/">مدّد عنصراً عبر مسارات الشبكة</a>
+  <p>تحكم في موضع بطاقة مميزة ضمن تخطيط ثنائي الأبعاد.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">عنصرا عبر</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/css-grid-placement/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-grid-placement" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="ضع شارة نسبةً إلى بطاقة اختر سياق التموضع وثبّت عنصراً صغيراً فوق غيره. CSS CSS شارة نسبة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-positioning" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="ضع شارة نسبةً إلى بطاقة" aria-pressed="false" aria-label="حفظ الدرس: ضع شارة نسبةً إلى بطاقة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-positioning/">ضع شارة نسبةً إلى بطاقة</a>
+  <p>اختر سياق التموضع وثبّت عنصراً صغيراً فوق غيره.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">شارة نسبة</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/css-positioning/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-positioning" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="أبقِ عنوان القسم ظاهراً أثناء التمرير استخدم sticky دون إخراج العنصر من تدفق الصفحة. CSS CSS أبق عنوان">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-sticky" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="أبقِ عنوان القسم ظاهراً أثناء التمرير" aria-pressed="false" aria-label="حفظ الدرس: أبقِ عنوان القسم ظاهراً أثناء التمرير">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-sticky/">أبقِ عنوان القسم ظاهراً أثناء التمرير</a>
+  <p>استخدم sticky دون إخراج العنصر من تدفق الصفحة.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">أبق عنوان</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-sticky/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-sticky" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="عالج المحتوى الذي يتجاوز حدود الصندوق اختر سلوكاً يبقي المحتوى الطويل متاحاً. CSS CSS عالج المحتوى">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-overflow" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="عالج المحتوى الذي يتجاوز حدود الصندوق" aria-pressed="false" aria-label="حفظ الدرس: عالج المحتوى الذي يتجاوز حدود الصندوق">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-overflow/">عالج المحتوى الذي يتجاوز حدود الصندوق</a>
+  <p>اختر سلوكاً يبقي المحتوى الطويل متاحاً.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">عالج المحتوى</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-overflow/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-overflow" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="اجعل الفقرات مريحة للقراءة قلل طول السطر لمساعدة القارئ على تتبع النص. CSS CSS اجعل الفقرات">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-text-measure" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اجعل الفقرات مريحة للقراءة" aria-pressed="false" aria-label="حفظ الدرس: اجعل الفقرات مريحة للقراءة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-text-measure/">اجعل الفقرات مريحة للقراءة</a>
+  <p>قلل طول السطر لمساعدة القارئ على تتبع النص.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">اجعل الفقرات</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/css-text-measure/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-text-measure" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="غيّر حجم العنوان بسلاسة باستخدام clamp حدد حجماً أدنى ومتدرجاً وأقصى للخط. CSS CSS حجم العنوان">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-fluid-type" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="غيّر حجم العنوان بسلاسة باستخدام clamp" aria-pressed="false" aria-label="حفظ الدرس: غيّر حجم العنوان بسلاسة باستخدام clamp">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-fluid-type/">غيّر حجم العنوان بسلاسة باستخدام clamp</a>
+  <p>حدد حجماً أدنى ومتدرجاً وأقصى للخط.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">حجم العنوان</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/css-fluid-type/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-fluid-type" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="اجعل تركيز لوحة المفاتيح واضحاً أبقِ مؤشراً مرئياً للتركيز على العناصر التفاعلية. CSS CSS اجعل تركيز">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-focus-visible" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اجعل تركيز لوحة المفاتيح واضحاً" aria-pressed="false" aria-label="حفظ الدرس: اجعل تركيز لوحة المفاتيح واضحاً">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-focus-visible/">اجعل تركيز لوحة المفاتيح واضحاً</a>
+  <p>أبقِ مؤشراً مرئياً للتركيز على العناصر التفاعلية.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">اجعل تركيز</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-focus-visible/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-focus-visible" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="نسّق حالات التفاعل بأشباه الفئات ميّز بصرياً حالات hover وfocus وdisabled. CSS CSS حالات التفاعل">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-state-pseudo-classes" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="نسّق حالات التفاعل بأشباه الفئات" aria-pressed="false" aria-label="حفظ الدرس: نسّق حالات التفاعل بأشباه الفئات">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-state-pseudo-classes/">نسّق حالات التفاعل بأشباه الفئات</a>
+  <p>ميّز بصرياً حالات hover وfocus وdisabled.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">حالات التفاعل</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-state-pseudo-classes/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-state-pseudo-classes" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="حرّك تغييراً صغيراً في الحالة استخدم انتقالاً قصيراً لتسهيل متابعة تغير الحالة. CSS CSS تغييرا صغيرا">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-transitions" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="حرّك تغييراً صغيراً في الحالة" aria-pressed="false" aria-label="حفظ الدرس: حرّك تغييراً صغيراً في الحالة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-transitions/">حرّك تغييراً صغيراً في الحالة</a>
+  <p>استخدم انتقالاً قصيراً لتسهيل متابعة تغير الحالة.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">تغييرا صغيرا</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-transitions/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-transitions" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="راعِ تفضيل تقليل الحركة قلل الحركة غير الضرورية عندما يطلب النظام ذلك. CSS CSS راع تفضيل">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-reduced-motion" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="راعِ تفضيل تقليل الحركة" aria-pressed="false" aria-label="حفظ الدرس: راعِ تفضيل تقليل الحركة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-reduced-motion/">راعِ تفضيل تقليل الحركة</a>
+  <p>قلل الحركة غير الضرورية عندما يطلب النظام ذلك.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">راع تفضيل</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-reduced-motion/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-reduced-motion" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="كيّف التخطيط باستخدام media query غيّر التخطيط عندما يتجاوز إطار العرض حداً مناسباً. CSS CSS التخطيط باستخدام">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-media-queries" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="كيّف التخطيط باستخدام media query" aria-pressed="false" aria-label="حفظ الدرس: كيّف التخطيط باستخدام media query">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-media-queries/">كيّف التخطيط باستخدام media query</a>
+  <p>غيّر التخطيط عندما يتجاوز إطار العرض حداً مناسباً.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">التخطيط باستخدام</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/css-media-queries/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-media-queries" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Advanced"
+  data-search="دع العنصر يستجيب لحاويته استخدم container query عندما يعتمد العنصر على مساحته الخاصة. CSS CSS العنصر يستجيب">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-container-queries" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="دع العنصر يستجيب لحاويته" aria-pressed="false" aria-label="حفظ الدرس: دع العنصر يستجيب لحاويته">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-container-queries/">دع العنصر يستجيب لحاويته</a>
+  <p>استخدم container query عندما يعتمد العنصر على مساحته الخاصة.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">العنصر يستجيب</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/css-container-queries/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-container-queries" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="استخدم الخصائص المنطقية لاتجاه الكتابة اجعل المسافات تتبع اتجاه الكتابة دون قواعد RTL منفصلة. CSS CSS استخدم الخصائص">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-logical-properties" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="استخدم الخصائص المنطقية لاتجاه الكتابة" aria-pressed="false" aria-label="حفظ الدرس: استخدم الخصائص المنطقية لاتجاه الكتابة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-logical-properties/">استخدم الخصائص المنطقية لاتجاه الكتابة</a>
+  <p>اجعل المسافات تتبع اتجاه الكتابة دون قواعد RTL منفصلة.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">استخدم الخصائص</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-logical-properties/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-logical-properties" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="ادعم نظام ألوان المتصفح أخبر المتصفح بأنظمة الألوان التي تدعمها الصفحة. CSS CSS ادعم نظام">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-color-scheme" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="ادعم نظام ألوان المتصفح" aria-pressed="false" aria-label="حفظ الدرس: ادعم نظام ألوان المتصفح">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/css-color-scheme/">ادعم نظام ألوان المتصفح</a>
+  <p>أخبر المتصفح بأنظمة الألوان التي تدعمها الصفحة.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">ادعم نظام</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/css-color-scheme/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-color-scheme" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="تسمية القيم باستخدام const وlet خزّن القيم بأسماء توضّح دورها. JavaScript المتغيرات الصياغة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-variables" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="تسمية القيم باستخدام const وlet" aria-pressed="false" aria-label="حفظ الدرس: تسمية القيم باستخدام const وlet">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-variables/">تسمية القيم باستخدام const وlet</a>
+  <p>خزّن القيم بأسماء توضّح دورها.</p>
+  <div class="tag-list">
+      <span class="tag">المتغيرات</span>
+      <span class="tag">الصياغة</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-variables/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-variables" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="إنشاء دالة قابلة لإعادة الاستخدام حوّل عملية متكررة إلى دالة واضحة. JavaScript الدوال إعادة الاستخدام">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-functions" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="إنشاء دالة قابلة لإعادة الاستخدام" aria-pressed="false" aria-label="حفظ الدرس: إنشاء دالة قابلة لإعادة الاستخدام">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-functions/">إنشاء دالة قابلة لإعادة الاستخدام</a>
+  <p>حوّل عملية متكررة إلى دالة واضحة.</p>
+  <div class="tag-list">
+      <span class="tag">الدوال</span>
+      <span class="tag">إعادة الاستخدام</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/js-functions/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-functions" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="تحويل قائمة باستخدام map أنشئ مصفوفة جديدة عبر تحويل كل قيمة في مصفوفة موجودة. JavaScript المصفوفات تحويل البيانات">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-map" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="تحويل قائمة باستخدام map" aria-pressed="false" aria-label="حفظ الدرس: تحويل قائمة باستخدام map">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-array-map/">تحويل قائمة باستخدام map</a>
+  <p>أنشئ مصفوفة جديدة عبر تحويل كل قيمة في مصفوفة موجودة.</p>
+  <div class="tag-list">
+      <span class="tag">المصفوفات</span>
+      <span class="tag">تحويل البيانات</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/js-array-map/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-map" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="الاستجابة للنقر على زر اربط عنصراً متاحاً بتحديث صغير في DOM. JavaScript الأحداث DOM">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-dom-events" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="الاستجابة للنقر على زر" aria-pressed="false" aria-label="حفظ الدرس: الاستجابة للنقر على زر">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-dom-events/">الاستجابة للنقر على زر</a>
+  <p>اربط عنصراً متاحاً بتحديث صغير في DOM.</p>
+  <div class="tag-list">
+      <span class="tag">الأحداث</span>
+      <span class="tag">DOM</span>
+  </div>
+  <div class="card-foot">
+    <span>8 دقائق قراءة</span>
+    <a href="/ar/lesson/js-dom-events/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-dom-events" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="استخدم دوال نصية مفيدة وحّد تنسيق النص قبل مقارنته أو عرضه. JavaScript JavaScript استخدم دوال">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-strings" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="استخدم دوال نصية مفيدة" aria-pressed="false" aria-label="حفظ الدرس: استخدم دوال نصية مفيدة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-strings/">استخدم دوال نصية مفيدة</a>
+  <p>وحّد تنسيق النص قبل مقارنته أو عرضه.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">استخدم دوال</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/js-strings/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-strings" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="أنشئ رسائل مقروءة بالقوالب النصية أدرج القيم في النص دون دمج يدوي. JavaScript JavaScript أنشئ رسائل">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-template-literals" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="أنشئ رسائل مقروءة بالقوالب النصية" aria-pressed="false" aria-label="حفظ الدرس: أنشئ رسائل مقروءة بالقوالب النصية">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-template-literals/">أنشئ رسائل مقروءة بالقوالب النصية</a>
+  <p>أدرج القيم في النص دون دمج يدوي.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">أنشئ رسائل</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/js-template-literals/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-template-literals" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="اختر النتيجة باستخدام شرط نفّذ فرعاً مختلفاً عندما تحقق القيمة شرطاً واضحاً. JavaScript JavaScript اختر النتيجة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-conditionals" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اختر النتيجة باستخدام شرط" aria-pressed="false" aria-label="حفظ الدرس: اختر النتيجة باستخدام شرط">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-conditionals/">اختر النتيجة باستخدام شرط</a>
+  <p>نفّذ فرعاً مختلفاً عندما تحقق القيمة شرطاً واضحاً.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">اختر النتيجة</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-conditionals/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-conditionals" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="قارن القيم دون مفاجآت النوع استخدم المساواة الصارمة لمقارنة القيمة والنوع. JavaScript JavaScript قارن القيم">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-comparisons" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="قارن القيم دون مفاجآت النوع" aria-pressed="false" aria-label="حفظ الدرس: قارن القيم دون مفاجآت النوع">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-comparisons/">قارن القيم دون مفاجآت النوع</a>
+  <p>استخدم المساواة الصارمة لمقارنة القيمة والنوع.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">قارن القيم</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-comparisons/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-comparisons" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="اجمع الشروط بالمنطق البولياني اشترط تحقق عدة شروط قبل تفعيل إجراء. JavaScript JavaScript اجمع الشروط">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-boolean-logic" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اجمع الشروط بالمنطق البولياني" aria-pressed="false" aria-label="حفظ الدرس: اجمع الشروط بالمنطق البولياني">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-boolean-logic/">اجمع الشروط بالمنطق البولياني</a>
+  <p>اشترط تحقق عدة شروط قبل تفعيل إجراء.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">اجمع الشروط</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-boolean-logic/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-boolean-logic" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="احتفظ بالعناصر المطابقة باستخدام filter أنشئ قائمة جديدة بالعناصر التي تحقق شرطاً. JavaScript JavaScript احتفظ بالعناصر">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-filter" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="احتفظ بالعناصر المطابقة باستخدام filter" aria-pressed="false" aria-label="حفظ الدرس: احتفظ بالعناصر المطابقة باستخدام filter">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-array-filter/">احتفظ بالعناصر المطابقة باستخدام filter</a>
+  <p>أنشئ قائمة جديدة بالعناصر التي تحقق شرطاً.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">احتفظ بالعناصر</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-array-filter/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-filter" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="اعثر على أول عنصر مطابق استرجع عنصراً من المصفوفة باستخدام شرط واضح. JavaScript JavaScript اعثر على">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-find" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اعثر على أول عنصر مطابق" aria-pressed="false" aria-label="حفظ الدرس: اعثر على أول عنصر مطابق">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-array-find/">اعثر على أول عنصر مطابق</a>
+  <p>استرجع عنصراً من المصفوفة باستخدام شرط واضح.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">اعثر على</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-array-find/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-find" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="لخّص قائمة باستخدام reduce اجمع عناصر مجموعة في قيمة واحدة مع تحديد قيمة ابتدائية. JavaScript JavaScript قائمة باستخدام">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-reduce" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="لخّص قائمة باستخدام reduce" aria-pressed="false" aria-label="حفظ الدرس: لخّص قائمة باستخدام reduce">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-array-reduce/">لخّص قائمة باستخدام reduce</a>
+  <p>اجمع عناصر مجموعة في قيمة واحدة مع تحديد قيمة ابتدائية.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">قائمة باستخدام</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/js-array-reduce/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-reduce" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="اجمع القيم المرتبطة في كائن مثّل العنصر بخصائص مسماة بدلاً من قيم مرتبة. JavaScript JavaScript اجمع القيم">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-objects" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اجمع القيم المرتبطة في كائن" aria-pressed="false" aria-label="حفظ الدرس: اجمع القيم المرتبطة في كائن">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-objects/">اجمع القيم المرتبطة في كائن</a>
+  <p>مثّل العنصر بخصائص مسماة بدلاً من قيم مرتبة.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">اجمع القيم</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-objects/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-objects" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="استخرج خصائص الكائن بالتفكيك اقرأ عدة خصائص مسماة في متغيرات محلية. JavaScript JavaScript استخرج خصائص">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-destructuring" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="استخرج خصائص الكائن بالتفكيك" aria-pressed="false" aria-label="حفظ الدرس: استخرج خصائص الكائن بالتفكيك">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-destructuring/">استخرج خصائص الكائن بالتفكيك</a>
+  <p>اقرأ عدة خصائص مسماة في متغيرات محلية.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">استخرج خصائص</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-destructuring/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-destructuring" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="حدد قيمة افتراضية مفيدة للمعامل اجعل الدالة تتعامل مع وسيط محذوف بشكل متوقع. JavaScript JavaScript حدد قيمة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-default-parameters" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="حدد قيمة افتراضية مفيدة للمعامل" aria-pressed="false" aria-label="حفظ الدرس: حدد قيمة افتراضية مفيدة للمعامل">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-default-parameters/">حدد قيمة افتراضية مفيدة للمعامل</a>
+  <p>اجعل الدالة تتعامل مع وسيط محذوف بشكل متوقع.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">حدد قيمة</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-default-parameters/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-default-parameters" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="كرر مهمة باستخدام حلقة معدودة نفّذ كتلة برمجية عدداً معروفاً من المرات. JavaScript JavaScript كرر مهمة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-loops" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="كرر مهمة باستخدام حلقة معدودة" aria-pressed="false" aria-label="حفظ الدرس: كرر مهمة باستخدام حلقة معدودة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-loops/">كرر مهمة باستخدام حلقة معدودة</a>
+  <p>نفّذ كتلة برمجية عدداً معروفاً من المرات.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">كرر مهمة</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-loops/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-loops" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="اقرأ كل عنصر باستخدام for...of مرّر على قيم المصفوفة دون إدارة فهرس يدوياً. JavaScript JavaScript اقرأ عنصر">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-for-of" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اقرأ كل عنصر باستخدام for...of" aria-pressed="false" aria-label="حفظ الدرس: اقرأ كل عنصر باستخدام for...of">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-for-of/">اقرأ كل عنصر باستخدام for...of</a>
+  <p>مرّر على قيم المصفوفة دون إدارة فهرس يدوياً.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">اقرأ عنصر</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/js-for-of/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-for-of" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="احتفظ بحالة خاصة داخل الإغلاق أعد دالة تتذكر قيمة من النطاق الخارجي. JavaScript JavaScript احتفظ بحالة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-scope-closures" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="احتفظ بحالة خاصة داخل الإغلاق" aria-pressed="false" aria-label="حفظ الدرس: احتفظ بحالة خاصة داخل الإغلاق">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-scope-closures/">احتفظ بحالة خاصة داخل الإغلاق</a>
+  <p>أعد دالة تتذكر قيمة من النطاق الخارجي.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">احتفظ بحالة</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/js-scope-closures/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-scope-closures" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="عالج الفشل باستخدام try وcatch اعرض بديلاً مفيداً عندما قد ترمي العملية خطأ. JavaScript JavaScript عالج الفشل">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-error-handling" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="عالج الفشل باستخدام try وcatch" aria-pressed="false" aria-label="حفظ الدرس: عالج الفشل باستخدام try وcatch">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-error-handling/">عالج الفشل باستخدام try وcatch</a>
+  <p>اعرض بديلاً مفيداً عندما قد ترمي العملية خطأ.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">عالج الفشل</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/js-error-handling/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-error-handling" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="حوّل البيانات باستخدام دوال JSON حوّل كائن بيانات عادياً إلى نص ثم حلله بأمان. JavaScript JavaScript البيانات باستخدام">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-json" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="حوّل البيانات باستخدام دوال JSON" aria-pressed="false" aria-label="حفظ الدرس: حوّل البيانات باستخدام دوال JSON">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-json/">حوّل البيانات باستخدام دوال JSON</a>
+  <p>حوّل كائن بيانات عادياً إلى نص ثم حلله بأمان.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">البيانات باستخدام</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-json/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-json" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="احفظ تفضيلاً صغيراً في المتصفح احفظ نصاً غير حساس واستعده في الزيارة التالية. JavaScript JavaScript احفظ تفضيلا">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-local-storage" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="احفظ تفضيلاً صغيراً في المتصفح" aria-pressed="false" aria-label="حفظ الدرس: احفظ تفضيلاً صغيراً في المتصفح">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-local-storage/">احفظ تفضيلاً صغيراً في المتصفح</a>
+  <p>احفظ نصاً غير حساس واستعده في الزيارة التالية.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">احفظ تفضيلا</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/js-local-storage/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-local-storage" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="حدّد عناصر من المستند اعثر على عنصر أو مجموعة عناصر باستخدام محدد. JavaScript JavaScript عناصر المستند">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-dom-query" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="حدّد عناصر من المستند" aria-pressed="false" aria-label="حفظ الدرس: حدّد عناصر من المستند">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-dom-query/">حدّد عناصر من المستند</a>
+  <p>اعثر على عنصر أو مجموعة عناصر باستخدام محدد.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">عناصر المستند</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-dom-query/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-dom-query" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="أنشئ محتوى DOM باستخدام textContent أنشئ عنصراً دون تفسير نص المستخدم كـ HTML. JavaScript JavaScript أنشئ محتوى">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-dom-create" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="أنشئ محتوى DOM باستخدام textContent" aria-pressed="false" aria-label="حفظ الدرس: أنشئ محتوى DOM باستخدام textContent">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-dom-create/">أنشئ محتوى DOM باستخدام textContent</a>
+  <p>أنشئ عنصراً دون تفسير نص المستخدم كـ HTML.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">أنشئ محتوى</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/js-dom-create/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-dom-create" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="عالج العناصر المتكررة بتفويض الأحداث استمع إلى عنصر أب ثابت وحدد العنصر الفرعي الذي تم تفعيله. JavaScript JavaScript عالج العناصر">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-event-delegation" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="عالج العناصر المتكررة بتفويض الأحداث" aria-pressed="false" aria-label="حفظ الدرس: عالج العناصر المتكررة بتفويض الأحداث">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-event-delegation/">عالج العناصر المتكررة بتفويض الأحداث</a>
+  <p>استمع إلى عنصر أب ثابت وحدد العنصر الفرعي الذي تم تفعيله.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">عالج العناصر</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/js-event-delegation/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-event-delegation" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="اقرأ قيم النموذج عند الإرسال استخدم حدث submit وFormData لمعالجة نموذج صغير. JavaScript JavaScript اقرأ قيم">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-form-submit" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اقرأ قيم النموذج عند الإرسال" aria-pressed="false" aria-label="حفظ الدرس: اقرأ قيم النموذج عند الإرسال">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-form-submit/">اقرأ قيم النموذج عند الإرسال</a>
+  <p>استخدم حدث submit وFormData لمعالجة نموذج صغير.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">اقرأ قيم</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/js-form-submit/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-form-submit" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="تحقق من استجابة fetch قبل استخدامها اطلب JSON وميّز أخطاء HTTP عن أخطاء الشبكة. JavaScript JavaScript تحقق استجابة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-fetch-basics" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="تحقق من استجابة fetch قبل استخدامها" aria-pressed="false" aria-label="حفظ الدرس: تحقق من استجابة fetch قبل استخدامها">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-fetch-basics/">تحقق من استجابة fetch قبل استخدامها</a>
+  <p>اطلب JSON وميّز أخطاء HTTP عن أخطاء الشبكة.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">تحقق استجابة</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/js-fetch-basics/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-fetch-basics" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="اقرأ الشيفرة غير المتزامنة باستخدام async وawait انتظر نتيجة الوعد داخل دالة غير متزامنة. JavaScript JavaScript اقرأ الشيفرة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-async-await" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اقرأ الشيفرة غير المتزامنة باستخدام async وawait" aria-pressed="false" aria-label="حفظ الدرس: اقرأ الشيفرة غير المتزامنة باستخدام async وawait">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-async-await/">اقرأ الشيفرة غير المتزامنة باستخدام async وawait</a>
+  <p>انتظر نتيجة الوعد داخل دالة غير متزامنة.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">اقرأ الشيفرة</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/js-async-await/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-async-await" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="انتظر عدة وعود مستقلة معاً نفّذ الطلبات غير المرتبطة بالتوازي باستخدام Promise.all. JavaScript JavaScript انتظر عدة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-promises-all" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="انتظر عدة وعود مستقلة معاً" aria-pressed="false" aria-label="حفظ الدرس: انتظر عدة وعود مستقلة معاً">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-promises-all/">انتظر عدة وعود مستقلة معاً</a>
+  <p>نفّذ الطلبات غير المرتبطة بالتوازي باستخدام Promise.all.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">انتظر عدة</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/js-promises-all/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-promises-all" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="قسّم الشيفرة إلى وحدات JavaScript صدّر دالة مساعدة مركزة واستوردها حيث تستخدم. JavaScript JavaScript الشيفرة إلى">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-modules" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="قسّم الشيفرة إلى وحدات JavaScript" aria-pressed="false" aria-label="حفظ الدرس: قسّم الشيفرة إلى وحدات JavaScript">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-modules/">قسّم الشيفرة إلى وحدات JavaScript</a>
+  <p>صدّر دالة مساعدة مركزة واستوردها حيث تستخدم.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">الشيفرة إلى</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/js-modules/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-modules" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="أخّر معالجة سيل سريع من أحداث الإدخال نفّذ البحث المكلف بعد توقف الكتابة بدلاً من كل ضغطة. JavaScript JavaScript معالجة سيل">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-debounce" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="أخّر معالجة سيل سريع من أحداث الإدخال" aria-pressed="false" aria-label="حفظ الدرس: أخّر معالجة سيل سريع من أحداث الإدخال">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/js-debounce/">أخّر معالجة سيل سريع من أحداث الإدخال</a>
+  <p>نفّذ البحث المكلف بعد توقف الكتابة بدلاً من كل ضغطة.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">معالجة سيل</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/js-debounce/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-debounce" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="إنشاء مساحة إحداثيات SVG قابلة للتحجيم ارسم شكلاً متجهياً بسيطاً يبقى واضحاً عند تغيير الحجم. SVG SVG رسومات متجهة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-viewbox" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="إنشاء مساحة إحداثيات SVG قابلة للتحجيم" aria-pressed="false" aria-label="حفظ الدرس: إنشاء مساحة إحداثيات SVG قابلة للتحجيم">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/svg-viewbox/">إنشاء مساحة إحداثيات SVG قابلة للتحجيم</a>
+  <p>ارسم شكلاً متجهياً بسيطاً يبقى واضحاً عند تغيير الحجم.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">رسومات متجهة</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/svg-viewbox/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-viewbox" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="قراءة مسار SVG مختصر افهم أوامر التحريك والخطوط في المسار. SVG SVG المسارات">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-path-basics" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="قراءة مسار SVG مختصر" aria-pressed="false" aria-label="حفظ الدرس: قراءة مسار SVG مختصر">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/svg-path-basics/">قراءة مسار SVG مختصر</a>
+  <p>افهم أوامر التحريك والخطوط في المسار.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">المسارات</span>
+  </div>
+  <div class="card-foot">
+    <span>8 دقائق قراءة</span>
+    <a href="/ar/lesson/svg-path-basics/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-path-basics" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="ارسم دوائر ومستطيلات أساسية اجمع أشكال SVG شائعة داخل مساحة إحداثيات واحدة. SVG SVG ارسم دوائر">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-circle-rectangle" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="ارسم دوائر ومستطيلات أساسية" aria-pressed="false" aria-label="حفظ الدرس: ارسم دوائر ومستطيلات أساسية">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/svg-circle-rectangle/">ارسم دوائر ومستطيلات أساسية</a>
+  <p>اجمع أشكال SVG شائعة داخل مساحة إحداثيات واحدة.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">ارسم دوائر</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/svg-circle-rectangle/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-circle-rectangle" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="صِل النقاط باستخدام line وpolyline ارسم مقاطع مستقيمة منفصلة أو متصلة بإحداثيات SVG. SVG SVG النقاط باستخدام">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-lines-polylines" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="صِل النقاط باستخدام line وpolyline" aria-pressed="false" aria-label="حفظ الدرس: صِل النقاط باستخدام line وpolyline">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/svg-lines-polylines/">صِل النقاط باستخدام line وpolyline</a>
+  <p>ارسم مقاطع مستقيمة منفصلة أو متصلة بإحداثيات SVG.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">النقاط باستخدام</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/svg-lines-polylines/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-lines-polylines" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="افصل تعبئة SVG عن حدوده تحكم بشكل مستقل في داخل الشكل وحدوده. SVG SVG افصل تعبئة">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-fill-stroke" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="افصل تعبئة SVG عن حدوده" aria-pressed="false" aria-label="حفظ الدرس: افصل تعبئة SVG عن حدوده">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/svg-fill-stroke/">افصل تعبئة SVG عن حدوده</a>
+  <p>تحكم بشكل مستقل في داخل الشكل وحدوده.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">افصل تعبئة</span>
+  </div>
+  <div class="card-foot">
+    <span>4 دقائق قراءة</span>
+    <a href="/ar/lesson/svg-fill-stroke/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-fill-stroke" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="نظّم أشكال SVG المرتبطة داخل مجموعة طبّق خصائص مشتركة على أشكال مترابطة. SVG SVG أشكال SVG">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-groups" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="نظّم أشكال SVG المرتبطة داخل مجموعة" aria-pressed="false" aria-label="حفظ الدرس: نظّم أشكال SVG المرتبطة داخل مجموعة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/svg-groups/">نظّم أشكال SVG المرتبطة داخل مجموعة</a>
+  <p>طبّق خصائص مشتركة على أشكال مترابطة.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">أشكال SVG</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/svg-groups/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-groups" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="حافظ على تناسب رسم SVG اختر طريقة ملاءمة viewBox لصورة ذات نسبة مختلفة. SVG SVG حافظ على">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-aspect-ratio" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="حافظ على تناسب رسم SVG" aria-pressed="false" aria-label="حفظ الدرس: حافظ على تناسب رسم SVG">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/svg-aspect-ratio/">حافظ على تناسب رسم SVG</a>
+  <p>اختر طريقة ملاءمة viewBox لصورة ذات نسبة مختلفة.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">حافظ على</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/svg-aspect-ratio/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-aspect-ratio" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="امنح SVG مهماً اسماً متاحاً وفّر اسماً موجزاً لرسم توضيحي مهم مضمّن. SVG SVG امنح SVG">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-accessible-name" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="امنح SVG مهماً اسماً متاحاً" aria-pressed="false" aria-label="حفظ الدرس: امنح SVG مهماً اسماً متاحاً">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/svg-accessible-name/">امنح SVG مهماً اسماً متاحاً</a>
+  <p>وفّر اسماً موجزاً لرسم توضيحي مهم مضمّن.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">امنح SVG</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/svg-accessible-name/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-accessible-name" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Advanced"
+  data-search="عرّف تدرج SVG وأعد استخدامه أنشئ تدرجاً داخل defs واربطه بشكل. SVG SVG تدرج SVG">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-gradients" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="عرّف تدرج SVG وأعد استخدامه" aria-pressed="false" aria-label="حفظ الدرس: عرّف تدرج SVG وأعد استخدامه">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/svg-gradients/">عرّف تدرج SVG وأعد استخدامه</a>
+  <p>أنشئ تدرجاً داخل defs واربطه بشكل.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">تدرج SVG</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/svg-gradients/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-gradients" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Advanced"
+  data-search="أعد استخدام رسم عبر symbol وuse عرّف رسماً مرة واحدة واعرضه في مواضع متعددة. SVG SVG أعد استخدام">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-symbol-use" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="أعد استخدام رسم عبر symbol وuse" aria-pressed="false" aria-label="حفظ الدرس: أعد استخدام رسم عبر symbol وuse">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/svg-symbol-use/">أعد استخدام رسم عبر symbol وuse</a>
+  <p>عرّف رسماً مرة واحدة واعرضه في مواضع متعددة.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">أعد استخدام</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/svg-symbol-use/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-symbol-use" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="تتبّع طلب المتصفح اشرح الرحلة الأساسية من URL إلى صفحة معروضة. أساسيات الويب HTTP المتصفح">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">أساسيات الويب</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-http-request" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="تتبّع طلب المتصفح" aria-pressed="false" aria-label="حفظ الدرس: تتبّع طلب المتصفح">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/web-http-request/">تتبّع طلب المتصفح</a>
+  <p>اشرح الرحلة الأساسية من URL إلى صفحة معروضة.</p>
+  <div class="tag-list">
+      <span class="tag">HTTP</span>
+      <span class="tag">المتصفح</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/web-http-request/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-http-request" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="ابدأ بافتراضات تراعي الإتاحة اجعل واجهة صغيرة قابلة للاستخدام بلوحة المفاتيح وتقنيات المساعدة. أساسيات الويب الإتاحة لوحة المفاتيح">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">أساسيات الويب</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-accessibility-start" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="ابدأ بافتراضات تراعي الإتاحة" aria-pressed="false" aria-label="حفظ الدرس: ابدأ بافتراضات تراعي الإتاحة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/web-accessibility-start/">ابدأ بافتراضات تراعي الإتاحة</a>
+  <p>اجعل واجهة صغيرة قابلة للاستخدام بلوحة المفاتيح وتقنيات المساعدة.</p>
+  <div class="tag-list">
+      <span class="tag">الإتاحة</span>
+      <span class="tag">لوحة المفاتيح</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/web-accessibility-start/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-accessibility-start" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="اقرأ أجزاء عنوان الويب حدد المخطط والمضيف والمسار والاستعلام والجزء في URL. أساسيات الويب أساسيات الويب اقرأ أجزاء">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">أساسيات الويب</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-url-parts" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="اقرأ أجزاء عنوان الويب" aria-pressed="false" aria-label="حفظ الدرس: اقرأ أجزاء عنوان الويب">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/web-url-parts/">اقرأ أجزاء عنوان الويب</a>
+  <p>حدد المخطط والمضيف والمسار والاستعلام والجزء في URL.</p>
+  <div class="tag-list">
+      <span class="tag">أساسيات الويب</span>
+      <span class="tag">اقرأ أجزاء</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/web-url-parts/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-url-parts" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="طابق طرق HTTP مع الغرض منها اشرح متى يستخدم العميل GET أو POST أو DELETE. أساسيات الويب أساسيات الويب طابق طرق">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">أساسيات الويب</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-http-methods" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="طابق طرق HTTP مع الغرض منها" aria-pressed="false" aria-label="حفظ الدرس: طابق طرق HTTP مع الغرض منها">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/web-http-methods/">طابق طرق HTTP مع الغرض منها</a>
+  <p>اشرح متى يستخدم العميل GET أو POST أو DELETE.</p>
+  <div class="tag-list">
+      <span class="tag">أساسيات الويب</span>
+      <span class="tag">طابق طرق</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/web-http-methods/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-http-methods" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="فسّر رموز HTTP الشائعة استخدم رمز الاستجابة لمعرفة نجاح الطلب. أساسيات الويب أساسيات الويب رموز HTTP">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">أساسيات الويب</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-status-codes" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="فسّر رموز HTTP الشائعة" aria-pressed="false" aria-label="حفظ الدرس: فسّر رموز HTTP الشائعة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/web-status-codes/">فسّر رموز HTTP الشائعة</a>
+  <p>استخدم رمز الاستجابة لمعرفة نجاح الطلب.</p>
+  <div class="tag-list">
+      <span class="tag">أساسيات الويب</span>
+      <span class="tag">رموز HTTP</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/web-status-codes/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-status-codes" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Intermediate"
+  data-search="استخدم الترويسات لوصف الاستجابة تعرّف كيف تصف الترويسات المحتوى وسلوك التخزين المؤقت. أساسيات الويب أساسيات الويب استخدم الترويسات">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">أساسيات الويب</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-request-headers" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="استخدم الترويسات لوصف الاستجابة" aria-pressed="false" aria-label="حفظ الدرس: استخدم الترويسات لوصف الاستجابة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/web-request-headers/">استخدم الترويسات لوصف الاستجابة</a>
+  <p>تعرّف كيف تصف الترويسات المحتوى وسلوك التخزين المؤقت.</p>
+  <div class="tag-list">
+      <span class="tag">أساسيات الويب</span>
+      <span class="tag">استخدم الترويسات</span>
+  </div>
+  <div class="card-foot">
+    <span>5 دقائق قراءة</span>
+    <a href="/ar/lesson/web-request-headers/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-request-headers" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Intermediate"
+  data-search="افهم حدود الأصل الواحد اشرح لماذا لا تستطيع الصفحة قراءة كل استجابة خارجية بحرية. أساسيات الويب أساسيات الويب افهم حدود">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">أساسيات الويب</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-same-origin" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="افهم حدود الأصل الواحد" aria-pressed="false" aria-label="حفظ الدرس: افهم حدود الأصل الواحد">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/web-same-origin/">افهم حدود الأصل الواحد</a>
+  <p>اشرح لماذا لا تستطيع الصفحة قراءة كل استجابة خارجية بحرية.</p>
+  <div class="tag-list">
+      <span class="tag">أساسيات الويب</span>
+      <span class="tag">افهم حدود</span>
+  </div>
+  <div class="card-foot">
+    <span>7 دقائق قراءة</span>
+    <a href="/ar/lesson/web-same-origin/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-same-origin" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Intermediate"
+  data-search="تعرّف متى يمكن تخزين الاستجابة مؤقتاً اشرح كيف تؤثر توجيهات cache على إعادة استخدام الاستجابة. أساسيات الويب أساسيات الويب تعر متى">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">أساسيات الويب</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-cache-control" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="تعرّف متى يمكن تخزين الاستجابة مؤقتاً" aria-pressed="false" aria-label="حفظ الدرس: تعرّف متى يمكن تخزين الاستجابة مؤقتاً">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/web-cache-control/">تعرّف متى يمكن تخزين الاستجابة مؤقتاً</a>
+  <p>اشرح كيف تؤثر توجيهات cache على إعادة استخدام الاستجابة.</p>
+  <div class="tag-list">
+      <span class="tag">أساسيات الويب</span>
+      <span class="tag">تعر متى</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/web-cache-control/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-cache-control" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="تتبّع كيفية بناء المتصفح للصفحة اربط HTML وCSS اللذين تم تحميلهما بالواجهة المعروضة. أساسيات الويب أساسيات الويب تتب كيفية">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">أساسيات الويب</span>
+      <span class="badge">مبتدئ</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-rendering-steps" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="تتبّع كيفية بناء المتصفح للصفحة" aria-pressed="false" aria-label="حفظ الدرس: تتبّع كيفية بناء المتصفح للصفحة">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/web-rendering-steps/">تتبّع كيفية بناء المتصفح للصفحة</a>
+  <p>اربط HTML وCSS اللذين تم تحميلهما بالواجهة المعروضة.</p>
+  <div class="tag-list">
+      <span class="tag">أساسيات الويب</span>
+      <span class="tag">تتب كيفية</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/web-rendering-steps/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-rendering-steps" hidden>✓ مكتمل</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Advanced"
+  data-search="ابدأ بأساس HTML مفيد أبقِ المحتوى الأساسي متاحاً قبل تحميل التحسينات الاختيارية. أساسيات الويب أساسيات الويب ابدأ بأساس">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">أساسيات الويب</span>
+      <span class="badge">متوسط</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-progressive-enhancement" data-save-label="حفظ الدرس" data-saved-label="محفوظ" data-lesson-title="ابدأ بأساس HTML مفيد" aria-pressed="false" aria-label="حفظ الدرس: ابدأ بأساس HTML مفيد">☆</button>
+  </div>
+  <a class="lesson-title" href="/ar/lesson/web-progressive-enhancement/">ابدأ بأساس HTML مفيد</a>
+  <p>أبقِ المحتوى الأساسي متاحاً قبل تحميل التحسينات الاختيارية.</p>
+  <div class="tag-list">
+      <span class="tag">أساسيات الويب</span>
+      <span class="tag">ابدأ بأساس</span>
+  </div>
+  <div class="card-foot">
+    <span>6 دقائق قراءة</span>
+    <a href="/ar/lesson/web-progressive-enhancement/">اقرأ →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-progressive-enhancement" hidden>✓ مكتمل</span>
+</article>  </div>
+  <p class="empty-state" data-empty-state hidden>لا توجد دروس تطابق هذه المرشحات. جرّب عبارة أخرى أو أزل أحد المرشحات.</p>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/ar/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="التنقل الرئيسي">
+          <a href="/ar/references/">المراجع</a>
+          <a href="/ar/about/">عن الموقع</a>
+          <a href="/ar/contact/">أرسل ملاحظاتك</a>
+        </nav>
+        <span class="footer-note">يبقى تقدمك ومفضلاتك في هذا المتصفح.</span>
+      </div>
+    </footer>
+  </body>
+</html>

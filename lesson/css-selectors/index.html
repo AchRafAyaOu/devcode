@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Target elements with CSS selectors · Dev Code Resources</title>
+    <meta name="description" content="Select page elements intentionally and keep styles easy to change.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Target elements with CSS selectors · Dev Code Resources">
+    <meta property="og:description" content="Select page elements intentionally and keep styles easy to change.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Target elements with CSS selectors · Dev Code Resources">
+    <meta name="twitter:description" content="Select page elements intentionally and keep styles easy to change.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Start here</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+        <form class="top-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">Search lessons…</label>
+          <input id="global-search" type="search" name="q" placeholder="Search lessons…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="Search lessons…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">Interface language</label>
+          <select id="language-switch" data-language-switch aria-label="Interface language">
+            <option value="/lesson/css-selectors/" selected>EN · English</option>
+            <option value="/fr/lesson/css-selectors/" >FR · Français</option>
+            <option value="/ar/lesson/css-selectors/" >ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">Search lessons…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="Search lessons…" data-global-search>
+          <button type="submit">Search lessons…</button>
+        </form>
+        <nav aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section lesson-page">
+  <nav class="breadcrumbs" aria-label="Primary navigation">
+    <a href="/learn/">Lessons</a><span aria-hidden="true">/</span>
+    <span>CSS</span><span aria-hidden="true">/</span>
+    <span aria-current="page">Target elements with CSS selectors</span>
+  </nav>
+  <header class="lesson-header">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+      <span class="badge">5 min read</span>
+    </div>
+    <h1>Target elements with CSS selectors</h1>
+    <p class="lead">A selector is the bridge between a rule and the elements it styles. Class selectors are reusable and usually the best starting point.</p>
+    <div class="button-row">
+      <button class="button button-secondary" type="button" data-favorite="css-selectors" data-save-label="Save lesson" data-saved-label="Saved" aria-pressed="false">Save lesson</button>
+      <button class="button button-primary" type="button" data-complete="css-selectors" data-complete-label="Mark as complete" data-completed-label="Completed" aria-pressed="false">Mark as complete</button>
+    </div>
+  </header>
+  <div class="lesson-layout">
+    <article class="lesson-content">
+      <section id="objective" class="lesson-section">
+        <h2>What you’ll learn</h2>
+        <div class="objective-box">Select page elements intentionally and keep styles easy to change.</div>
+      </section>
+      <section id="lesson" class="lesson-section prose">
+        <h2>Lesson</h2>
+        <p>A class selector starts with a dot. Combine it with a type selector when scope should be narrower. Keep selectors shallow to avoid specificity battles.</p>
+      </section>
+      <section id="example" class="lesson-section">
+        <div class="section-heading compact"><h2>CODE EXAMPLE</h2><span>Original example</span></div>
+        <div class="code-box">
+          <div class="code-title"><span>example.css</span>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="Copied">&lt;built-in method copy of dict object at 0x7c63b9621d80&gt;</button>
+          </div>
+          <pre dir="ltr"><code>.note {
+  <span class="syntax-keyword">padding</span>: 1rem;
+  border-inline-start: 3px solid <span class="syntax-value">#176b58</span>;
+}
+
+.note strong {
+  font-weight: <span class="syntax-value">700</span>;
+}</code></pre>
+        </div>
+      </section>
+      <section class="result-box">
+        <h2>Expected result</h2><p>Every element with class note gets a consistent inset accent and spacing.</p>
+      </section>
+      <section id="exercise" class="exercise-box">
+        <h2>Make it yours</h2><p>Add a .note--quiet variant that changes the background but keeps the same structure.</p>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep in mind</h2>
+        <ul class="key-points"><li>Prefer classes for reusable styling.</li><li>Use logical properties for writing direction.</li><li>Avoid overly specific selectors.</li></ul>
+      </section>
+      <section id="references" class="lesson-section">
+        <h2>Further reading</h2>
+        <ul class="reference-list">
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors" target="_blank" rel="noopener noreferrer">MDN: CSS selectors <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep going</h2>
+        <div class="related-grid">
+            <a class="related-card" href="/lesson/box-model/">Understand the CSS box model →</a>
+            <a class="related-card" href="/lesson/flexbox-alignment/">Align a row with Flexbox →</a>
+        </div>
+      </section>
+      <nav class="lesson-pager" aria-label="Primary navigation">
+<a href="/lesson/html-audio-video/"><span>Previous lesson</span><strong>Provide accessible media controls</strong></a><a class="pager-next" href="/lesson/box-model/"><span>Next lesson</span><strong>Understand the CSS box model</strong></a>      </nav>
+    </article>
+    <aside class="lesson-aside">
+      <p class="eyebrow">On this page</p>
+      <a href="#objective">What you’ll learn</a>
+      <a href="#lesson">Lesson</a>
+      <a href="#example">CODE EXAMPLE</a>
+      <a href="#exercise">Make it yours</a>
+      <a href="#references">Further reading</a>
+    </aside>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="/references/">References</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Feedback</a>
+        </nav>
+        <span class="footer-note">Your progress and favorites stay in this browser.</span>
+      </div>
+    </footer>
+  </body>
+</html>

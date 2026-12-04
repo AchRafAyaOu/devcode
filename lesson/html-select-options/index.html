@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Offer a labelled select menu · Dev Code Resources</title>
+    <meta name="description" content="Present a compact set of mutually exclusive options.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Offer a labelled select menu · Dev Code Resources">
+    <meta property="og:description" content="Present a compact set of mutually exclusive options.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Offer a labelled select menu · Dev Code Resources">
+    <meta name="twitter:description" content="Present a compact set of mutually exclusive options.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Start here</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+        <form class="top-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">Search lessons…</label>
+          <input id="global-search" type="search" name="q" placeholder="Search lessons…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="Search lessons…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">Interface language</label>
+          <select id="language-switch" data-language-switch aria-label="Interface language">
+            <option value="/lesson/html-select-options/" selected>EN · English</option>
+            <option value="/fr/lesson/html-select-options/" >FR · Français</option>
+            <option value="/ar/lesson/html-select-options/" >ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">Search lessons…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="Search lessons…" data-global-search>
+          <button type="submit">Search lessons…</button>
+        </form>
+        <nav aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section lesson-page">
+  <nav class="breadcrumbs" aria-label="Primary navigation">
+    <a href="/learn/">Lessons</a><span aria-hidden="true">/</span>
+    <span>HTML</span><span aria-hidden="true">/</span>
+    <span aria-current="page">Offer a labelled select menu</span>
+  </nav>
+  <header class="lesson-header">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+      <span class="badge">5 min read</span>
+    </div>
+    <h1>Offer a labelled select menu</h1>
+    <p class="lead">HTML gives this pattern meaning. Try it in a small document and inspect the resulting structure.</p>
+    <div class="button-row">
+      <button class="button button-secondary" type="button" data-favorite="html-select-options" data-save-label="Save lesson" data-saved-label="Saved" aria-pressed="false">Save lesson</button>
+      <button class="button button-primary" type="button" data-complete="html-select-options" data-complete-label="Mark as complete" data-completed-label="Completed" aria-pressed="false">Mark as complete</button>
+    </div>
+  </header>
+  <div class="lesson-layout">
+    <article class="lesson-content">
+      <section id="objective" class="lesson-section">
+        <h2>What you’ll learn</h2>
+        <div class="objective-box">Present a compact set of mutually exclusive options.</div>
+      </section>
+      <section id="lesson" class="lesson-section prose">
+        <h2>Lesson</h2>
+        <p>Connect the label to the select with matching for and id values. Give each option a stable value that the form can submit.</p>
+      </section>
+      <section id="example" class="lesson-section">
+        <div class="section-heading compact"><h2>CODE EXAMPLE</h2><span>Original example</span></div>
+        <div class="code-box">
+          <div class="code-title"><span>example.html</span>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="Copied">&lt;built-in method copy of dict object at 0x7c63b9621d80&gt;</button>
+          </div>
+          <pre dir="ltr"><code><span class="syntax-tag">&lt;label for=&quot;season&quot;&gt;</span>Favorite season<span class="syntax-tag">&lt;/label&gt;</span>
+<span class="syntax-tag">&lt;select id=&quot;season&quot; name=&quot;season&quot;&gt;</span>
+  <span class="syntax-tag">&lt;option value=&quot;&quot;&gt;</span>Choose one<span class="syntax-tag">&lt;/option&gt;</span>
+  <span class="syntax-tag">&lt;option value=&quot;spring&quot;&gt;</span>Spring<span class="syntax-tag">&lt;/option&gt;</span>
+<span class="syntax-tag">&lt;/select&gt;</span></code></pre>
+        </div>
+      </section>
+      <section class="result-box">
+        <h2>Expected result</h2><p>The menu has a visible label and a submitted value for each choice.</p>
+      </section>
+      <section id="exercise" class="exercise-box">
+        <h2>Make it yours</h2><p>Add two more options with short labels and unique values.</p>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep in mind</h2>
+        <ul class="key-points"><li>Choose the element that matches the content.</li><li>Keep labels and relationships explicit.</li><li>Check the result with keyboard and browser tools.</li></ul>
+      </section>
+      <section id="references" class="lesson-section">
+        <h2>Further reading</h2>
+        <ul class="reference-list">
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN: HTML reference <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep going</h2>
+        <div class="related-grid">
+            <a class="related-card" href="/lesson/html-document/">Build a meaningful HTML document →</a>
+            <a class="related-card" href="/lesson/semantic-landmarks/">Choose semantic landmarks →</a>
+        </div>
+      </section>
+      <nav class="lesson-pager" aria-label="Primary navigation">
+<a href="/lesson/html-fieldset-legend/"><span>Previous lesson</span><strong>Group related form choices</strong></a><a class="pager-next" href="/lesson/html-textarea/"><span>Next lesson</span><strong>Collect longer text with textarea</strong></a>      </nav>
+    </article>
+    <aside class="lesson-aside">
+      <p class="eyebrow">On this page</p>
+      <a href="#objective">What you’ll learn</a>
+      <a href="#lesson">Lesson</a>
+      <a href="#example">CODE EXAMPLE</a>
+      <a href="#exercise">Make it yours</a>
+      <a href="#references">Further reading</a>
+    </aside>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="/references/">References</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Feedback</a>
+        </nav>
+        <span class="footer-note">Your progress and favorites stay in this browser.</span>
+      </div>
+    </footer>
+  </body>
+</html>

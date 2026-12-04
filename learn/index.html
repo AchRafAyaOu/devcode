@@ -1,0 +1,2438 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The lesson library · Dev Code Resources</title>
+    <meta name="description" content="Short, focused explanations for the things you build every day.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="The lesson library · Dev Code Resources">
+    <meta property="og:description" content="Short, focused explanations for the things you build every day.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="The lesson library · Dev Code Resources">
+    <meta name="twitter:description" content="Short, focused explanations for the things you build every day.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Start here</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+        <form class="top-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">Search lessons…</label>
+          <input id="global-search" type="search" name="q" placeholder="Search lessons…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="Search lessons…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">Interface language</label>
+          <select id="language-switch" data-language-switch aria-label="Interface language">
+            <option value="/learn/" selected>EN · English</option>
+            <option value="/fr/learn/" >FR · Français</option>
+            <option value="/ar/learn/" >ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">Search lessons…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="Search lessons…" data-global-search>
+          <button type="submit">Search lessons…</button>
+        </form>
+        <nav aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section">
+  <header class="page-heading">
+    <p class="eyebrow">published lessons · 100</p>
+    <h1>The lesson library</h1>
+    <p class="lead">Short, focused explanations for the things you build every day.</p>
+  </header>
+  <section class="filter-panel" aria-label="Search by topic, skill, or keyword">
+    <label class="field field-search">Search by topic, skill, or keyword
+      <input type="search" data-filter-search placeholder="Search lessons…">
+    </label>
+    <label class="field">Filter by topic
+      <select data-filter-category>
+        <option value="">All topics</option>
+          <option value="All topics">All topics</option>
+          <option value="HTML">HTML</option>
+          <option value="CSS">CSS</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="SVG">SVG</option>
+          <option value="Web Fundamentals">Web Fundamentals</option>
+      </select>
+    </label>
+    <label class="field">Filter by level
+      <select data-filter-level>
+        <option value="">Any level</option>
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Advanced">Advanced</option>
+      </select>
+    </label>
+  </section>
+  <section class="tag-filter-panel" aria-label="Filter by tag">
+    <div class="eyebrow">Filter by tag</div>
+    <div class="tag-options">
+        <button type="button" class="tag-choice" data-filter-tag="accessibility" aria-pressed="false">accessibility</button>
+        <button type="button" class="tag-choice" data-filter-tag="Adapt layout" aria-pressed="false">Adapt layout</button>
+        <button type="button" class="tag-choice" data-filter-tag="Add native" aria-pressed="false">Add native</button>
+        <button type="button" class="tag-choice" data-filter-tag="Animate small" aria-pressed="false">Animate small</button>
+        <button type="button" class="tag-choice" data-filter-tag="arrays" aria-pressed="false">arrays</button>
+        <button type="button" class="tag-choice" data-filter-tag="browser" aria-pressed="false">browser</button>
+        <button type="button" class="tag-choice" data-filter-tag="Build readable" aria-pressed="false">Build readable</button>
+        <button type="button" class="tag-choice" data-filter-tag="Check fetch" aria-pressed="false">Check fetch</button>
+        <button type="button" class="tag-choice" data-filter-tag="Choose result" aria-pressed="false">Choose result</button>
+        <button type="button" class="tag-choice" data-filter-tag="Choose the" aria-pressed="false">Choose the</button>
+        <button type="button" class="tag-choice" data-filter-tag="Choose unit" aria-pressed="false">Choose unit</button>
+        <button type="button" class="tag-choice" data-filter-tag="Collect longer" aria-pressed="false">Collect longer</button>
+        <button type="button" class="tag-choice" data-filter-tag="Combine conditions" aria-pressed="false">Combine conditions</button>
+        <button type="button" class="tag-choice" data-filter-tag="Compare block" aria-pressed="false">Compare block</button>
+        <button type="button" class="tag-choice" data-filter-tag="Compare selector" aria-pressed="false">Compare selector</button>
+        <button type="button" class="tag-choice" data-filter-tag="Compare values" aria-pressed="false">Compare values</button>
+        <button type="button" class="tag-choice" data-filter-tag="Connect points" aria-pressed="false">Connect points</button>
+        <button type="button" class="tag-choice" data-filter-tag="Connect table" aria-pressed="false">Connect table</button>
+        <button type="button" class="tag-choice" data-filter-tag="Convert data" aria-pressed="false">Convert data</button>
+        <button type="button" class="tag-choice" data-filter-tag="Create DOM" aria-pressed="false">Create DOM</button>
+        <button type="button" class="tag-choice" data-filter-tag="Create responsive" aria-pressed="false">Create responsive</button>
+        <button type="button" class="tag-choice" data-filter-tag="CSS" aria-pressed="false">CSS</button>
+        <button type="button" class="tag-choice" data-filter-tag="data transformation" aria-pressed="false">data transformation</button>
+        <button type="button" class="tag-choice" data-filter-tag="Debounce fast" aria-pressed="false">Debounce fast</button>
+        <button type="button" class="tag-choice" data-filter-tag="Declare language" aria-pressed="false">Declare language</button>
+        <button type="button" class="tag-choice" data-filter-tag="Define and" aria-pressed="false">Define and</button>
+        <button type="button" class="tag-choice" data-filter-tag="document structure" aria-pressed="false">document structure</button>
+        <button type="button" class="tag-choice" data-filter-tag="DOM" aria-pressed="false">DOM</button>
+        <button type="button" class="tag-choice" data-filter-tag="Draw basic" aria-pressed="false">Draw basic</button>
+        <button type="button" class="tag-choice" data-filter-tag="events" aria-pressed="false">events</button>
+        <button type="button" class="tag-choice" data-filter-tag="Find the" aria-pressed="false">Find the</button>
+        <button type="button" class="tag-choice" data-filter-tag="flexbox" aria-pressed="false">flexbox</button>
+        <button type="button" class="tag-choice" data-filter-tag="forms" aria-pressed="false">forms</button>
+        <button type="button" class="tag-choice" data-filter-tag="functions" aria-pressed="false">functions</button>
+        <button type="button" class="tag-choice" data-filter-tag="Give dates" aria-pressed="false">Give dates</button>
+        <button type="button" class="tag-choice" data-filter-tag="Give meaningful" aria-pressed="false">Give meaningful</button>
+        <button type="button" class="tag-choice" data-filter-tag="grid" aria-pressed="false">grid</button>
+        <button type="button" class="tag-choice" data-filter-tag="Group related" aria-pressed="false">Group related</button>
+        <button type="button" class="tag-choice" data-filter-tag="Handle content" aria-pressed="false">Handle content</button>
+        <button type="button" class="tag-choice" data-filter-tag="Handle failure" aria-pressed="false">Handle failure</button>
+        <button type="button" class="tag-choice" data-filter-tag="Handle repeated" aria-pressed="false">Handle repeated</button>
+        <button type="button" class="tag-choice" data-filter-tag="HTML" aria-pressed="false">HTML</button>
+        <button type="button" class="tag-choice" data-filter-tag="HTTP" aria-pressed="false">HTTP</button>
+        <button type="button" class="tag-choice" data-filter-tag="Interpret common" aria-pressed="false">Interpret common</button>
+        <button type="button" class="tag-choice" data-filter-tag="JavaScript" aria-pressed="false">JavaScript</button>
+        <button type="button" class="tag-choice" data-filter-tag="Keep headings" aria-pressed="false">Keep headings</button>
+        <button type="button" class="tag-choice" data-filter-tag="Keep matching" aria-pressed="false">Keep matching</button>
+        <button type="button" class="tag-choice" data-filter-tag="Keep paragraphs" aria-pressed="false">Keep paragraphs</button>
+        <button type="button" class="tag-choice" data-filter-tag="Keep private" aria-pressed="false">Keep private</button>
+        <button type="button" class="tag-choice" data-filter-tag="Keep reusable" aria-pressed="false">Keep reusable</button>
+        <button type="button" class="tag-choice" data-filter-tag="Keep section" aria-pressed="false">Keep section</button>
+        <button type="button" class="tag-choice" data-filter-tag="keyboard" aria-pressed="false">keyboard</button>
+        <button type="button" class="tag-choice" data-filter-tag="layout" aria-pressed="false">layout</button>
+        <button type="button" class="tag-choice" data-filter-tag="Let component" aria-pressed="false">Let component</button>
+        <button type="button" class="tag-choice" data-filter-tag="links" aria-pressed="false">links</button>
+        <button type="button" class="tag-choice" data-filter-tag="Make keyboard" aria-pressed="false">Make keyboard</button>
+        <button type="button" class="tag-choice" data-filter-tag="Match common" aria-pressed="false">Match common</button>
+        <button type="button" class="tag-choice" data-filter-tag="Match input" aria-pressed="false">Match input</button>
+        <button type="button" class="tag-choice" data-filter-tag="metadata" aria-pressed="false">metadata</button>
+        <button type="button" class="tag-choice" data-filter-tag="Offer labelled" aria-pressed="false">Offer labelled</button>
+        <button type="button" class="tag-choice" data-filter-tag="Offer responsive" aria-pressed="false">Offer responsive</button>
+        <button type="button" class="tag-choice" data-filter-tag="Open native" aria-pressed="false">Open native</button>
+        <button type="button" class="tag-choice" data-filter-tag="Organize related" aria-pressed="false">Organize related</button>
+        <button type="button" class="tag-choice" data-filter-tag="Pair figure" aria-pressed="false">Pair figure</button>
+        <button type="button" class="tag-choice" data-filter-tag="paths" aria-pressed="false">paths</button>
+        <button type="button" class="tag-choice" data-filter-tag="Persist small" aria-pressed="false">Persist small</button>
+        <button type="button" class="tag-choice" data-filter-tag="Pick object" aria-pressed="false">Pick object</button>
+        <button type="button" class="tag-choice" data-filter-tag="Place item" aria-pressed="false">Place item</button>
+        <button type="button" class="tag-choice" data-filter-tag="Position small" aria-pressed="false">Position small</button>
+        <button type="button" class="tag-choice" data-filter-tag="Preserve SVG" aria-pressed="false">Preserve SVG</button>
+        <button type="button" class="tag-choice" data-filter-tag="Provide accessible" aria-pressed="false">Provide accessible</button>
+        <button type="button" class="tag-choice" data-filter-tag="Read asynchronous" aria-pressed="false">Read asynchronous</button>
+        <button type="button" class="tag-choice" data-filter-tag="Read each" aria-pressed="false">Read each</button>
+        <button type="button" class="tag-choice" data-filter-tag="Read form" aria-pressed="false">Read form</button>
+        <button type="button" class="tag-choice" data-filter-tag="Read the" aria-pressed="false">Read the</button>
+        <button type="button" class="tag-choice" data-filter-tag="Recognize when" aria-pressed="false">Recognize when</button>
+        <button type="button" class="tag-choice" data-filter-tag="Repeat task" aria-pressed="false">Repeat task</button>
+        <button type="button" class="tag-choice" data-filter-tag="Represent tabular" aria-pressed="false">Represent tabular</button>
+        <button type="button" class="tag-choice" data-filter-tag="Respect reduced-motion" aria-pressed="false">Respect reduced-motion</button>
+        <button type="button" class="tag-choice" data-filter-tag="responsive" aria-pressed="false">responsive</button>
+        <button type="button" class="tag-choice" data-filter-tag="reusability" aria-pressed="false">reusability</button>
+        <button type="button" class="tag-choice" data-filter-tag="Reuse graphic" aria-pressed="false">Reuse graphic</button>
+        <button type="button" class="tag-choice" data-filter-tag="Scale heading" aria-pressed="false">Scale heading</button>
+        <button type="button" class="tag-choice" data-filter-tag="Select elements" aria-pressed="false">Select elements</button>
+        <button type="button" class="tag-choice" data-filter-tag="selectors" aria-pressed="false">selectors</button>
+        <button type="button" class="tag-choice" data-filter-tag="semantics" aria-pressed="false">semantics</button>
+        <button type="button" class="tag-choice" data-filter-tag="Separate SVG" aria-pressed="false">Separate SVG</button>
+        <button type="button" class="tag-choice" data-filter-tag="Set useful" aria-pressed="false">Set useful</button>
+        <button type="button" class="tag-choice" data-filter-tag="Share values" aria-pressed="false">Share values</button>
+        <button type="button" class="tag-choice" data-filter-tag="spacing" aria-pressed="false">spacing</button>
+        <button type="button" class="tag-choice" data-filter-tag="Split code" aria-pressed="false">Split code</button>
+        <button type="button" class="tag-choice" data-filter-tag="Start with" aria-pressed="false">Start with</button>
+        <button type="button" class="tag-choice" data-filter-tag="Store small" aria-pressed="false">Store small</button>
+        <button type="button" class="tag-choice" data-filter-tag="Style interactive" aria-pressed="false">Style interactive</button>
+        <button type="button" class="tag-choice" data-filter-tag="styling" aria-pressed="false">styling</button>
+        <button type="button" class="tag-choice" data-filter-tag="Summarize list" aria-pressed="false">Summarize list</button>
+        <button type="button" class="tag-choice" data-filter-tag="Summarize page" aria-pressed="false">Summarize page</button>
+        <button type="button" class="tag-choice" data-filter-tag="Support the" aria-pressed="false">Support the</button>
+        <button type="button" class="tag-choice" data-filter-tag="SVG" aria-pressed="false">SVG</button>
+        <button type="button" class="tag-choice" data-filter-tag="syntax" aria-pressed="false">syntax</button>
+        <button type="button" class="tag-choice" data-filter-tag="Trace how" aria-pressed="false">Trace how</button>
+        <button type="button" class="tag-choice" data-filter-tag="Understand the" aria-pressed="false">Understand the</button>
+        <button type="button" class="tag-choice" data-filter-tag="Use built-in" aria-pressed="false">Use built-in</button>
+        <button type="button" class="tag-choice" data-filter-tag="Use headers" aria-pressed="false">Use headers</button>
+        <button type="button" class="tag-choice" data-filter-tag="Use inheritance" aria-pressed="false">Use inheritance</button>
+        <button type="button" class="tag-choice" data-filter-tag="Use logical" aria-pressed="false">Use logical</button>
+        <button type="button" class="tag-choice" data-filter-tag="variables" aria-pressed="false">variables</button>
+        <button type="button" class="tag-choice" data-filter-tag="vector graphics" aria-pressed="false">vector graphics</button>
+        <button type="button" class="tag-choice" data-filter-tag="Wait for" aria-pressed="false">Wait for</button>
+        <button type="button" class="tag-choice" data-filter-tag="Web Fundamentals" aria-pressed="false">Web Fundamentals</button>
+        <button type="button" class="tag-choice" data-filter-tag="Work with" aria-pressed="false">Work with</button>
+        <button type="button" class="tag-choice" data-filter-tag="Write useful" aria-pressed="false">Write useful</button>
+    </div>
+  </section>
+  <div class="results-heading">
+    <p><strong data-result-count>100</strong> lessons</p>
+    <button class="text-button" type="button" data-clear-filters hidden>&lt;built-in method clear of dict object at 0x7c63b9621d80&gt;</button>
+  </div>
+  <div class="lesson-grid" data-lesson-grid>
+<article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Build a meaningful HTML document Give every page a clear structure the browser and assistive technology can understand. HTML document structure metadata">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-document" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Build a meaningful HTML document" aria-pressed="false" aria-label="Save lesson: Build a meaningful HTML document">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-document/">Build a meaningful HTML document</a>
+  <p>Give every page a clear structure the browser and assistive technology can understand.</p>
+  <div class="tag-list">
+      <span class="tag">document structure</span>
+      <span class="tag">metadata</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/html-document/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-document" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Choose semantic landmarks Describe the purpose of page regions with native HTML elements. HTML semantics accessibility">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="semantic-landmarks" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Choose semantic landmarks" aria-pressed="false" aria-label="Save lesson: Choose semantic landmarks">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/semantic-landmarks/">Choose semantic landmarks</a>
+  <p>Describe the purpose of page regions with native HTML elements.</p>
+  <div class="tag-list">
+      <span class="tag">semantics</span>
+      <span class="tag">accessibility</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/semantic-landmarks/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="semantic-landmarks" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Write links that explain themselves Make link purpose understandable from its text and context. HTML accessibility links">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="accessible-links" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Write links that explain themselves" aria-pressed="false" aria-label="Save lesson: Write links that explain themselves">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/accessible-links/">Write links that explain themselves</a>
+  <p>Make link purpose understandable from its text and context.</p>
+  <div class="tag-list">
+      <span class="tag">accessibility</span>
+      <span class="tag">links</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/accessible-links/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="accessible-links" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Connect form labels and controls Build a small form that is easy to understand and operate. HTML forms accessibility">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="forms-labels" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Connect form labels and controls" aria-pressed="false" aria-label="Save lesson: Connect form labels and controls">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/forms-labels/">Connect form labels and controls</a>
+  <p>Build a small form that is easy to understand and operate.</p>
+  <div class="tag-list">
+      <span class="tag">forms</span>
+      <span class="tag">accessibility</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/forms-labels/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="forms-labels" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Keep headings in a useful order Use headings to describe the outline of a page. HTML HTML Keep headings">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-heading-hierarchy" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Keep headings in a useful order" aria-pressed="false" aria-label="Save lesson: Keep headings in a useful order">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-heading-hierarchy/">Keep headings in a useful order</a>
+  <p>Use headings to describe the outline of a page.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Keep headings</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/html-heading-hierarchy/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-heading-hierarchy" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Choose the right kind of list Mark ordered steps and unordered collections with the right elements. HTML HTML Choose the">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-lists" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Choose the right kind of list" aria-pressed="false" aria-label="Save lesson: Choose the right kind of list">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-lists/">Choose the right kind of list</a>
+  <p>Mark ordered steps and unordered collections with the right elements.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Choose the</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/html-lists/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-lists" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Write useful alternative text Describe the information an image contributes to its page. HTML HTML Write useful">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-images-alt" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Write useful alternative text" aria-pressed="false" aria-label="Save lesson: Write useful alternative text">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-images-alt/">Write useful alternative text</a>
+  <p>Describe the information an image contributes to its page.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Write useful</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/html-images-alt/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-images-alt" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Pair a figure with its caption Keep an illustration and its explanation together in the document. HTML HTML Pair figure">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-figure-caption" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Pair a figure with its caption" aria-pressed="false" aria-label="Save lesson: Pair a figure with its caption">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-figure-caption/">Pair a figure with its caption</a>
+  <p>Keep an illustration and its explanation together in the document.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Pair figure</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/html-figure-caption/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-figure-caption" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Give dates machine-readable meaning Pair a human-friendly date with a machine-readable datetime value. HTML HTML Give dates">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-time-element" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Give dates machine-readable meaning" aria-pressed="false" aria-label="Save lesson: Give dates machine-readable meaning">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-time-element/">Give dates machine-readable meaning</a>
+  <p>Pair a human-friendly date with a machine-readable datetime value.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Give dates</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/html-time-element/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-time-element" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Add a native disclosure control Let readers reveal optional information with details and summary. HTML HTML Add native">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-details-summary" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Add a native disclosure control" aria-pressed="false" aria-label="Save lesson: Add a native disclosure control">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-details-summary/">Add a native disclosure control</a>
+  <p>Let readers reveal optional information with details and summary.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Add native</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/html-details-summary/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-details-summary" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Represent tabular data with a table Use table elements only when rows and columns express real relationships. HTML HTML Represent tabular">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-data-tables" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Represent tabular data with a table" aria-pressed="false" aria-label="Save lesson: Represent tabular data with a table">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-data-tables/">Represent tabular data with a table</a>
+  <p>Use table elements only when rows and columns express real relationships.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Represent tabular</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/html-data-tables/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-data-tables" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Connect table headers to data cells Make a larger data table understandable when read cell by cell. HTML HTML Connect table">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-table-headers" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Connect table headers to data cells" aria-pressed="false" aria-label="Save lesson: Connect table headers to data cells">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-table-headers/">Connect table headers to data cells</a>
+  <p>Make a larger data table understandable when read cell by cell.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Connect table</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/html-table-headers/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-table-headers" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Group related form choices Give a set of related radio controls one clear group label. HTML HTML Group related">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-fieldset-legend" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Group related form choices" aria-pressed="false" aria-label="Save lesson: Group related form choices">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-fieldset-legend/">Group related form choices</a>
+  <p>Give a set of related radio controls one clear group label.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Group related</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/html-fieldset-legend/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-fieldset-legend" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Offer a labelled select menu Present a compact set of mutually exclusive options. HTML HTML Offer labelled">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-select-options" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Offer a labelled select menu" aria-pressed="false" aria-label="Save lesson: Offer a labelled select menu">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-select-options/">Offer a labelled select menu</a>
+  <p>Present a compact set of mutually exclusive options.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Offer labelled</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/html-select-options/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-select-options" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Collect longer text with textarea Create a labelled multi-line field for a longer response. HTML HTML Collect longer">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-textarea" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Collect longer text with textarea" aria-pressed="false" aria-label="Save lesson: Collect longer text with textarea">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-textarea/">Collect longer text with textarea</a>
+  <p>Create a labelled multi-line field for a longer response.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Collect longer</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/html-textarea/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-textarea" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Choose the correct button type Prevent a non-submit button from accidentally submitting its form. HTML HTML Choose the">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-button-types" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Choose the correct button type" aria-pressed="false" aria-label="Save lesson: Choose the correct button type">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-button-types/">Choose the correct button type</a>
+  <p>Prevent a non-submit button from accidentally submitting its form.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Choose the</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/html-button-types/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-button-types" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Match input types to the value Use native input types to improve data entry and validation. HTML HTML Match input">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-input-types" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Match input types to the value" aria-pressed="false" aria-label="Save lesson: Match input types to the value">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-input-types/">Match input types to the value</a>
+  <p>Use native input types to improve data entry and validation.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Match input</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/html-input-types/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-input-types" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Use built-in form constraints Give the browser useful constraints before custom validation code. HTML HTML Use built-in">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-form-validation" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Use built-in form constraints" aria-pressed="false" aria-label="Save lesson: Use built-in form constraints">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-form-validation/">Use built-in form constraints</a>
+  <p>Give the browser useful constraints before custom validation code.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Use built-in</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/html-form-validation/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-form-validation" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Summarize a page in metadata Add a concise description that represents the page content. HTML HTML Summarize page">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-meta-description" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Summarize a page in metadata" aria-pressed="false" aria-label="Save lesson: Summarize a page in metadata">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-meta-description/">Summarize a page in metadata</a>
+  <p>Add a concise description that represents the page content.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Summarize page</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/html-meta-description/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-meta-description" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Declare language for page content Help browsers and assistive technology pronounce page text correctly. HTML HTML Declare language">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-language-attributes" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Declare language for page content" aria-pressed="false" aria-label="Save lesson: Declare language for page content">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-language-attributes/">Declare language for page content</a>
+  <p>Help browsers and assistive technology pronounce page text correctly.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Declare language</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/html-language-attributes/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-language-attributes" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Store a small custom value in data Attach a non-visible custom value for a script to read. HTML HTML Store small">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-data-attributes" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Store a small custom value in data" aria-pressed="false" aria-label="Save lesson: Store a small custom value in data">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-data-attributes/">Store a small custom value in data</a>
+  <p>Attach a non-visible custom value for a script to read.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Store small</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/html-data-attributes/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-data-attributes" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Open a native dialog accessibly Use the dialog element for a focused, temporary interaction. HTML HTML Open native">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-native-dialog" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Open a native dialog accessibly" aria-pressed="false" aria-label="Save lesson: Open a native dialog accessibly">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-native-dialog/">Open a native dialog accessibly</a>
+  <p>Use the dialog element for a focused, temporary interaction.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Open native</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/html-native-dialog/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-native-dialog" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Keep reusable markup in a template Store inert HTML that JavaScript can clone when needed. HTML HTML Keep reusable">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-template-element" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Keep reusable markup in a template" aria-pressed="false" aria-label="Save lesson: Keep reusable markup in a template">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-template-element/">Keep reusable markup in a template</a>
+  <p>Store inert HTML that JavaScript can clone when needed.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Keep reusable</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/html-template-element/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-template-element" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Offer responsive image sources Let the browser choose an image source that fits its display conditions. HTML HTML Offer responsive">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-picture-sources" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Offer responsive image sources" aria-pressed="false" aria-label="Save lesson: Offer responsive image sources">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-picture-sources/">Offer responsive image sources</a>
+  <p>Let the browser choose an image source that fits its display conditions.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Offer responsive</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/html-picture-sources/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-picture-sources" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Provide accessible media controls Embed audio or video with controls and a text alternative. HTML HTML Provide accessible">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-audio-video" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Provide accessible media controls" aria-pressed="false" aria-label="Save lesson: Provide accessible media controls">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/html-audio-video/">Provide accessible media controls</a>
+  <p>Embed audio or video with controls and a text alternative.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Provide accessible</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/html-audio-video/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-audio-video" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Target elements with CSS selectors Select page elements intentionally and keep styles easy to change. CSS selectors styling">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-selectors" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Target elements with CSS selectors" aria-pressed="false" aria-label="Save lesson: Target elements with CSS selectors">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-selectors/">Target elements with CSS selectors</a>
+  <p>Select page elements intentionally and keep styles easy to change.</p>
+  <div class="tag-list">
+      <span class="tag">selectors</span>
+      <span class="tag">styling</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-selectors/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-selectors" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Understand the CSS box model Predict the space an element occupies on the page. CSS layout spacing">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="box-model" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Understand the CSS box model" aria-pressed="false" aria-label="Save lesson: Understand the CSS box model">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/box-model/">Understand the CSS box model</a>
+  <p>Predict the space an element occupies on the page.</p>
+  <div class="tag-list">
+      <span class="tag">layout</span>
+      <span class="tag">spacing</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/box-model/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="box-model" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Align a row with Flexbox Use flex layout to distribute items along one dimension. CSS layout flexbox">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="flexbox-alignment" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Align a row with Flexbox" aria-pressed="false" aria-label="Save lesson: Align a row with Flexbox">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/flexbox-alignment/">Align a row with Flexbox</a>
+  <p>Use flex layout to distribute items along one dimension.</p>
+  <div class="tag-list">
+      <span class="tag">layout</span>
+      <span class="tag">flexbox</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/flexbox-alignment/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="flexbox-alignment" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Make a layout adapt to its container Build a card grid that responds to available space without device-specific assumptions. CSS responsive grid">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="responsive-layout" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Make a layout adapt to its container" aria-pressed="false" aria-label="Save lesson: Make a layout adapt to its container">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/responsive-layout/">Make a layout adapt to its container</a>
+  <p>Build a card grid that responds to available space without device-specific assumptions.</p>
+  <div class="tag-list">
+      <span class="tag">responsive</span>
+      <span class="tag">grid</span>
+  </div>
+  <div class="card-foot">
+    <span>8 min read</span>
+    <a href="/lesson/responsive-layout/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="responsive-layout" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Understand the CSS cascade Explain why one matching declaration wins over another. CSS CSS Understand the">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-cascade-order" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Understand the CSS cascade" aria-pressed="false" aria-label="Save lesson: Understand the CSS cascade">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-cascade-order/">Understand the CSS cascade</a>
+  <p>Explain why one matching declaration wins over another.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Understand the</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-cascade-order/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-cascade-order" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Compare selector specificity Choose a selector that styles the intended component without unnecessary weight. CSS CSS Compare selector">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-specificity" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Compare selector specificity" aria-pressed="false" aria-label="Save lesson: Compare selector specificity">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-specificity/">Compare selector specificity</a>
+  <p>Choose a selector that styles the intended component without unnecessary weight.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Compare selector</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/css-specificity/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-specificity" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Use inheritance for shared text styles Set common text properties once on a meaningful parent. CSS CSS Use inheritance">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-inheritance" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Use inheritance for shared text styles" aria-pressed="false" aria-label="Save lesson: Use inheritance for shared text styles">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-inheritance/">Use inheritance for shared text styles</a>
+  <p>Set common text properties once on a meaningful parent.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Use inheritance</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-inheritance/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-inheritance" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Share values with custom properties Define a design value once and reuse it across related rules. CSS CSS Share values">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-custom-properties" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Share values with custom properties" aria-pressed="false" aria-label="Save lesson: Share values with custom properties">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-custom-properties/">Share values with custom properties</a>
+  <p>Define a design value once and reuse it across related rules.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Share values</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/css-custom-properties/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-custom-properties" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Choose a unit that fits the job Use relative units when content or the viewport should control size. CSS CSS Choose unit">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-relative-units" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Choose a unit that fits the job" aria-pressed="false" aria-label="Save lesson: Choose a unit that fits the job">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-relative-units/">Choose a unit that fits the job</a>
+  <p>Use relative units when content or the viewport should control size.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Choose unit</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-relative-units/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-relative-units" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Compare block, inline, and inline-block Predict how an element participates in normal flow. CSS CSS Compare block">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-display-modes" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Compare block, inline, and inline-block" aria-pressed="false" aria-label="Save lesson: Compare block, inline, and inline-block">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-display-modes/">Compare block, inline, and inline-block</a>
+  <p>Predict how an element participates in normal flow.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Compare block</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-display-modes/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-display-modes" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Create a responsive grid of cards Let a grid choose the number of columns that fit its container. CSS CSS Create responsive">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-grid-columns" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Create a responsive grid of cards" aria-pressed="false" aria-label="Save lesson: Create a responsive grid of cards">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-grid-columns/">Create a responsive grid of cards</a>
+  <p>Let a grid choose the number of columns that fit its container.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Create responsive</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/css-grid-columns/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-grid-columns" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Place an item across grid tracks Control where a featured card sits in a two-dimensional layout. CSS CSS Place item">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-grid-placement" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Place an item across grid tracks" aria-pressed="false" aria-label="Save lesson: Place an item across grid tracks">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-grid-placement/">Place an item across grid tracks</a>
+  <p>Control where a featured card sits in a two-dimensional layout.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Place item</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/css-grid-placement/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-grid-placement" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Position a small badge relative to a card Choose a positioning context and anchor a small overlay. CSS CSS Position small">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-positioning" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Position a small badge relative to a card" aria-pressed="false" aria-label="Save lesson: Position a small badge relative to a card">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-positioning/">Position a small badge relative to a card</a>
+  <p>Choose a positioning context and anchor a small overlay.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Position small</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/css-positioning/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-positioning" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Keep a section label visible while scrolling Use sticky positioning without removing an element from page flow. CSS CSS Keep section">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-sticky" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Keep a section label visible while scrolling" aria-pressed="false" aria-label="Save lesson: Keep a section label visible while scrolling">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-sticky/">Keep a section label visible while scrolling</a>
+  <p>Use sticky positioning without removing an element from page flow.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Keep section</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-sticky/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-sticky" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Handle content that overflows a box Choose an overflow behavior that preserves access to long content. CSS CSS Handle content">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-overflow" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Handle content that overflows a box" aria-pressed="false" aria-label="Save lesson: Handle content that overflows a box">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-overflow/">Handle content that overflows a box</a>
+  <p>Choose an overflow behavior that preserves access to long content.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Handle content</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-overflow/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-overflow" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Keep paragraphs comfortable to read Limit line length so readers can track text across a screen. CSS CSS Keep paragraphs">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-text-measure" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Keep paragraphs comfortable to read" aria-pressed="false" aria-label="Save lesson: Keep paragraphs comfortable to read">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-text-measure/">Keep paragraphs comfortable to read</a>
+  <p>Limit line length so readers can track text across a screen.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Keep paragraphs</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/css-text-measure/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-text-measure" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Scale a heading smoothly with clamp Set a font size with minimum, fluid, and maximum values. CSS CSS Scale heading">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-fluid-type" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Scale a heading smoothly with clamp" aria-pressed="false" aria-label="Save lesson: Scale a heading smoothly with clamp">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-fluid-type/">Scale a heading smoothly with clamp</a>
+  <p>Set a font size with minimum, fluid, and maximum values.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Scale heading</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/css-fluid-type/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-fluid-type" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Make keyboard focus easy to see Keep a visible focus indicator for interactive controls. CSS CSS Make keyboard">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-focus-visible" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Make keyboard focus easy to see" aria-pressed="false" aria-label="Save lesson: Make keyboard focus easy to see">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-focus-visible/">Make keyboard focus easy to see</a>
+  <p>Keep a visible focus indicator for interactive controls.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Make keyboard</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-focus-visible/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-focus-visible" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Style interactive states with pseudo-classes Give hover, focus, and disabled controls distinct visual states. CSS CSS Style interactive">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-state-pseudo-classes" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Style interactive states with pseudo-classes" aria-pressed="false" aria-label="Save lesson: Style interactive states with pseudo-classes">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-state-pseudo-classes/">Style interactive states with pseudo-classes</a>
+  <p>Give hover, focus, and disabled controls distinct visual states.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Style interactive</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-state-pseudo-classes/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-state-pseudo-classes" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Animate a small state change Use a short transition to make a state change easier to follow. CSS CSS Animate small">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-transitions" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Animate a small state change" aria-pressed="false" aria-label="Save lesson: Animate a small state change">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-transitions/">Animate a small state change</a>
+  <p>Use a short transition to make a state change easier to follow.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Animate small</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-transitions/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-transitions" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Respect reduced-motion preferences Reduce non-essential motion when the operating system requests it. CSS CSS Respect reduced-motion">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-reduced-motion" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Respect reduced-motion preferences" aria-pressed="false" aria-label="Save lesson: Respect reduced-motion preferences">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-reduced-motion/">Respect reduced-motion preferences</a>
+  <p>Reduce non-essential motion when the operating system requests it.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Respect reduced-motion</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-reduced-motion/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-reduced-motion" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Adapt layout with a media query Change a layout when the available viewport crosses a useful threshold. CSS CSS Adapt layout">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-media-queries" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Adapt layout with a media query" aria-pressed="false" aria-label="Save lesson: Adapt layout with a media query">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-media-queries/">Adapt layout with a media query</a>
+  <p>Change a layout when the available viewport crosses a useful threshold.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Adapt layout</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/css-media-queries/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-media-queries" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Advanced"
+  data-search="Let a component respond to its container Use a container query when a component depends on its own available space. CSS CSS Let component">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-container-queries" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Let a component respond to its container" aria-pressed="false" aria-label="Save lesson: Let a component respond to its container">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-container-queries/">Let a component respond to its container</a>
+  <p>Use a container query when a component depends on its own available space.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Let component</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/css-container-queries/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-container-queries" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Use logical properties for direction Make spacing follow writing direction without separate RTL rules. CSS CSS Use logical">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-logical-properties" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Use logical properties for direction" aria-pressed="false" aria-label="Save lesson: Use logical properties for direction">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-logical-properties/">Use logical properties for direction</a>
+  <p>Make spacing follow writing direction without separate RTL rules.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Use logical</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-logical-properties/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-logical-properties" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Support the browser color scheme Tell browser-controlled surfaces which color schemes the page supports. CSS CSS Support the">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-color-scheme" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Support the browser color scheme" aria-pressed="false" aria-label="Save lesson: Support the browser color scheme">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/css-color-scheme/">Support the browser color scheme</a>
+  <p>Tell browser-controlled surfaces which color schemes the page supports.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Support the</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/css-color-scheme/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-color-scheme" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Name values with const and let Store values under names that communicate their role. JavaScript variables syntax">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-variables" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Name values with const and let" aria-pressed="false" aria-label="Save lesson: Name values with const and let">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-variables/">Name values with const and let</a>
+  <p>Store values under names that communicate their role.</p>
+  <div class="tag-list">
+      <span class="tag">variables</span>
+      <span class="tag">syntax</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-variables/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-variables" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Package a reusable function Turn a repeatable calculation into a clear function. JavaScript functions reusability">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-functions" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Package a reusable function" aria-pressed="false" aria-label="Save lesson: Package a reusable function">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-functions/">Package a reusable function</a>
+  <p>Turn a repeatable calculation into a clear function.</p>
+  <div class="tag-list">
+      <span class="tag">functions</span>
+      <span class="tag">reusability</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/js-functions/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-functions" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Transform a list with map Create a new array by transforming every value in an existing array. JavaScript arrays data transformation">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-map" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Transform a list with map" aria-pressed="false" aria-label="Save lesson: Transform a list with map">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-array-map/">Transform a list with map</a>
+  <p>Create a new array by transforming every value in an existing array.</p>
+  <div class="tag-list">
+      <span class="tag">arrays</span>
+      <span class="tag">data transformation</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/js-array-map/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-map" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Respond to a button click Connect an accessible control to a small DOM update. JavaScript events DOM">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-dom-events" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Respond to a button click" aria-pressed="false" aria-label="Save lesson: Respond to a button click">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-dom-events/">Respond to a button click</a>
+  <p>Connect an accessible control to a small DOM update.</p>
+  <div class="tag-list">
+      <span class="tag">events</span>
+      <span class="tag">DOM</span>
+  </div>
+  <div class="card-foot">
+    <span>8 min read</span>
+    <a href="/lesson/js-dom-events/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-dom-events" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Work with useful string methods Normalize a string before comparing or displaying it. JavaScript JavaScript Work with">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-strings" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Work with useful string methods" aria-pressed="false" aria-label="Save lesson: Work with useful string methods">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-strings/">Work with useful string methods</a>
+  <p>Normalize a string before comparing or displaying it.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Work with</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/js-strings/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-strings" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Build readable messages with template literals Insert values into a string without manual concatenation. JavaScript JavaScript Build readable">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-template-literals" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Build readable messages with template literals" aria-pressed="false" aria-label="Save lesson: Build readable messages with template literals">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-template-literals/">Build readable messages with template literals</a>
+  <p>Insert values into a string without manual concatenation.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Build readable</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/js-template-literals/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-template-literals" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Choose a result with a conditional Run a different branch when a value meets a clear condition. JavaScript JavaScript Choose result">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-conditionals" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Choose a result with a conditional" aria-pressed="false" aria-label="Save lesson: Choose a result with a conditional">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-conditionals/">Choose a result with a conditional</a>
+  <p>Run a different branch when a value meets a clear condition.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Choose result</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-conditionals/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-conditionals" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Compare values without type surprises Use strict equality to compare both value and type. JavaScript JavaScript Compare values">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-comparisons" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Compare values without type surprises" aria-pressed="false" aria-label="Save lesson: Compare values without type surprises">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-comparisons/">Compare values without type surprises</a>
+  <p>Use strict equality to compare both value and type.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Compare values</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-comparisons/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-comparisons" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Combine conditions with boolean logic Require more than one condition before enabling an action. JavaScript JavaScript Combine conditions">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-boolean-logic" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Combine conditions with boolean logic" aria-pressed="false" aria-label="Save lesson: Combine conditions with boolean logic">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-boolean-logic/">Combine conditions with boolean logic</a>
+  <p>Require more than one condition before enabling an action.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Combine conditions</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-boolean-logic/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-boolean-logic" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Keep matching items with filter Create a new list containing items that pass a test. JavaScript JavaScript Keep matching">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-filter" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Keep matching items with filter" aria-pressed="false" aria-label="Save lesson: Keep matching items with filter">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-array-filter/">Keep matching items with filter</a>
+  <p>Create a new list containing items that pass a test.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Keep matching</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-array-filter/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-filter" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Find the first matching item Retrieve one item from an array using a clear test. JavaScript JavaScript Find the">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-find" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Find the first matching item" aria-pressed="false" aria-label="Save lesson: Find the first matching item">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-array-find/">Find the first matching item</a>
+  <p>Retrieve one item from an array using a clear test.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Find the</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-array-find/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-find" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="Summarize a list with reduce Combine a collection into one total using an explicit initial value. JavaScript JavaScript Summarize list">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-reduce" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Summarize a list with reduce" aria-pressed="false" aria-label="Save lesson: Summarize a list with reduce">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-array-reduce/">Summarize a list with reduce</a>
+  <p>Combine a collection into one total using an explicit initial value.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Summarize list</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/js-array-reduce/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-reduce" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Group related values in an object Represent one item with named properties instead of positional values. JavaScript JavaScript Group related">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-objects" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Group related values in an object" aria-pressed="false" aria-label="Save lesson: Group related values in an object">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-objects/">Group related values in an object</a>
+  <p>Represent one item with named properties instead of positional values.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Group related</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-objects/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-objects" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Pick object properties with destructuring Read several named properties into local variables. JavaScript JavaScript Pick object">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-destructuring" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Pick object properties with destructuring" aria-pressed="false" aria-label="Save lesson: Pick object properties with destructuring">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-destructuring/">Pick object properties with destructuring</a>
+  <p>Read several named properties into local variables.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Pick object</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-destructuring/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-destructuring" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Set a useful default parameter Let a function handle an omitted argument predictably. JavaScript JavaScript Set useful">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-default-parameters" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Set a useful default parameter" aria-pressed="false" aria-label="Save lesson: Set a useful default parameter">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-default-parameters/">Set a useful default parameter</a>
+  <p>Let a function handle an omitted argument predictably.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Set useful</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-default-parameters/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-default-parameters" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Repeat a task with a counted loop Run a short block a known number of times. JavaScript JavaScript Repeat task">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-loops" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Repeat a task with a counted loop" aria-pressed="false" aria-label="Save lesson: Repeat a task with a counted loop">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-loops/">Repeat a task with a counted loop</a>
+  <p>Run a short block a known number of times.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Repeat task</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-loops/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-loops" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Read each item with for...of Iterate over array values without managing an index manually. JavaScript JavaScript Read each">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-for-of" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Read each item with for...of" aria-pressed="false" aria-label="Save lesson: Read each item with for...of">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-for-of/">Read each item with for...of</a>
+  <p>Iterate over array values without managing an index manually.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Read each</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/js-for-of/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-for-of" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="Keep private state in a closure Return a function that remembers a value from its outer scope. JavaScript JavaScript Keep private">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-scope-closures" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Keep private state in a closure" aria-pressed="false" aria-label="Save lesson: Keep private state in a closure">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-scope-closures/">Keep private state in a closure</a>
+  <p>Return a function that remembers a value from its outer scope.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Keep private</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/js-scope-closures/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-scope-closures" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Handle a failure with try and catch Show a useful fallback when an operation can throw an error. JavaScript JavaScript Handle failure">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-error-handling" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Handle a failure with try and catch" aria-pressed="false" aria-label="Save lesson: Handle a failure with try and catch">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-error-handling/">Handle a failure with try and catch</a>
+  <p>Show a useful fallback when an operation can throw an error.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Handle failure</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/js-error-handling/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-error-handling" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Convert data with JSON methods Serialize a plain data object and parse it back safely. JavaScript JavaScript Convert data">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-json" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Convert data with JSON methods" aria-pressed="false" aria-label="Save lesson: Convert data with JSON methods">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-json/">Convert data with JSON methods</a>
+  <p>Serialize a plain data object and parse it back safely.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Convert data</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-json/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-json" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Persist a small preference in the browser Save a non-sensitive string and restore it on the next visit. JavaScript JavaScript Persist small">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-local-storage" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Persist a small preference in the browser" aria-pressed="false" aria-label="Save lesson: Persist a small preference in the browser">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-local-storage/">Persist a small preference in the browser</a>
+  <p>Save a non-sensitive string and restore it on the next visit.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Persist small</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/js-local-storage/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-local-storage" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Select elements from the document Find one element or a set of matching elements by selector. JavaScript JavaScript Select elements">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-dom-query" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Select elements from the document" aria-pressed="false" aria-label="Save lesson: Select elements from the document">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-dom-query/">Select elements from the document</a>
+  <p>Find one element or a set of matching elements by selector.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Select elements</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-dom-query/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-dom-query" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Create DOM content with textContent Build a new element without parsing user-provided text as HTML. JavaScript JavaScript Create DOM">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-dom-create" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Create DOM content with textContent" aria-pressed="false" aria-label="Save lesson: Create DOM content with textContent">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-dom-create/">Create DOM content with textContent</a>
+  <p>Build a new element without parsing user-provided text as HTML.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Create DOM</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/js-dom-create/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-dom-create" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="Handle repeated controls with event delegation Listen on a stable parent and identify the activated child control. JavaScript JavaScript Handle repeated">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-event-delegation" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Handle repeated controls with event delegation" aria-pressed="false" aria-label="Save lesson: Handle repeated controls with event delegation">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-event-delegation/">Handle repeated controls with event delegation</a>
+  <p>Listen on a stable parent and identify the activated child control.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Handle repeated</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/js-event-delegation/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-event-delegation" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Read form values at submission Use the submit event and FormData to handle a small form. JavaScript JavaScript Read form">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-form-submit" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Read form values at submission" aria-pressed="false" aria-label="Save lesson: Read form values at submission">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-form-submit/">Read form values at submission</a>
+  <p>Use the submit event and FormData to handle a small form.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Read form</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/js-form-submit/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-form-submit" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Check a fetch response before using it Request JSON and treat HTTP errors separately from network errors. JavaScript JavaScript Check fetch">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-fetch-basics" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Check a fetch response before using it" aria-pressed="false" aria-label="Save lesson: Check a fetch response before using it">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-fetch-basics/">Check a fetch response before using it</a>
+  <p>Request JSON and treat HTTP errors separately from network errors.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Check fetch</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/js-fetch-basics/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-fetch-basics" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Read asynchronous code with async and await Wait for a promise result inside an asynchronous function. JavaScript JavaScript Read asynchronous">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-async-await" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Read asynchronous code with async and await" aria-pressed="false" aria-label="Save lesson: Read asynchronous code with async and await">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-async-await/">Read asynchronous code with async and await</a>
+  <p>Wait for a promise result inside an asynchronous function.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Read asynchronous</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/js-async-await/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-async-await" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="Wait for independent promises together Run independent asynchronous requests concurrently with Promise.all. JavaScript JavaScript Wait for">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-promises-all" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Wait for independent promises together" aria-pressed="false" aria-label="Save lesson: Wait for independent promises together">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-promises-all/">Wait for independent promises together</a>
+  <p>Run independent asynchronous requests concurrently with Promise.all.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Wait for</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/js-promises-all/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-promises-all" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Split code into JavaScript modules Export a focused helper and import it where it is used. JavaScript JavaScript Split code">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-modules" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Split code into JavaScript modules" aria-pressed="false" aria-label="Save lesson: Split code into JavaScript modules">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-modules/">Split code into JavaScript modules</a>
+  <p>Export a focused helper and import it where it is used.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Split code</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/js-modules/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-modules" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="Debounce a fast stream of input events Run an expensive search after typing pauses instead of on every keystroke. JavaScript JavaScript Debounce fast">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-debounce" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Debounce a fast stream of input events" aria-pressed="false" aria-label="Save lesson: Debounce a fast stream of input events">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/js-debounce/">Debounce a fast stream of input events</a>
+  <p>Run an expensive search after typing pauses instead of on every keystroke.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Debounce fast</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/js-debounce/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-debounce" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="Give an SVG a scalable coordinate space Draw a simple vector shape that scales cleanly. SVG SVG vector graphics">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-viewbox" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Give an SVG a scalable coordinate space" aria-pressed="false" aria-label="Save lesson: Give an SVG a scalable coordinate space">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/svg-viewbox/">Give an SVG a scalable coordinate space</a>
+  <p>Draw a simple vector shape that scales cleanly.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">vector graphics</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/svg-viewbox/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-viewbox" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="Read a compact SVG path Understand the move and line commands used in a path. SVG SVG paths">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-path-basics" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Read a compact SVG path" aria-pressed="false" aria-label="Save lesson: Read a compact SVG path">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/svg-path-basics/">Read a compact SVG path</a>
+  <p>Understand the move and line commands used in a path.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">paths</span>
+  </div>
+  <div class="card-foot">
+    <span>8 min read</span>
+    <a href="/lesson/svg-path-basics/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-path-basics" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="Draw basic circles and rectangles Combine common SVG shape elements inside one coordinate space. SVG SVG Draw basic">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-circle-rectangle" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Draw basic circles and rectangles" aria-pressed="false" aria-label="Save lesson: Draw basic circles and rectangles">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/svg-circle-rectangle/">Draw basic circles and rectangles</a>
+  <p>Combine common SVG shape elements inside one coordinate space.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Draw basic</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/svg-circle-rectangle/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-circle-rectangle" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="Connect points with lines and polylines Draw separate or connected straight segments with SVG coordinates. SVG SVG Connect points">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-lines-polylines" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Connect points with lines and polylines" aria-pressed="false" aria-label="Save lesson: Connect points with lines and polylines">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/svg-lines-polylines/">Connect points with lines and polylines</a>
+  <p>Draw separate or connected straight segments with SVG coordinates.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Connect points</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/svg-lines-polylines/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-lines-polylines" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="Separate SVG fill from stroke Control an SVG shape’s interior and outline independently. SVG SVG Separate SVG">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-fill-stroke" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Separate SVG fill from stroke" aria-pressed="false" aria-label="Save lesson: Separate SVG fill from stroke">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/svg-fill-stroke/">Separate SVG fill from stroke</a>
+  <p>Control an SVG shape’s interior and outline independently.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Separate SVG</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min read</span>
+    <a href="/lesson/svg-fill-stroke/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-fill-stroke" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="Organize related SVG shapes in a group Apply shared attributes to related child shapes. SVG SVG Organize related">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-groups" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Organize related SVG shapes in a group" aria-pressed="false" aria-label="Save lesson: Organize related SVG shapes in a group">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/svg-groups/">Organize related SVG shapes in a group</a>
+  <p>Apply shared attributes to related child shapes.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Organize related</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/svg-groups/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-groups" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="Preserve an SVG drawing’s proportions Choose how a viewBox fits into an image with a different ratio. SVG SVG Preserve SVG">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-aspect-ratio" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Preserve an SVG drawing’s proportions" aria-pressed="false" aria-label="Save lesson: Preserve an SVG drawing’s proportions">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/svg-aspect-ratio/">Preserve an SVG drawing’s proportions</a>
+  <p>Choose how a viewBox fits into an image with a different ratio.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Preserve SVG</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/svg-aspect-ratio/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-aspect-ratio" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="Give meaningful inline SVG an accessible name Expose a concise name for an informative inline illustration. SVG SVG Give meaningful">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-accessible-name" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Give meaningful inline SVG an accessible name" aria-pressed="false" aria-label="Save lesson: Give meaningful inline SVG an accessible name">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/svg-accessible-name/">Give meaningful inline SVG an accessible name</a>
+  <p>Expose a concise name for an informative inline illustration.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Give meaningful</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/svg-accessible-name/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-accessible-name" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Advanced"
+  data-search="Define and reuse an SVG gradient Create a gradient in defs and reference it from a shape. SVG SVG Define and">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-gradients" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Define and reuse an SVG gradient" aria-pressed="false" aria-label="Save lesson: Define and reuse an SVG gradient">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/svg-gradients/">Define and reuse an SVG gradient</a>
+  <p>Create a gradient in defs and reference it from a shape.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Define and</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/svg-gradients/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-gradients" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Advanced"
+  data-search="Reuse a graphic with symbol and use Define a graphic once and render it at multiple places. SVG SVG Reuse graphic">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-symbol-use" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Reuse a graphic with symbol and use" aria-pressed="false" aria-label="Save lesson: Reuse a graphic with symbol and use">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/svg-symbol-use/">Reuse a graphic with symbol and use</a>
+  <p>Define a graphic once and render it at multiple places.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Reuse graphic</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/svg-symbol-use/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-symbol-use" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Follow a browser request Explain the basic trip from a URL to a rendered page. Web Fundamentals HTTP browser">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-http-request" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Follow a browser request" aria-pressed="false" aria-label="Save lesson: Follow a browser request">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/web-http-request/">Follow a browser request</a>
+  <p>Explain the basic trip from a URL to a rendered page.</p>
+  <div class="tag-list">
+      <span class="tag">HTTP</span>
+      <span class="tag">browser</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/web-http-request/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-http-request" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Start with accessible defaults Make a small interface usable with keyboard and assistive technology. Web Fundamentals accessibility keyboard">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-accessibility-start" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Start with accessible defaults" aria-pressed="false" aria-label="Save lesson: Start with accessible defaults">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/web-accessibility-start/">Start with accessible defaults</a>
+  <p>Make a small interface usable with keyboard and assistive technology.</p>
+  <div class="tag-list">
+      <span class="tag">accessibility</span>
+      <span class="tag">keyboard</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/web-accessibility-start/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-accessibility-start" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Read the parts of a web address Identify a URL’s scheme, host, path, query, and fragment. Web Fundamentals Web Fundamentals Read the">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-url-parts" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Read the parts of a web address" aria-pressed="false" aria-label="Save lesson: Read the parts of a web address">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/web-url-parts/">Read the parts of a web address</a>
+  <p>Identify a URL’s scheme, host, path, query, and fragment.</p>
+  <div class="tag-list">
+      <span class="tag">Web Fundamentals</span>
+      <span class="tag">Read the</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/web-url-parts/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-url-parts" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Match common HTTP methods to intent Describe when a browser or client uses GET, POST, or DELETE. Web Fundamentals Web Fundamentals Match common">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-http-methods" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Match common HTTP methods to intent" aria-pressed="false" aria-label="Save lesson: Match common HTTP methods to intent">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/web-http-methods/">Match common HTTP methods to intent</a>
+  <p>Describe when a browser or client uses GET, POST, or DELETE.</p>
+  <div class="tag-list">
+      <span class="tag">Web Fundamentals</span>
+      <span class="tag">Match common</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/web-http-methods/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-http-methods" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Interpret common HTTP status codes Use the response status to understand whether a request succeeded. Web Fundamentals Web Fundamentals Interpret common">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-status-codes" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Interpret common HTTP status codes" aria-pressed="false" aria-label="Save lesson: Interpret common HTTP status codes">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/web-status-codes/">Interpret common HTTP status codes</a>
+  <p>Use the response status to understand whether a request succeeded.</p>
+  <div class="tag-list">
+      <span class="tag">Web Fundamentals</span>
+      <span class="tag">Interpret common</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/web-status-codes/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-status-codes" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Intermediate"
+  data-search="Use headers to describe a response Recognize how headers describe content and caching behavior. Web Fundamentals Web Fundamentals Use headers">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-request-headers" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Use headers to describe a response" aria-pressed="false" aria-label="Save lesson: Use headers to describe a response">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/web-request-headers/">Use headers to describe a response</a>
+  <p>Recognize how headers describe content and caching behavior.</p>
+  <div class="tag-list">
+      <span class="tag">Web Fundamentals</span>
+      <span class="tag">Use headers</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min read</span>
+    <a href="/lesson/web-request-headers/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-request-headers" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Intermediate"
+  data-search="Understand the same-origin boundary Explain why a page cannot freely read every cross-origin response. Web Fundamentals Web Fundamentals Understand the">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-same-origin" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Understand the same-origin boundary" aria-pressed="false" aria-label="Save lesson: Understand the same-origin boundary">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/web-same-origin/">Understand the same-origin boundary</a>
+  <p>Explain why a page cannot freely read every cross-origin response.</p>
+  <div class="tag-list">
+      <span class="tag">Web Fundamentals</span>
+      <span class="tag">Understand the</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min read</span>
+    <a href="/lesson/web-same-origin/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-same-origin" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Intermediate"
+  data-search="Recognize when a response can be cached Explain how cache directives affect reuse of a response. Web Fundamentals Web Fundamentals Recognize when">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-cache-control" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Recognize when a response can be cached" aria-pressed="false" aria-label="Save lesson: Recognize when a response can be cached">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/web-cache-control/">Recognize when a response can be cached</a>
+  <p>Explain how cache directives affect reuse of a response.</p>
+  <div class="tag-list">
+      <span class="tag">Web Fundamentals</span>
+      <span class="tag">Recognize when</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/web-cache-control/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-cache-control" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Trace how a browser builds a page Connect downloaded HTML and CSS to the rendered interface. Web Fundamentals Web Fundamentals Trace how">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Beginner</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-rendering-steps" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Trace how a browser builds a page" aria-pressed="false" aria-label="Save lesson: Trace how a browser builds a page">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/web-rendering-steps/">Trace how a browser builds a page</a>
+  <p>Connect downloaded HTML and CSS to the rendered interface.</p>
+  <div class="tag-list">
+      <span class="tag">Web Fundamentals</span>
+      <span class="tag">Trace how</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/web-rendering-steps/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-rendering-steps" hidden>✓ Completed</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Advanced"
+  data-search="Start with a useful HTML foundation Keep core content available before optional enhancement loads. Web Fundamentals Web Fundamentals Start with">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Intermediate</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-progressive-enhancement" data-save-label="Save lesson" data-saved-label="Saved" data-lesson-title="Start with a useful HTML foundation" aria-pressed="false" aria-label="Save lesson: Start with a useful HTML foundation">☆</button>
+  </div>
+  <a class="lesson-title" href="/lesson/web-progressive-enhancement/">Start with a useful HTML foundation</a>
+  <p>Keep core content available before optional enhancement loads.</p>
+  <div class="tag-list">
+      <span class="tag">Web Fundamentals</span>
+      <span class="tag">Start with</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min read</span>
+    <a href="/lesson/web-progressive-enhancement/">Read →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-progressive-enhancement" hidden>✓ Completed</span>
+</article>  </div>
+  <p class="empty-state" data-empty-state hidden>No lessons match those filters. Try another phrase or remove a filter.</p>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="/references/">References</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Feedback</a>
+        </nav>
+        <span class="footer-note">Your progress and favorites stay in this browser.</span>
+      </div>
+    </footer>
+  </body>
+</html>

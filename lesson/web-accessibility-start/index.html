@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Start with accessible defaults · Dev Code Resources</title>
+    <meta name="description" content="Make a small interface usable with keyboard and assistive technology.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Start with accessible defaults · Dev Code Resources">
+    <meta property="og:description" content="Make a small interface usable with keyboard and assistive technology.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Start with accessible defaults · Dev Code Resources">
+    <meta name="twitter:description" content="Make a small interface usable with keyboard and assistive technology.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Start here</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+        <form class="top-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">Search lessons…</label>
+          <input id="global-search" type="search" name="q" placeholder="Search lessons…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="Search lessons…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">Interface language</label>
+          <select id="language-switch" data-language-switch aria-label="Interface language">
+            <option value="/lesson/web-accessibility-start/" selected>EN · English</option>
+            <option value="/fr/lesson/web-accessibility-start/" >FR · Français</option>
+            <option value="/ar/lesson/web-accessibility-start/" >ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">Search lessons…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="Search lessons…" data-global-search>
+          <button type="submit">Search lessons…</button>
+        </form>
+        <nav aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section lesson-page">
+  <nav class="breadcrumbs" aria-label="Primary navigation">
+    <a href="/learn/">Lessons</a><span aria-hidden="true">/</span>
+    <span>Web Fundamentals</span><span aria-hidden="true">/</span>
+    <span aria-current="page">Start with accessible defaults</span>
+  </nav>
+  <header class="lesson-header">
+    <div class="badges">
+      <span class="badge">Web Fundamentals</span>
+      <span class="badge">Beginner</span>
+      <span class="badge">7 min read</span>
+    </div>
+    <h1>Start with accessible defaults</h1>
+    <p class="lead">Accessibility starts with the basics: semantic controls, visible focus, clear labels, and sufficient contrast. These choices help many people.</p>
+    <div class="button-row">
+      <button class="button button-secondary" type="button" data-favorite="web-accessibility-start" data-save-label="Save lesson" data-saved-label="Saved" aria-pressed="false">Save lesson</button>
+      <button class="button button-primary" type="button" data-complete="web-accessibility-start" data-complete-label="Mark as complete" data-completed-label="Completed" aria-pressed="false">Mark as complete</button>
+    </div>
+  </header>
+  <div class="lesson-layout">
+    <article class="lesson-content">
+      <section id="objective" class="lesson-section">
+        <h2>What you’ll learn</h2>
+        <div class="objective-box">Make a small interface usable with keyboard and assistive technology.</div>
+      </section>
+      <section id="lesson" class="lesson-section prose">
+        <h2>Lesson</h2>
+        <p>Use the right native element before reaching for ARIA. Test with Tab, Shift+Tab, Enter, and Space; every action should have a visible focus state.</p>
+      </section>
+      <section id="example" class="lesson-section">
+        <div class="section-heading compact"><h2>CODE EXAMPLE</h2><span>Original example</span></div>
+        <div class="code-box">
+          <div class="code-title"><span>example.txt</span>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="Copied">&lt;built-in method copy of dict object at 0x7c63b9621d80&gt;</button>
+          </div>
+          <pre dir="ltr"><code><span class="syntax-tag">&lt;button class=&quot;save-button&quot; type=&quot;button&quot;&gt;</span>
+  Save lesson
+<span class="syntax-tag">&lt;/button&gt;</span>
+
+.save-button:focus-visible {
+  outline: 3px solid <span class="syntax-value">#d9894d</span>;
+  outline-offset: 3px;
+}</code></pre>
+        </div>
+<p class="small-note">Concept sketch, not runnable source code.</p>      </section>
+      <section class="result-box">
+        <h2>Expected result</h2><p>The button is keyboard-operable and its focus is easy to spot.</p>
+      </section>
+      <section id="exercise" class="exercise-box">
+        <h2>Make it yours</h2><p>Navigate a page without a mouse. Fix any control that cannot be reached or whose focus is hard to see.</p>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep in mind</h2>
+        <ul class="key-points"><li>Prefer native HTML controls.</li><li>Keyboard access is essential.</li><li>Accessibility is a practice, not a final polish.</li></ul>
+      </section>
+      <section id="references" class="lesson-section">
+        <h2>Further reading</h2>
+        <ul class="reference-list">
+            <li><a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/" target="_blank" rel="noopener noreferrer">W3C WAI: Introduction to Web Accessibility <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep going</h2>
+        <div class="related-grid">
+            <a class="related-card" href="/lesson/web-http-request/">Follow a browser request →</a>
+            <a class="related-card" href="/lesson/web-url-parts/">Read the parts of a web address →</a>
+        </div>
+      </section>
+      <nav class="lesson-pager" aria-label="Primary navigation">
+<a href="/lesson/web-http-request/"><span>Previous lesson</span><strong>Follow a browser request</strong></a><a class="pager-next" href="/lesson/web-url-parts/"><span>Next lesson</span><strong>Read the parts of a web address</strong></a>      </nav>
+    </article>
+    <aside class="lesson-aside">
+      <p class="eyebrow">On this page</p>
+      <a href="#objective">What you’ll learn</a>
+      <a href="#lesson">Lesson</a>
+      <a href="#example">CODE EXAMPLE</a>
+      <a href="#exercise">Make it yours</a>
+      <a href="#references">Further reading</a>
+    </aside>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="/references/">References</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Feedback</a>
+        </nav>
+        <span class="footer-note">Your progress and favorites stay in this browser.</span>
+      </div>
+    </footer>
+  </body>
+</html>

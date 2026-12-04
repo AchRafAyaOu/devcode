@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Give an SVG a scalable coordinate space · Dev Code Resources</title>
+    <meta name="description" content="Draw a simple vector shape that scales cleanly.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Give an SVG a scalable coordinate space · Dev Code Resources">
+    <meta property="og:description" content="Draw a simple vector shape that scales cleanly.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Give an SVG a scalable coordinate space · Dev Code Resources">
+    <meta name="twitter:description" content="Draw a simple vector shape that scales cleanly.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Start here</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+        <form class="top-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">Search lessons…</label>
+          <input id="global-search" type="search" name="q" placeholder="Search lessons…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="Search lessons…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">Interface language</label>
+          <select id="language-switch" data-language-switch aria-label="Interface language">
+            <option value="/lesson/svg-viewbox/" selected>EN · English</option>
+            <option value="/fr/lesson/svg-viewbox/" >FR · Français</option>
+            <option value="/ar/lesson/svg-viewbox/" >ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">Search lessons…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="Search lessons…" data-global-search>
+          <button type="submit">Search lessons…</button>
+        </form>
+        <nav aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/learn/">Lessons</a>
+          <a href="/paths/">Learning paths</a>
+          <a href="/projects/">Projects</a>
+          <a href="/docs/">Help center</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section lesson-page">
+  <nav class="breadcrumbs" aria-label="Primary navigation">
+    <a href="/learn/">Lessons</a><span aria-hidden="true">/</span>
+    <span>SVG</span><span aria-hidden="true">/</span>
+    <span aria-current="page">Give an SVG a scalable coordinate space</span>
+  </nav>
+  <header class="lesson-header">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Beginner</span>
+      <span class="badge">6 min read</span>
+    </div>
+    <h1>Give an SVG a scalable coordinate space</h1>
+    <p class="lead">SVG describes shapes with coordinates rather than pixels. Its viewBox defines the drawing space that the browser scales into the image box.</p>
+    <div class="button-row">
+      <button class="button button-secondary" type="button" data-favorite="svg-viewbox" data-save-label="Save lesson" data-saved-label="Saved" aria-pressed="false">Save lesson</button>
+      <button class="button button-primary" type="button" data-complete="svg-viewbox" data-complete-label="Mark as complete" data-completed-label="Completed" aria-pressed="false">Mark as complete</button>
+    </div>
+  </header>
+  <div class="lesson-layout">
+    <article class="lesson-content">
+      <section id="objective" class="lesson-section">
+        <h2>What you’ll learn</h2>
+        <div class="objective-box">Draw a simple vector shape that scales cleanly.</div>
+      </section>
+      <section id="lesson" class="lesson-section prose">
+        <h2>Lesson</h2>
+        <p>The four viewBox numbers are x, y, width, and height. Keep the element responsive with a CSS width and let its intrinsic ratio preserve shape.</p>
+      </section>
+      <section id="example" class="lesson-section">
+        <div class="section-heading compact"><h2>CODE EXAMPLE</h2><span>Original example</span></div>
+        <div class="code-box">
+          <div class="code-title"><span>example.svg</span>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="Copied">&lt;built-in method copy of dict object at 0x7c63b9621d80&gt;</button>
+          </div>
+          <pre dir="ltr"><code><span class="syntax-tag">&lt;svg viewBox=&quot;0 0 120 80&quot;
+  role=&quot;img&quot; aria-labelledby=&quot;mark-title&quot;&gt;</span>
+  <span class="syntax-tag">&lt;title id=&quot;mark-title&quot;&gt;</span>A simple sun<span class="syntax-tag">&lt;/title&gt;</span>
+  <span class="syntax-tag">&lt;circle cx=&quot;60&quot; cy=&quot;40&quot; r=&quot;22&quot;
+    fill=&quot;#e4a45f&quot; /&gt;</span>
+<span class="syntax-tag">&lt;/svg&gt;</span></code></pre>
+        </div>
+      </section>
+      <section class="result-box">
+        <h2>Expected result</h2><p>The circle remains crisp while the SVG scales to the available width.</p>
+      </section>
+      <section id="exercise" class="exercise-box">
+        <h2>Make it yours</h2><p>Add a second small circle to the drawing and describe the whole image with a useful title.</p>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep in mind</h2>
+        <ul class="key-points"><li>viewBox defines SVG coordinates.</li><li>Use title or accessible name for meaningful art.</li><li>Use decorative SVG with aria-hidden=&#34;true&#34;.</li></ul>
+      </section>
+      <section id="references" class="lesson-section">
+        <h2>Further reading</h2>
+        <ul class="reference-list">
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/svg" target="_blank" rel="noopener noreferrer">MDN: SVG element <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.w3.org/TR/SVG2/" target="_blank" rel="noopener noreferrer">W3C SVG 2 <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <h2>Keep going</h2>
+        <div class="related-grid">
+            <a class="related-card" href="/lesson/svg-path-basics/">Read a compact SVG path →</a>
+            <a class="related-card" href="/lesson/svg-circle-rectangle/">Draw basic circles and rectangles →</a>
+        </div>
+      </section>
+      <nav class="lesson-pager" aria-label="Primary navigation">
+<a href="/lesson/js-debounce/"><span>Previous lesson</span><strong>Debounce a fast stream of input events</strong></a><a class="pager-next" href="/lesson/svg-path-basics/"><span>Next lesson</span><strong>Read a compact SVG path</strong></a>      </nav>
+    </article>
+    <aside class="lesson-aside">
+      <p class="eyebrow">On this page</p>
+      <a href="#objective">What you’ll learn</a>
+      <a href="#lesson">Lesson</a>
+      <a href="#example">CODE EXAMPLE</a>
+      <a href="#exercise">Make it yours</a>
+      <a href="#references">Further reading</a>
+    </aside>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="/references/">References</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Feedback</a>
+        </nav>
+        <span class="footer-note">Your progress and favorites stay in this browser.</span>
+      </div>
+    </footer>
+  </body>
+</html>

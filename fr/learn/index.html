@@ -1,0 +1,2433 @@
+<!doctype html>
+<html lang="fr" dir="ltr" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>La bibliothèque de leçons · Dev Code Resources</title>
+    <meta name="description" content="Des explications courtes et ciblées pour ce que vous construisez chaque jour.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="La bibliothèque de leçons · Dev Code Resources">
+    <meta property="og:description" content="Des explications courtes et ciblées pour ce que vous construisez chaque jour.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="La bibliothèque de leçons · Dev Code Resources">
+    <meta name="twitter:description" content="Des explications courtes et ciblées pour ce que vous construisez chaque jour.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Commencer ici</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/fr/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Navigation principale">
+          <a href="/fr/">Accueil</a>
+          <a href="/fr/learn/">Leçons</a>
+          <a href="/fr/paths/">Parcours</a>
+          <a href="/fr/projects/">Projets</a>
+          <a href="/fr/docs/">Centre d’aide</a>
+        </nav>
+        <form class="top-search" action="/fr/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">Rechercher une leçon…</label>
+          <input id="global-search" type="search" name="q" placeholder="Rechercher une leçon…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="Rechercher une leçon…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">Langue de l’interface</label>
+          <select id="language-switch" data-language-switch aria-label="Langue de l’interface">
+            <option value="/learn/" >EN · English</option>
+            <option value="/fr/learn/" selected>FR · Français</option>
+            <option value="/ar/learn/" >ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Changer de thème" title="Changer de thème">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="Ouvrir la navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/fr/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">Rechercher une leçon…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="Rechercher une leçon…" data-global-search>
+          <button type="submit">Rechercher une leçon…</button>
+        </form>
+        <nav aria-label="Navigation principale">
+          <a href="/fr/">Accueil</a>
+          <a href="/fr/learn/">Leçons</a>
+          <a href="/fr/paths/">Parcours</a>
+          <a href="/fr/projects/">Projets</a>
+          <a href="/fr/docs/">Centre d’aide</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section">
+  <header class="page-heading">
+    <p class="eyebrow">leçons publiées · 100</p>
+    <h1>La bibliothèque de leçons</h1>
+    <p class="lead">Des explications courtes et ciblées pour ce que vous construisez chaque jour.</p>
+  </header>
+  <section class="filter-panel" aria-label="Rechercher par sujet, compétence ou mot-clé">
+    <label class="field field-search">Rechercher par sujet, compétence ou mot-clé
+      <input type="search" data-filter-search placeholder="Rechercher une leçon…">
+    </label>
+    <label class="field">Filtrer par sujet
+      <select data-filter-category>
+        <option value="">Tous les sujets</option>
+          <option value="All topics">All topics</option>
+          <option value="HTML">HTML</option>
+          <option value="CSS">CSS</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="SVG">SVG</option>
+          <option value="Web Fundamentals">Fondamentaux du Web</option>
+      </select>
+    </label>
+    <label class="field">Filtrer par niveau
+      <select data-filter-level>
+        <option value="">Tous niveaux</option>
+        <option value="Beginner">Débutant</option>
+        <option value="Intermediate">Intermédiaire</option>
+        <option value="Advanced">Avancé</option>
+      </select>
+    </label>
+  </section>
+  <section class="tag-filter-panel" aria-label="Filtrer par étiquette">
+    <div class="eyebrow">Filtrer par étiquette</div>
+    <div class="tag-options">
+        <button type="button" class="tag-choice" data-filter-tag="accessibilité" aria-pressed="false">accessibilité</button>
+        <button type="button" class="tag-choice" data-filter-tag="Adapter mise" aria-pressed="false">Adapter mise</button>
+        <button type="button" class="tag-choice" data-filter-tag="Adapter type" aria-pressed="false">Adapter type</button>
+        <button type="button" class="tag-choice" data-filter-tag="Ajouter contrôle" aria-pressed="false">Ajouter contrôle</button>
+        <button type="button" class="tag-choice" data-filter-tag="Animer petit" aria-pressed="false">Animer petit</button>
+        <button type="button" class="tag-choice" data-filter-tag="Associer les" aria-pressed="false">Associer les</button>
+        <button type="button" class="tag-choice" data-filter-tag="Associer une" aria-pressed="false">Associer une</button>
+        <button type="button" class="tag-choice" data-filter-tag="Attendre ensemble" aria-pressed="false">Attendre ensemble</button>
+        <button type="button" class="tag-choice" data-filter-tag="Choisir bon" aria-pressed="false">Choisir bon</button>
+        <button type="button" class="tag-choice" data-filter-tag="Choisir résultat" aria-pressed="false">Choisir résultat</button>
+        <button type="button" class="tag-choice" data-filter-tag="Choisir une" aria-pressed="false">Choisir une</button>
+        <button type="button" class="tag-choice" data-filter-tag="clavier" aria-pressed="false">clavier</button>
+        <button type="button" class="tag-choice" data-filter-tag="Combiner des" aria-pressed="false">Combiner des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Commencer par" aria-pressed="false">Commencer par</button>
+        <button type="button" class="tag-choice" data-filter-tag="Comparer block" aria-pressed="false">Comparer block</button>
+        <button type="button" class="tag-choice" data-filter-tag="Comparer des" aria-pressed="false">Comparer des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Comparer spécificité" aria-pressed="false">Comparer spécificité</button>
+        <button type="button" class="tag-choice" data-filter-tag="Comprendre cascade" aria-pressed="false">Comprendre cascade</button>
+        <button type="button" class="tag-choice" data-filter-tag="Comprendre limite" aria-pressed="false">Comprendre limite</button>
+        <button type="button" class="tag-choice" data-filter-tag="Conserver les" aria-pressed="false">Conserver les</button>
+        <button type="button" class="tag-choice" data-filter-tag="Convertir les" aria-pressed="false">Convertir les</button>
+        <button type="button" class="tag-choice" data-filter-tag="Créer contenu" aria-pressed="false">Créer contenu</button>
+        <button type="button" class="tag-choice" data-filter-tag="Créer des" aria-pressed="false">Créer des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Créer menu" aria-pressed="false">Créer menu</button>
+        <button type="button" class="tag-choice" data-filter-tag="Créer une" aria-pressed="false">Créer une</button>
+        <button type="button" class="tag-choice" data-filter-tag="CSS" aria-pressed="false">CSS</button>
+        <button type="button" class="tag-choice" data-filter-tag="Dessiner des" aria-pressed="false">Dessiner des</button>
+        <button type="button" class="tag-choice" data-filter-tag="DOM" aria-pressed="false">DOM</button>
+        <button type="button" class="tag-choice" data-filter-tag="Donner sens" aria-pressed="false">Donner sens</button>
+        <button type="button" class="tag-choice" data-filter-tag="Déclarer langue" aria-pressed="false">Déclarer langue</button>
+        <button type="button" class="tag-choice" data-filter-tag="Définir paramètre" aria-pressed="false">Définir paramètre</button>
+        <button type="button" class="tag-choice" data-filter-tag="Définir réutiliser" aria-pressed="false">Définir réutiliser</button>
+        <button type="button" class="tag-choice" data-filter-tag="Enregistrer une" aria-pressed="false">Enregistrer une</button>
+        <button type="button" class="tag-choice" data-filter-tag="espacement" aria-pressed="false">espacement</button>
+        <button type="button" class="tag-choice" data-filter-tag="Extraire des" aria-pressed="false">Extraire des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Faire réagir" aria-pressed="false">Faire réagir</button>
+        <button type="button" class="tag-choice" data-filter-tag="Faire évoluer" aria-pressed="false">Faire évoluer</button>
+        <button type="button" class="tag-choice" data-filter-tag="flexbox" aria-pressed="false">flexbox</button>
+        <button type="button" class="tag-choice" data-filter-tag="fonctions" aria-pressed="false">fonctions</button>
+        <button type="button" class="tag-choice" data-filter-tag="Fondamentaux du Web" aria-pressed="false">Fondamentaux du Web</button>
+        <button type="button" class="tag-choice" data-filter-tag="formulaires" aria-pressed="false">formulaires</button>
+        <button type="button" class="tag-choice" data-filter-tag="Garder balisage" aria-pressed="false">Garder balisage</button>
+        <button type="button" class="tag-choice" data-filter-tag="Garder les" aria-pressed="false">Garder les</button>
+        <button type="button" class="tag-choice" data-filter-tag="Garder titre" aria-pressed="false">Garder titre</button>
+        <button type="button" class="tag-choice" data-filter-tag="Garder état" aria-pressed="false">Garder état</button>
+        <button type="button" class="tag-choice" data-filter-tag="graphisme vectoriel" aria-pressed="false">graphisme vectoriel</button>
+        <button type="button" class="tag-choice" data-filter-tag="grille" aria-pressed="false">grille</button>
+        <button type="button" class="tag-choice" data-filter-tag="Gérer contenu" aria-pressed="false">Gérer contenu</button>
+        <button type="button" class="tag-choice" data-filter-tag="Gérer des" aria-pressed="false">Gérer des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Gérer échec" aria-pressed="false">Gérer échec</button>
+        <button type="button" class="tag-choice" data-filter-tag="HTML" aria-pressed="false">HTML</button>
+        <button type="button" class="tag-choice" data-filter-tag="HTTP" aria-pressed="false">HTTP</button>
+        <button type="button" class="tag-choice" data-filter-tag="Interpréter des" aria-pressed="false">Interpréter des</button>
+        <button type="button" class="tag-choice" data-filter-tag="JavaScript" aria-pressed="false">JavaScript</button>
+        <button type="button" class="tag-choice" data-filter-tag="liens" aria-pressed="false">liens</button>
+        <button type="button" class="tag-choice" data-filter-tag="Lire code" aria-pressed="false">Lire code</button>
+        <button type="button" class="tag-choice" data-filter-tag="Lire les" aria-pressed="false">Lire les</button>
+        <button type="button" class="tag-choice" data-filter-tag="mise en page" aria-pressed="false">mise en page</button>
+        <button type="button" class="tag-choice" data-filter-tag="métadonnées" aria-pressed="false">métadonnées</button>
+        <button type="button" class="tag-choice" data-filter-tag="navigateur" aria-pressed="false">navigateur</button>
+        <button type="button" class="tag-choice" data-filter-tag="Nommer SVG" aria-pressed="false">Nommer SVG</button>
+        <button type="button" class="tag-choice" data-filter-tag="Organiser des" aria-pressed="false">Organiser des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Ouvrir une" aria-pressed="false">Ouvrir une</button>
+        <button type="button" class="tag-choice" data-filter-tag="Parcourir chaque" aria-pressed="false">Parcourir chaque</button>
+        <button type="button" class="tag-choice" data-filter-tag="Partager des" aria-pressed="false">Partager des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Positionner badge" aria-pressed="false">Positionner badge</button>
+        <button type="button" class="tag-choice" data-filter-tag="Prendre charge" aria-pressed="false">Prendre charge</button>
+        <button type="button" class="tag-choice" data-filter-tag="Proposer des" aria-pressed="false">Proposer des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Reconnaître quand" aria-pressed="false">Reconnaître quand</button>
+        <button type="button" class="tag-choice" data-filter-tag="Recueillir texte" aria-pressed="false">Recueillir texte</button>
+        <button type="button" class="tag-choice" data-filter-tag="Regrouper des" aria-pressed="false">Regrouper des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Regrouper les" aria-pressed="false">Regrouper les</button>
+        <button type="button" class="tag-choice" data-filter-tag="Relier des" aria-pressed="false">Relier des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Relier les" aria-pressed="false">Relier les</button>
+        <button type="button" class="tag-choice" data-filter-tag="Rendre focus" aria-pressed="false">Rendre focus</button>
+        <button type="button" class="tag-choice" data-filter-tag="Représenter des" aria-pressed="false">Représenter des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Respecter les" aria-pressed="false">Respecter les</button>
+        <button type="button" class="tag-choice" data-filter-tag="responsive" aria-pressed="false">responsive</button>
+        <button type="button" class="tag-choice" data-filter-tag="Répéter une" aria-pressed="false">Répéter une</button>
+        <button type="button" class="tag-choice" data-filter-tag="Résumer une" aria-pressed="false">Résumer une</button>
+        <button type="button" class="tag-choice" data-filter-tag="réutilisation" aria-pressed="false">réutilisation</button>
+        <button type="button" class="tag-choice" data-filter-tag="Réutiliser dessin" aria-pressed="false">Réutiliser dessin</button>
+        <button type="button" class="tag-choice" data-filter-tag="Stocker une" aria-pressed="false">Stocker une</button>
+        <button type="button" class="tag-choice" data-filter-tag="structure du document" aria-pressed="false">structure du document</button>
+        <button type="button" class="tag-choice" data-filter-tag="styles" aria-pressed="false">styles</button>
+        <button type="button" class="tag-choice" data-filter-tag="Styliser les" aria-pressed="false">Styliser les</button>
+        <button type="button" class="tag-choice" data-filter-tag="Suivre construction" aria-pressed="false">Suivre construction</button>
+        <button type="button" class="tag-choice" data-filter-tag="SVG" aria-pressed="false">SVG</button>
+        <button type="button" class="tag-choice" data-filter-tag="syntaxe" aria-pressed="false">syntaxe</button>
+        <button type="button" class="tag-choice" data-filter-tag="sélecteurs" aria-pressed="false">sélecteurs</button>
+        <button type="button" class="tag-choice" data-filter-tag="Sélectionner des" aria-pressed="false">Sélectionner des</button>
+        <button type="button" class="tag-choice" data-filter-tag="sémantique" aria-pressed="false">sémantique</button>
+        <button type="button" class="tag-choice" data-filter-tag="Séparer code" aria-pressed="false">Séparer code</button>
+        <button type="button" class="tag-choice" data-filter-tag="Séparer remplissage" aria-pressed="false">Séparer remplissage</button>
+        <button type="button" class="tag-choice" data-filter-tag="tableaux" aria-pressed="false">tableaux</button>
+        <button type="button" class="tag-choice" data-filter-tag="Temporiser une" aria-pressed="false">Temporiser une</button>
+        <button type="button" class="tag-choice" data-filter-tag="tracés" aria-pressed="false">tracés</button>
+        <button type="button" class="tag-choice" data-filter-tag="transformation" aria-pressed="false">transformation</button>
+        <button type="button" class="tag-choice" data-filter-tag="Trouver premier" aria-pressed="false">Trouver premier</button>
+        <button type="button" class="tag-choice" data-filter-tag="Utiliser des" aria-pressed="false">Utiliser des</button>
+        <button type="button" class="tag-choice" data-filter-tag="Utiliser héritage" aria-pressed="false">Utiliser héritage</button>
+        <button type="button" class="tag-choice" data-filter-tag="Utiliser les" aria-pressed="false">Utiliser les</button>
+        <button type="button" class="tag-choice" data-filter-tag="variables" aria-pressed="false">variables</button>
+        <button type="button" class="tag-choice" data-filter-tag="Vérifier réponse" aria-pressed="false">Vérifier réponse</button>
+        <button type="button" class="tag-choice" data-filter-tag="Écrire texte" aria-pressed="false">Écrire texte</button>
+        <button type="button" class="tag-choice" data-filter-tag="Étendre élément" aria-pressed="false">Étendre élément</button>
+        <button type="button" class="tag-choice" data-filter-tag="événements" aria-pressed="false">événements</button>
+    </div>
+  </section>
+  <div class="results-heading">
+    <p><strong data-result-count>100</strong> leçons</p>
+    <button class="text-button" type="button" data-clear-filters hidden>&lt;built-in method clear of dict object at 0x7c63b95cb400&gt;</button>
+  </div>
+  <div class="lesson-grid" data-lesson-grid>
+<article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Créer un document HTML structuré Donner à chaque page une structure claire, comprise par le navigateur et les technologies d’assistance. HTML structure du document métadonnées">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-document" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Créer un document HTML structuré" aria-pressed="false" aria-label="Enregistrer: Créer un document HTML structuré">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-document/">Créer un document HTML structuré</a>
+  <p>Donner à chaque page une structure claire, comprise par le navigateur et les technologies d’assistance.</p>
+  <div class="tag-list">
+      <span class="tag">structure du document</span>
+      <span class="tag">métadonnées</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/html-document/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-document" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Choisir des repères sémantiques Décrire le rôle des zones de page avec les éléments HTML natifs. HTML sémantique accessibilité">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="semantic-landmarks" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Choisir des repères sémantiques" aria-pressed="false" aria-label="Enregistrer: Choisir des repères sémantiques">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/semantic-landmarks/">Choisir des repères sémantiques</a>
+  <p>Décrire le rôle des zones de page avec les éléments HTML natifs.</p>
+  <div class="tag-list">
+      <span class="tag">sémantique</span>
+      <span class="tag">accessibilité</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/semantic-landmarks/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="semantic-landmarks" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Écrire des liens explicites Rendre l’objectif d’un lien compréhensible grâce à son texte et son contexte. HTML accessibilité liens">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="accessible-links" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Écrire des liens explicites" aria-pressed="false" aria-label="Enregistrer: Écrire des liens explicites">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/accessible-links/">Écrire des liens explicites</a>
+  <p>Rendre l’objectif d’un lien compréhensible grâce à son texte et son contexte.</p>
+  <div class="tag-list">
+      <span class="tag">accessibilité</span>
+      <span class="tag">liens</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/accessible-links/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="accessible-links" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Relier les libellés aux champs Créer un petit formulaire facile à comprendre et à utiliser. HTML formulaires accessibilité">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="forms-labels" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Relier les libellés aux champs" aria-pressed="false" aria-label="Enregistrer: Relier les libellés aux champs">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/forms-labels/">Relier les libellés aux champs</a>
+  <p>Créer un petit formulaire facile à comprendre et à utiliser.</p>
+  <div class="tag-list">
+      <span class="tag">formulaires</span>
+      <span class="tag">accessibilité</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/forms-labels/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="forms-labels" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Garder les titres dans un ordre utile Utiliser les titres pour décrire le plan d’une page. HTML HTML Garder les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-heading-hierarchy" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Garder les titres dans un ordre utile" aria-pressed="false" aria-label="Enregistrer: Garder les titres dans un ordre utile">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-heading-hierarchy/">Garder les titres dans un ordre utile</a>
+  <p>Utiliser les titres pour décrire le plan d’une page.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Garder les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/html-heading-hierarchy/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-heading-hierarchy" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Choisir le bon type de liste Marquer les étapes ordonnées et les collections avec les bons éléments. HTML HTML Choisir bon">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-lists" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Choisir le bon type de liste" aria-pressed="false" aria-label="Enregistrer: Choisir le bon type de liste">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-lists/">Choisir le bon type de liste</a>
+  <p>Marquer les étapes ordonnées et les collections avec les bons éléments.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Choisir bon</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/html-lists/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-lists" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Écrire un texte alternatif utile Décrire l’information qu’une image apporte à la page. HTML HTML Écrire texte">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-images-alt" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Écrire un texte alternatif utile" aria-pressed="false" aria-label="Enregistrer: Écrire un texte alternatif utile">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-images-alt/">Écrire un texte alternatif utile</a>
+  <p>Décrire l’information qu’une image apporte à la page.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Écrire texte</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/html-images-alt/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-images-alt" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Associer une figure à sa légende Garder une illustration et son explication ensemble dans le document. HTML HTML Associer une">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-figure-caption" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Associer une figure à sa légende" aria-pressed="false" aria-label="Enregistrer: Associer une figure à sa légende">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-figure-caption/">Associer une figure à sa légende</a>
+  <p>Garder une illustration et son explication ensemble dans le document.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Associer une</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/html-figure-caption/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-figure-caption" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Donner un sens lisible par machine aux dates Associer une date lisible à une valeur datetime exploitable. HTML HTML Donner sens">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-time-element" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Donner un sens lisible par machine aux dates" aria-pressed="false" aria-label="Enregistrer: Donner un sens lisible par machine aux dates">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-time-element/">Donner un sens lisible par machine aux dates</a>
+  <p>Associer une date lisible à une valeur datetime exploitable.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Donner sens</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/html-time-element/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-time-element" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Ajouter un contrôle de divulgation natif Permettre d’afficher une information facultative avec details et summary. HTML HTML Ajouter contrôle">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-details-summary" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Ajouter un contrôle de divulgation natif" aria-pressed="false" aria-label="Enregistrer: Ajouter un contrôle de divulgation natif">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-details-summary/">Ajouter un contrôle de divulgation natif</a>
+  <p>Permettre d’afficher une information facultative avec details et summary.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Ajouter contrôle</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/html-details-summary/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-details-summary" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Représenter des données avec un tableau Utiliser un tableau lorsque les lignes et colonnes expriment de vraies relations. HTML HTML Représenter des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-data-tables" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Représenter des données avec un tableau" aria-pressed="false" aria-label="Enregistrer: Représenter des données avec un tableau">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-data-tables/">Représenter des données avec un tableau</a>
+  <p>Utiliser un tableau lorsque les lignes et colonnes expriment de vraies relations.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Représenter des</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/html-data-tables/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-data-tables" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Relier les en-têtes de tableau aux cellules Rendre un tableau plus grand compréhensible cellule par cellule. HTML HTML Relier les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-table-headers" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Relier les en-têtes de tableau aux cellules" aria-pressed="false" aria-label="Enregistrer: Relier les en-têtes de tableau aux cellules">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-table-headers/">Relier les en-têtes de tableau aux cellules</a>
+  <p>Rendre un tableau plus grand compréhensible cellule par cellule.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Relier les</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/html-table-headers/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-table-headers" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Regrouper les choix liés d’un formulaire Donner un libellé commun à des boutons radio associés. HTML HTML Regrouper les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-fieldset-legend" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Regrouper les choix liés d’un formulaire" aria-pressed="false" aria-label="Enregistrer: Regrouper les choix liés d’un formulaire">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-fieldset-legend/">Regrouper les choix liés d’un formulaire</a>
+  <p>Donner un libellé commun à des boutons radio associés.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Regrouper les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/html-fieldset-legend/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-fieldset-legend" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Créer un menu select avec un libellé Présenter un petit ensemble d’options exclusives. HTML HTML Créer menu">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-select-options" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Créer un menu select avec un libellé" aria-pressed="false" aria-label="Enregistrer: Créer un menu select avec un libellé">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-select-options/">Créer un menu select avec un libellé</a>
+  <p>Présenter un petit ensemble d’options exclusives.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Créer menu</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/html-select-options/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-select-options" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Recueillir un texte long avec textarea Créer un champ multiligne nommé pour une réponse longue. HTML HTML Recueillir texte">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-textarea" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Recueillir un texte long avec textarea" aria-pressed="false" aria-label="Enregistrer: Recueillir un texte long avec textarea">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-textarea/">Recueillir un texte long avec textarea</a>
+  <p>Créer un champ multiligne nommé pour une réponse longue.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Recueillir texte</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/html-textarea/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-textarea" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Choisir le bon type de bouton Empêcher un bouton sans envoi de soumettre le formulaire par erreur. HTML HTML Choisir bon">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-button-types" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Choisir le bon type de bouton" aria-pressed="false" aria-label="Enregistrer: Choisir le bon type de bouton">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-button-types/">Choisir le bon type de bouton</a>
+  <p>Empêcher un bouton sans envoi de soumettre le formulaire par erreur.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Choisir bon</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/html-button-types/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-button-types" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Adapter le type de champ à la valeur Utiliser les types de champ natifs pour faciliter la saisie et la validation. HTML HTML Adapter type">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-input-types" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Adapter le type de champ à la valeur" aria-pressed="false" aria-label="Enregistrer: Adapter le type de champ à la valeur">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-input-types/">Adapter le type de champ à la valeur</a>
+  <p>Utiliser les types de champ natifs pour faciliter la saisie et la validation.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Adapter type</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/html-input-types/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-input-types" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Utiliser les contraintes natives des formulaires Fournir au navigateur des contraintes utiles avant le code personnalisé. HTML HTML Utiliser les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-form-validation" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Utiliser les contraintes natives des formulaires" aria-pressed="false" aria-label="Enregistrer: Utiliser les contraintes natives des formulaires">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-form-validation/">Utiliser les contraintes natives des formulaires</a>
+  <p>Fournir au navigateur des contraintes utiles avant le code personnalisé.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Utiliser les</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/html-form-validation/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-form-validation" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Résumer une page dans ses métadonnées Ajouter une description concise qui représente le contenu de la page. HTML HTML Résumer une">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-meta-description" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Résumer une page dans ses métadonnées" aria-pressed="false" aria-label="Enregistrer: Résumer une page dans ses métadonnées">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-meta-description/">Résumer une page dans ses métadonnées</a>
+  <p>Ajouter une description concise qui représente le contenu de la page.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Résumer une</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/html-meta-description/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-meta-description" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Beginner"
+  data-search="Déclarer la langue du contenu Aider les navigateurs et les aides techniques à prononcer correctement le texte. HTML HTML Déclarer langue">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-language-attributes" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Déclarer la langue du contenu" aria-pressed="false" aria-label="Enregistrer: Déclarer la langue du contenu">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-language-attributes/">Déclarer la langue du contenu</a>
+  <p>Aider les navigateurs et les aides techniques à prononcer correctement le texte.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Déclarer langue</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/html-language-attributes/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-language-attributes" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Stocker une petite valeur personnalisée Associer une valeur personnalisée non visible à lire dans un script. HTML HTML Stocker une">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-data-attributes" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Stocker une petite valeur personnalisée" aria-pressed="false" aria-label="Enregistrer: Stocker une petite valeur personnalisée">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-data-attributes/">Stocker une petite valeur personnalisée</a>
+  <p>Associer une valeur personnalisée non visible à lire dans un script.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Stocker une</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/html-data-attributes/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-data-attributes" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Ouvrir une boîte de dialogue native Utiliser dialog pour une interaction temporaire et ciblée. HTML HTML Ouvrir une">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-native-dialog" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Ouvrir une boîte de dialogue native" aria-pressed="false" aria-label="Enregistrer: Ouvrir une boîte de dialogue native">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-native-dialog/">Ouvrir une boîte de dialogue native</a>
+  <p>Utiliser dialog pour une interaction temporaire et ciblée.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Ouvrir une</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/html-native-dialog/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-native-dialog" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Garder un balisage réutilisable dans un template Stocker du HTML inactif que JavaScript peut cloner au besoin. HTML HTML Garder balisage">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-template-element" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Garder un balisage réutilisable dans un template" aria-pressed="false" aria-label="Enregistrer: Garder un balisage réutilisable dans un template">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-template-element/">Garder un balisage réutilisable dans un template</a>
+  <p>Stocker du HTML inactif que JavaScript peut cloner au besoin.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Garder balisage</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/html-template-element/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-template-element" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Proposer des sources d’image responsives Laisser le navigateur choisir une image adaptée à l’affichage. HTML HTML Proposer des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-picture-sources" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Proposer des sources d’image responsives" aria-pressed="false" aria-label="Enregistrer: Proposer des sources d’image responsives">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-picture-sources/">Proposer des sources d’image responsives</a>
+  <p>Laisser le navigateur choisir une image adaptée à l’affichage.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Proposer des</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/html-picture-sources/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-picture-sources" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="HTML"
+  data-level="Intermediate"
+  data-search="Proposer des commandes multimédias accessibles Intégrer de l’audio ou de la vidéo avec commandes et alternative textuelle. HTML HTML Proposer des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="html-audio-video" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Proposer des commandes multimédias accessibles" aria-pressed="false" aria-label="Enregistrer: Proposer des commandes multimédias accessibles">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/html-audio-video/">Proposer des commandes multimédias accessibles</a>
+  <p>Intégrer de l’audio ou de la vidéo avec commandes et alternative textuelle.</p>
+  <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">Proposer des</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/html-audio-video/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="html-audio-video" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Cibler les éléments avec les sélecteurs CSS Sélectionner les éléments avec intention et garder les styles faciles à modifier. CSS sélecteurs styles">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-selectors" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Cibler les éléments avec les sélecteurs CSS" aria-pressed="false" aria-label="Enregistrer: Cibler les éléments avec les sélecteurs CSS">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-selectors/">Cibler les éléments avec les sélecteurs CSS</a>
+  <p>Sélectionner les éléments avec intention et garder les styles faciles à modifier.</p>
+  <div class="tag-list">
+      <span class="tag">sélecteurs</span>
+      <span class="tag">styles</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-selectors/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-selectors" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Comprendre le modèle de boîte CSS Prévoir l’espace occupé par un élément. CSS mise en page espacement">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="box-model" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Comprendre le modèle de boîte CSS" aria-pressed="false" aria-label="Enregistrer: Comprendre le modèle de boîte CSS">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/box-model/">Comprendre le modèle de boîte CSS</a>
+  <p>Prévoir l’espace occupé par un élément.</p>
+  <div class="tag-list">
+      <span class="tag">mise en page</span>
+      <span class="tag">espacement</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/box-model/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="box-model" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Aligner une rangée avec Flexbox Utiliser Flexbox pour répartir les éléments sur un axe. CSS mise en page flexbox">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="flexbox-alignment" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Aligner une rangée avec Flexbox" aria-pressed="false" aria-label="Enregistrer: Aligner une rangée avec Flexbox">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/flexbox-alignment/">Aligner une rangée avec Flexbox</a>
+  <p>Utiliser Flexbox pour répartir les éléments sur un axe.</p>
+  <div class="tag-list">
+      <span class="tag">mise en page</span>
+      <span class="tag">flexbox</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/flexbox-alignment/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="flexbox-alignment" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Adapter une mise en page à son conteneur Créer une grille qui s’adapte à l’espace disponible sans supposer un appareil précis. CSS responsive grille">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="responsive-layout" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Adapter une mise en page à son conteneur" aria-pressed="false" aria-label="Enregistrer: Adapter une mise en page à son conteneur">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/responsive-layout/">Adapter une mise en page à son conteneur</a>
+  <p>Créer une grille qui s’adapte à l’espace disponible sans supposer un appareil précis.</p>
+  <div class="tag-list">
+      <span class="tag">responsive</span>
+      <span class="tag">grille</span>
+  </div>
+  <div class="card-foot">
+    <span>8 min de lecture</span>
+    <a href="/fr/lesson/responsive-layout/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="responsive-layout" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Comprendre la cascade CSS Expliquer pourquoi une déclaration correspondante l’emporte. CSS CSS Comprendre cascade">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-cascade-order" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Comprendre la cascade CSS" aria-pressed="false" aria-label="Enregistrer: Comprendre la cascade CSS">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-cascade-order/">Comprendre la cascade CSS</a>
+  <p>Expliquer pourquoi une déclaration correspondante l’emporte.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Comprendre cascade</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-cascade-order/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-cascade-order" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Comparer la spécificité des sélecteurs Choisir un sélecteur adapté sans poids inutile. CSS CSS Comparer spécificité">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-specificity" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Comparer la spécificité des sélecteurs" aria-pressed="false" aria-label="Enregistrer: Comparer la spécificité des sélecteurs">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-specificity/">Comparer la spécificité des sélecteurs</a>
+  <p>Choisir un sélecteur adapté sans poids inutile.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Comparer spécificité</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/css-specificity/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-specificity" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Utiliser l’héritage pour les styles de texte Définir les propriétés de texte communes sur un parent pertinent. CSS CSS Utiliser héritage">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-inheritance" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Utiliser l’héritage pour les styles de texte" aria-pressed="false" aria-label="Enregistrer: Utiliser l’héritage pour les styles de texte">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-inheritance/">Utiliser l’héritage pour les styles de texte</a>
+  <p>Définir les propriétés de texte communes sur un parent pertinent.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Utiliser héritage</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-inheritance/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-inheritance" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Partager des valeurs avec les propriétés personnalisées Définir une valeur de design une fois et la réutiliser. CSS CSS Partager des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-custom-properties" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Partager des valeurs avec les propriétés personnalisées" aria-pressed="false" aria-label="Enregistrer: Partager des valeurs avec les propriétés personnalisées">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-custom-properties/">Partager des valeurs avec les propriétés personnalisées</a>
+  <p>Définir une valeur de design une fois et la réutiliser.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Partager des</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/css-custom-properties/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-custom-properties" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Choisir une unité adaptée au besoin Utiliser des unités relatives quand le contenu ou la fenêtre commande la taille. CSS CSS Choisir une">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-relative-units" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Choisir une unité adaptée au besoin" aria-pressed="false" aria-label="Enregistrer: Choisir une unité adaptée au besoin">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-relative-units/">Choisir une unité adaptée au besoin</a>
+  <p>Utiliser des unités relatives quand le contenu ou la fenêtre commande la taille.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Choisir une</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-relative-units/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-relative-units" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Comparer block, inline et inline-block Prévoir la place d’un élément dans le flux normal. CSS CSS Comparer block">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-display-modes" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Comparer block, inline et inline-block" aria-pressed="false" aria-label="Enregistrer: Comparer block, inline et inline-block">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-display-modes/">Comparer block, inline et inline-block</a>
+  <p>Prévoir la place d’un élément dans le flux normal.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Comparer block</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-display-modes/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-display-modes" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Créer une grille responsive de cartes Laisser la grille choisir le nombre de colonnes adaptées. CSS CSS Créer une">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-grid-columns" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Créer une grille responsive de cartes" aria-pressed="false" aria-label="Enregistrer: Créer une grille responsive de cartes">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-grid-columns/">Créer une grille responsive de cartes</a>
+  <p>Laisser la grille choisir le nombre de colonnes adaptées.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Créer une</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/css-grid-columns/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-grid-columns" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Étendre un élément sur des pistes de grille Contrôler la position d’une carte vedette dans une grille. CSS CSS Étendre élément">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-grid-placement" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Étendre un élément sur des pistes de grille" aria-pressed="false" aria-label="Enregistrer: Étendre un élément sur des pistes de grille">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-grid-placement/">Étendre un élément sur des pistes de grille</a>
+  <p>Contrôler la position d’une carte vedette dans une grille.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Étendre élément</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/css-grid-placement/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-grid-placement" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Positionner un badge par rapport à une carte Choisir le contexte de positionnement et ancrer un élément. CSS CSS Positionner badge">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-positioning" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Positionner un badge par rapport à une carte" aria-pressed="false" aria-label="Enregistrer: Positionner un badge par rapport à une carte">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-positioning/">Positionner un badge par rapport à une carte</a>
+  <p>Choisir le contexte de positionnement et ancrer un élément.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Positionner badge</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/css-positioning/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-positioning" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Garder un titre visible pendant le défilement Utiliser sticky sans retirer l’élément du flux de page. CSS CSS Garder titre">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-sticky" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Garder un titre visible pendant le défilement" aria-pressed="false" aria-label="Enregistrer: Garder un titre visible pendant le défilement">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-sticky/">Garder un titre visible pendant le défilement</a>
+  <p>Utiliser sticky sans retirer l’élément du flux de page.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Garder titre</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-sticky/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-sticky" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Gérer le contenu qui déborde d’un bloc Choisir un comportement qui garde le contenu الطويل accessible. CSS CSS Gérer contenu">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-overflow" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Gérer le contenu qui déborde d’un bloc" aria-pressed="false" aria-label="Enregistrer: Gérer le contenu qui déborde d’un bloc">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-overflow/">Gérer le contenu qui déborde d’un bloc</a>
+  <p>Choisir un comportement qui garde le contenu الطويل accessible.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Gérer contenu</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-overflow/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-overflow" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Garder les paragraphes faciles à lire Limiter la longueur des lignes pour faciliter la lecture. CSS CSS Garder les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-text-measure" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Garder les paragraphes faciles à lire" aria-pressed="false" aria-label="Enregistrer: Garder les paragraphes faciles à lire">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-text-measure/">Garder les paragraphes faciles à lire</a>
+  <p>Limiter la longueur des lignes pour faciliter la lecture.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Garder les</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/css-text-measure/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-text-measure" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Faire évoluer un titre avec clamp Définir une taille minimale, fluide et maximale. CSS CSS Faire évoluer">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-fluid-type" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Faire évoluer un titre avec clamp" aria-pressed="false" aria-label="Enregistrer: Faire évoluer un titre avec clamp">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-fluid-type/">Faire évoluer un titre avec clamp</a>
+  <p>Définir une taille minimale, fluide et maximale.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Faire évoluer</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/css-fluid-type/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-fluid-type" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Rendre le focus clavier facile à voir Garder un indicateur de focus visible sur les contrôles. CSS CSS Rendre focus">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-focus-visible" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Rendre le focus clavier facile à voir" aria-pressed="false" aria-label="Enregistrer: Rendre le focus clavier facile à voir">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-focus-visible/">Rendre le focus clavier facile à voir</a>
+  <p>Garder un indicateur de focus visible sur les contrôles.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Rendre focus</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-focus-visible/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-focus-visible" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Beginner"
+  data-search="Styliser les états avec les pseudo-classes Distinguer visuellement les états hover, focus et disabled. CSS CSS Styliser les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-state-pseudo-classes" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Styliser les états avec les pseudo-classes" aria-pressed="false" aria-label="Enregistrer: Styliser les états avec les pseudo-classes">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-state-pseudo-classes/">Styliser les états avec les pseudo-classes</a>
+  <p>Distinguer visuellement les états hover, focus et disabled.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Styliser les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-state-pseudo-classes/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-state-pseudo-classes" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Animer un petit changement d’état Utiliser une transition courte pour mieux suivre le changement. CSS CSS Animer petit">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-transitions" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Animer un petit changement d’état" aria-pressed="false" aria-label="Enregistrer: Animer un petit changement d’état">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-transitions/">Animer un petit changement d’état</a>
+  <p>Utiliser une transition courte pour mieux suivre le changement.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Animer petit</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-transitions/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-transitions" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Respecter les préférences de mouvement réduit Réduire les mouvements non essentiels selon la préférence du système. CSS CSS Respecter les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-reduced-motion" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Respecter les préférences de mouvement réduit" aria-pressed="false" aria-label="Enregistrer: Respecter les préférences de mouvement réduit">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-reduced-motion/">Respecter les préférences de mouvement réduit</a>
+  <p>Réduire les mouvements non essentiels selon la préférence du système.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Respecter les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-reduced-motion/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-reduced-motion" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Adapter la mise en page avec une media query Modifier la mise en page quand la fenêtre atteint un seuil utile. CSS CSS Adapter mise">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-media-queries" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Adapter la mise en page avec une media query" aria-pressed="false" aria-label="Enregistrer: Adapter la mise en page avec une media query">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-media-queries/">Adapter la mise en page avec une media query</a>
+  <p>Modifier la mise en page quand la fenêtre atteint un seuil utile.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Adapter mise</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/css-media-queries/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-media-queries" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Advanced"
+  data-search="Faire réagir un composant à son conteneur Utiliser une container query quand le composant dépend de son espace. CSS CSS Faire réagir">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-container-queries" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Faire réagir un composant à son conteneur" aria-pressed="false" aria-label="Enregistrer: Faire réagir un composant à son conteneur">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-container-queries/">Faire réagir un composant à son conteneur</a>
+  <p>Utiliser une container query quand le composant dépend de son espace.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Faire réagir</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/css-container-queries/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-container-queries" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Utiliser les propriétés logiques selon le sens d’écriture Faire suivre l’espacement au sens d’écriture sans règles RTL séparées. CSS CSS Utiliser les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-logical-properties" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Utiliser les propriétés logiques selon le sens d’écriture" aria-pressed="false" aria-label="Enregistrer: Utiliser les propriétés logiques selon le sens d’écriture">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-logical-properties/">Utiliser les propriétés logiques selon le sens d’écriture</a>
+  <p>Faire suivre l’espacement au sens d’écriture sans règles RTL séparées.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Utiliser les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-logical-properties/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-logical-properties" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="CSS"
+  data-level="Intermediate"
+  data-search="Prendre en charge le thème du navigateur Indiquer au navigateur les thèmes pris en charge par la page. CSS CSS Prendre charge">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">CSS</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="css-color-scheme" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Prendre en charge le thème du navigateur" aria-pressed="false" aria-label="Enregistrer: Prendre en charge le thème du navigateur">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/css-color-scheme/">Prendre en charge le thème du navigateur</a>
+  <p>Indiquer au navigateur les thèmes pris en charge par la page.</p>
+  <div class="tag-list">
+      <span class="tag">CSS</span>
+      <span class="tag">Prendre charge</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/css-color-scheme/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="css-color-scheme" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Nommer des valeurs avec const et let Stocker des valeurs avec des noms qui décrivent leur rôle. JavaScript variables syntaxe">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-variables" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Nommer des valeurs avec const et let" aria-pressed="false" aria-label="Enregistrer: Nommer des valeurs avec const et let">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-variables/">Nommer des valeurs avec const et let</a>
+  <p>Stocker des valeurs avec des noms qui décrivent leur rôle.</p>
+  <div class="tag-list">
+      <span class="tag">variables</span>
+      <span class="tag">syntaxe</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-variables/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-variables" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Créer une fonction réutilisable Transformer un calcul répétitif en fonction claire. JavaScript fonctions réutilisation">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-functions" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Créer une fonction réutilisable" aria-pressed="false" aria-label="Enregistrer: Créer une fonction réutilisable">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-functions/">Créer une fonction réutilisable</a>
+  <p>Transformer un calcul répétitif en fonction claire.</p>
+  <div class="tag-list">
+      <span class="tag">fonctions</span>
+      <span class="tag">réutilisation</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/js-functions/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-functions" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Transformer une liste avec map Créer un nouveau tableau en transformant chaque valeur. JavaScript tableaux transformation">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-map" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Transformer une liste avec map" aria-pressed="false" aria-label="Enregistrer: Transformer une liste avec map">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-array-map/">Transformer une liste avec map</a>
+  <p>Créer un nouveau tableau en transformant chaque valeur.</p>
+  <div class="tag-list">
+      <span class="tag">tableaux</span>
+      <span class="tag">transformation</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/js-array-map/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-map" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Réagir au clic sur un bouton Relier un contrôle accessible à une mise à jour du DOM. JavaScript événements DOM">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-dom-events" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Réagir au clic sur un bouton" aria-pressed="false" aria-label="Enregistrer: Réagir au clic sur un bouton">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-dom-events/">Réagir au clic sur un bouton</a>
+  <p>Relier un contrôle accessible à une mise à jour du DOM.</p>
+  <div class="tag-list">
+      <span class="tag">événements</span>
+      <span class="tag">DOM</span>
+  </div>
+  <div class="card-foot">
+    <span>8 min de lecture</span>
+    <a href="/fr/lesson/js-dom-events/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-dom-events" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Utiliser des méthodes de chaîne utiles Normaliser une chaîne avant de la comparer ou de l’afficher. JavaScript JavaScript Utiliser des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-strings" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Utiliser des méthodes de chaîne utiles" aria-pressed="false" aria-label="Enregistrer: Utiliser des méthodes de chaîne utiles">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-strings/">Utiliser des méthodes de chaîne utiles</a>
+  <p>Normaliser une chaîne avant de la comparer ou de l’afficher.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Utiliser des</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/js-strings/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-strings" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Créer des messages lisibles avec les gabarits Insérer des valeurs dans une chaîne sans concaténation manuelle. JavaScript JavaScript Créer des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-template-literals" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Créer des messages lisibles avec les gabarits" aria-pressed="false" aria-label="Enregistrer: Créer des messages lisibles avec les gabarits">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-template-literals/">Créer des messages lisibles avec les gabarits</a>
+  <p>Insérer des valeurs dans une chaîne sans concaténation manuelle.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Créer des</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/js-template-literals/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-template-literals" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Choisir un résultat avec une condition Exécuter une branche différente lorsqu’une valeur satisfait une condition. JavaScript JavaScript Choisir résultat">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-conditionals" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Choisir un résultat avec une condition" aria-pressed="false" aria-label="Enregistrer: Choisir un résultat avec une condition">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-conditionals/">Choisir un résultat avec une condition</a>
+  <p>Exécuter une branche différente lorsqu’une valeur satisfait une condition.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Choisir résultat</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-conditionals/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-conditionals" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Comparer des valeurs sans surprise de type Utiliser l’égalité stricte pour comparer la valeur et le type. JavaScript JavaScript Comparer des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-comparisons" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Comparer des valeurs sans surprise de type" aria-pressed="false" aria-label="Enregistrer: Comparer des valeurs sans surprise de type">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-comparisons/">Comparer des valeurs sans surprise de type</a>
+  <p>Utiliser l’égalité stricte pour comparer la valeur et le type.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Comparer des</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-comparisons/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-comparisons" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Combiner des conditions avec la logique booléenne Exiger plusieurs conditions avant d’activer une action. JavaScript JavaScript Combiner des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-boolean-logic" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Combiner des conditions avec la logique booléenne" aria-pressed="false" aria-label="Enregistrer: Combiner des conditions avec la logique booléenne">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-boolean-logic/">Combiner des conditions avec la logique booléenne</a>
+  <p>Exiger plusieurs conditions avant d’activer une action.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Combiner des</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-boolean-logic/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-boolean-logic" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Garder les éléments correspondants avec filter Créer une nouvelle liste avec les éléments qui passent un test. JavaScript JavaScript Garder les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-filter" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Garder les éléments correspondants avec filter" aria-pressed="false" aria-label="Enregistrer: Garder les éléments correspondants avec filter">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-array-filter/">Garder les éléments correspondants avec filter</a>
+  <p>Créer une nouvelle liste avec les éléments qui passent un test.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Garder les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-array-filter/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-filter" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Trouver le premier élément correspondant Récupérer un élément avec un test explicite. JavaScript JavaScript Trouver premier">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-find" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Trouver le premier élément correspondant" aria-pressed="false" aria-label="Enregistrer: Trouver le premier élément correspondant">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-array-find/">Trouver le premier élément correspondant</a>
+  <p>Récupérer un élément avec un test explicite.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Trouver premier</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-array-find/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-find" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="Résumer une liste avec reduce Combiner une collection en un total avec une valeur initiale explicite. JavaScript JavaScript Résumer une">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-array-reduce" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Résumer une liste avec reduce" aria-pressed="false" aria-label="Enregistrer: Résumer une liste avec reduce">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-array-reduce/">Résumer une liste avec reduce</a>
+  <p>Combiner une collection en un total avec une valeur initiale explicite.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Résumer une</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/js-array-reduce/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-array-reduce" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Regrouper des valeurs liées dans un objet Représenter un élément avec des propriétés nommées. JavaScript JavaScript Regrouper des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-objects" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Regrouper des valeurs liées dans un objet" aria-pressed="false" aria-label="Enregistrer: Regrouper des valeurs liées dans un objet">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-objects/">Regrouper des valeurs liées dans un objet</a>
+  <p>Représenter un élément avec des propriétés nommées.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Regrouper des</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-objects/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-objects" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Extraire des propriétés avec la décomposition Lire plusieurs propriétés nommées dans des variables locales. JavaScript JavaScript Extraire des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-destructuring" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Extraire des propriétés avec la décomposition" aria-pressed="false" aria-label="Enregistrer: Extraire des propriétés avec la décomposition">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-destructuring/">Extraire des propriétés avec la décomposition</a>
+  <p>Lire plusieurs propriétés nommées dans des variables locales.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Extraire des</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-destructuring/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-destructuring" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Définir un paramètre par défaut utile Permettre à une fonction de gérer un argument omis de façon prévisible. JavaScript JavaScript Définir paramètre">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-default-parameters" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Définir un paramètre par défaut utile" aria-pressed="false" aria-label="Enregistrer: Définir un paramètre par défaut utile">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-default-parameters/">Définir un paramètre par défaut utile</a>
+  <p>Permettre à une fonction de gérer un argument omis de façon prévisible.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Définir paramètre</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-default-parameters/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-default-parameters" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Répéter une tâche avec une boucle comptée Exécuter un bloc un nombre de fois connu. JavaScript JavaScript Répéter une">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-loops" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Répéter une tâche avec une boucle comptée" aria-pressed="false" aria-label="Enregistrer: Répéter une tâche avec une boucle comptée">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-loops/">Répéter une tâche avec une boucle comptée</a>
+  <p>Exécuter un bloc un nombre de fois connu.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Répéter une</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-loops/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-loops" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Parcourir chaque élément avec for...of Parcourir les valeurs sans gérer soi-même un index. JavaScript JavaScript Parcourir chaque">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-for-of" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Parcourir chaque élément avec for...of" aria-pressed="false" aria-label="Enregistrer: Parcourir chaque élément avec for...of">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-for-of/">Parcourir chaque élément avec for...of</a>
+  <p>Parcourir les valeurs sans gérer soi-même un index.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Parcourir chaque</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/js-for-of/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-for-of" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="Garder un état privé dans une fermeture Renvoyer une fonction qui mémorise une valeur de sa portée externe. JavaScript JavaScript Garder état">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-scope-closures" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Garder un état privé dans une fermeture" aria-pressed="false" aria-label="Enregistrer: Garder un état privé dans une fermeture">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-scope-closures/">Garder un état privé dans une fermeture</a>
+  <p>Renvoyer une fonction qui mémorise une valeur de sa portée externe.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Garder état</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/js-scope-closures/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-scope-closures" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Gérer un échec avec try et catch Afficher une solution de repli lorsqu’une opération peut échouer. JavaScript JavaScript Gérer échec">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-error-handling" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Gérer un échec avec try et catch" aria-pressed="false" aria-label="Enregistrer: Gérer un échec avec try et catch">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-error-handling/">Gérer un échec avec try et catch</a>
+  <p>Afficher une solution de repli lorsqu’une opération peut échouer.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Gérer échec</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/js-error-handling/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-error-handling" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Convertir les données avec les méthodes JSON Sérialiser un objet de données simple puis le relire. JavaScript JavaScript Convertir les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-json" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Convertir les données avec les méthodes JSON" aria-pressed="false" aria-label="Enregistrer: Convertir les données avec les méthodes JSON">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-json/">Convertir les données avec les méthodes JSON</a>
+  <p>Sérialiser un objet de données simple puis le relire.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Convertir les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-json/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-json" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Enregistrer une préférence dans le navigateur Enregistrer une chaîne non sensible puis la restaurer à la visite suivante. JavaScript JavaScript Enregistrer une">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-local-storage" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Enregistrer une préférence dans le navigateur" aria-pressed="false" aria-label="Enregistrer: Enregistrer une préférence dans le navigateur">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-local-storage/">Enregistrer une préférence dans le navigateur</a>
+  <p>Enregistrer une chaîne non sensible puis la restaurer à la visite suivante.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Enregistrer une</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/js-local-storage/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-local-storage" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Beginner"
+  data-search="Sélectionner des éléments du document Trouver un élément ou un ensemble par sélecteur. JavaScript JavaScript Sélectionner des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-dom-query" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Sélectionner des éléments du document" aria-pressed="false" aria-label="Enregistrer: Sélectionner des éléments du document">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-dom-query/">Sélectionner des éléments du document</a>
+  <p>Trouver un élément ou un ensemble par sélecteur.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Sélectionner des</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-dom-query/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-dom-query" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Créer du contenu DOM avec textContent Créer un élément sans interpréter le texte saisi comme HTML. JavaScript JavaScript Créer contenu">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-dom-create" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Créer du contenu DOM avec textContent" aria-pressed="false" aria-label="Enregistrer: Créer du contenu DOM avec textContent">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-dom-create/">Créer du contenu DOM avec textContent</a>
+  <p>Créer un élément sans interpréter le texte saisi comme HTML.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Créer contenu</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/js-dom-create/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-dom-create" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="Gérer des contrôles répétés par délégation d’événements Écouter un parent stable et identifier le contrôle activé. JavaScript JavaScript Gérer des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-event-delegation" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Gérer des contrôles répétés par délégation d’événements" aria-pressed="false" aria-label="Enregistrer: Gérer des contrôles répétés par délégation d’événements">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-event-delegation/">Gérer des contrôles répétés par délégation d’événements</a>
+  <p>Écouter un parent stable et identifier le contrôle activé.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Gérer des</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/js-event-delegation/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-event-delegation" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Lire les valeurs d’un formulaire à l’envoi Utiliser l’événement submit et FormData pour traiter un formulaire. JavaScript JavaScript Lire les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-form-submit" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Lire les valeurs d’un formulaire à l’envoi" aria-pressed="false" aria-label="Enregistrer: Lire les valeurs d’un formulaire à l’envoi">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-form-submit/">Lire les valeurs d’un formulaire à l’envoi</a>
+  <p>Utiliser l’événement submit et FormData pour traiter un formulaire.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Lire les</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/js-form-submit/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-form-submit" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Vérifier la réponse fetch avant de l’utiliser Demander du JSON et distinguer les erreurs HTTP des erreurs réseau. JavaScript JavaScript Vérifier réponse">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-fetch-basics" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Vérifier la réponse fetch avant de l’utiliser" aria-pressed="false" aria-label="Enregistrer: Vérifier la réponse fetch avant de l’utiliser">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-fetch-basics/">Vérifier la réponse fetch avant de l’utiliser</a>
+  <p>Demander du JSON et distinguer les erreurs HTTP des erreurs réseau.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Vérifier réponse</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/js-fetch-basics/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-fetch-basics" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Lire le code asynchrone avec async et await Attendre le résultat d’une promesse dans une fonction asynchrone. JavaScript JavaScript Lire code">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-async-await" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Lire le code asynchrone avec async et await" aria-pressed="false" aria-label="Enregistrer: Lire le code asynchrone avec async et await">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-async-await/">Lire le code asynchrone avec async et await</a>
+  <p>Attendre le résultat d’une promesse dans une fonction asynchrone.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Lire code</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/js-async-await/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-async-await" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="Attendre ensemble des promesses indépendantes Lancer des requêtes indépendantes en parallèle avec Promise.all. JavaScript JavaScript Attendre ensemble">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-promises-all" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Attendre ensemble des promesses indépendantes" aria-pressed="false" aria-label="Enregistrer: Attendre ensemble des promesses indépendantes">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-promises-all/">Attendre ensemble des promesses indépendantes</a>
+  <p>Lancer des requêtes indépendantes en parallèle avec Promise.all.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Attendre ensemble</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/js-promises-all/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-promises-all" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Intermediate"
+  data-search="Séparer le code en modules JavaScript Exporter un utilitaire ciblé et l’importer là où il sert. JavaScript JavaScript Séparer code">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-modules" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Séparer le code en modules JavaScript" aria-pressed="false" aria-label="Enregistrer: Séparer le code en modules JavaScript">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-modules/">Séparer le code en modules JavaScript</a>
+  <p>Exporter un utilitaire ciblé et l’importer là où il sert.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Séparer code</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/js-modules/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-modules" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="JavaScript"
+  data-level="Advanced"
+  data-search="Temporiser une série rapide d’événements Lancer une recherche coûteuse après une pause plutôt qu’à chaque touche. JavaScript JavaScript Temporiser une">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="js-debounce" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Temporiser une série rapide d’événements" aria-pressed="false" aria-label="Enregistrer: Temporiser une série rapide d’événements">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/js-debounce/">Temporiser une série rapide d’événements</a>
+  <p>Lancer une recherche coûteuse après une pause plutôt qu’à chaque touche.</p>
+  <div class="tag-list">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Temporiser une</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/js-debounce/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="js-debounce" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="Créer un espace SVG adaptable Dessiner une forme vectorielle qui reste nette à toute taille. SVG SVG graphisme vectoriel">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-viewbox" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Créer un espace SVG adaptable" aria-pressed="false" aria-label="Enregistrer: Créer un espace SVG adaptable">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/svg-viewbox/">Créer un espace SVG adaptable</a>
+  <p>Dessiner une forme vectorielle qui reste nette à toute taille.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">graphisme vectoriel</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/svg-viewbox/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-viewbox" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="Lire un tracé SVG compact Comprendre les commandes de déplacement et de ligne d’un tracé. SVG SVG tracés">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-path-basics" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Lire un tracé SVG compact" aria-pressed="false" aria-label="Enregistrer: Lire un tracé SVG compact">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/svg-path-basics/">Lire un tracé SVG compact</a>
+  <p>Comprendre les commandes de déplacement et de ligne d’un tracé.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">tracés</span>
+  </div>
+  <div class="card-foot">
+    <span>8 min de lecture</span>
+    <a href="/fr/lesson/svg-path-basics/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-path-basics" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="Dessiner des cercles et rectangles simples Combiner des formes SVG courantes dans un même espace. SVG SVG Dessiner des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-circle-rectangle" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Dessiner des cercles et rectangles simples" aria-pressed="false" aria-label="Enregistrer: Dessiner des cercles et rectangles simples">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/svg-circle-rectangle/">Dessiner des cercles et rectangles simples</a>
+  <p>Combiner des formes SVG courantes dans un même espace.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Dessiner des</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/svg-circle-rectangle/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-circle-rectangle" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="Relier des points avec line et polyline Tracer des segments séparés ou connectés avec des coordonnées SVG. SVG SVG Relier des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-lines-polylines" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Relier des points avec line et polyline" aria-pressed="false" aria-label="Enregistrer: Relier des points avec line et polyline">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/svg-lines-polylines/">Relier des points avec line et polyline</a>
+  <p>Tracer des segments séparés ou connectés avec des coordonnées SVG.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Relier des</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/svg-lines-polylines/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-lines-polylines" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Beginner"
+  data-search="Séparer le remplissage du contour SVG Contrôler indépendamment l’intérieur et le contour d’une forme. SVG SVG Séparer remplissage">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-fill-stroke" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Séparer le remplissage du contour SVG" aria-pressed="false" aria-label="Enregistrer: Séparer le remplissage du contour SVG">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/svg-fill-stroke/">Séparer le remplissage du contour SVG</a>
+  <p>Contrôler indépendamment l’intérieur et le contour d’une forme.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Séparer remplissage</span>
+  </div>
+  <div class="card-foot">
+    <span>4 min de lecture</span>
+    <a href="/fr/lesson/svg-fill-stroke/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-fill-stroke" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="Organiser des formes SVG dans un groupe Appliquer des attributs communs à des formes associées. SVG SVG Organiser des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-groups" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Organiser des formes SVG dans un groupe" aria-pressed="false" aria-label="Enregistrer: Organiser des formes SVG dans un groupe">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/svg-groups/">Organiser des formes SVG dans un groupe</a>
+  <p>Appliquer des attributs communs à des formes associées.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Organiser des</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/svg-groups/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-groups" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="Conserver les proportions d’un dessin SVG Choisir comment un viewBox s’adapte à une image de ratio différent. SVG SVG Conserver les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-aspect-ratio" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Conserver les proportions d’un dessin SVG" aria-pressed="false" aria-label="Enregistrer: Conserver les proportions d’un dessin SVG">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/svg-aspect-ratio/">Conserver les proportions d’un dessin SVG</a>
+  <p>Choisir comment un viewBox s’adapte à une image de ratio différent.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Conserver les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/svg-aspect-ratio/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-aspect-ratio" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Intermediate"
+  data-search="Nommer un SVG significatif pour l’accessibilité Fournir un nom concis à une illustration informative intégrée. SVG SVG Nommer SVG">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-accessible-name" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Nommer un SVG significatif pour l’accessibilité" aria-pressed="false" aria-label="Enregistrer: Nommer un SVG significatif pour l’accessibilité">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/svg-accessible-name/">Nommer un SVG significatif pour l’accessibilité</a>
+  <p>Fournir un nom concis à une illustration informative intégrée.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Nommer SVG</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/svg-accessible-name/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-accessible-name" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Advanced"
+  data-search="Définir et réutiliser un dégradé SVG Créer un dégradé dans defs et le référencer depuis une forme. SVG SVG Définir réutiliser">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-gradients" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Définir et réutiliser un dégradé SVG" aria-pressed="false" aria-label="Enregistrer: Définir et réutiliser un dégradé SVG">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/svg-gradients/">Définir et réutiliser un dégradé SVG</a>
+  <p>Créer un dégradé dans defs et le référencer depuis une forme.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Définir réutiliser</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/svg-gradients/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-gradients" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="SVG"
+  data-level="Advanced"
+  data-search="Réutiliser un dessin avec symbol et use Définir un dessin une fois et l’afficher à plusieurs endroits. SVG SVG Réutiliser dessin">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="svg-symbol-use" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Réutiliser un dessin avec symbol et use" aria-pressed="false" aria-label="Enregistrer: Réutiliser un dessin avec symbol et use">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/svg-symbol-use/">Réutiliser un dessin avec symbol et use</a>
+  <p>Définir un dessin une fois et l’afficher à plusieurs endroits.</p>
+  <div class="tag-list">
+      <span class="tag">SVG</span>
+      <span class="tag">Réutiliser dessin</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/svg-symbol-use/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="svg-symbol-use" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Suivre une requête du navigateur Expliquer le trajet entre une URL et une page affichée. Fondamentaux du Web HTTP navigateur">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Fondamentaux du Web</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-http-request" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Suivre une requête du navigateur" aria-pressed="false" aria-label="Enregistrer: Suivre une requête du navigateur">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/web-http-request/">Suivre une requête du navigateur</a>
+  <p>Expliquer le trajet entre une URL et une page affichée.</p>
+  <div class="tag-list">
+      <span class="tag">HTTP</span>
+      <span class="tag">navigateur</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/web-http-request/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-http-request" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Commencer par des choix accessibles Rendre une petite interface utilisable au clavier et avec des aides techniques. Fondamentaux du Web accessibilité clavier">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Fondamentaux du Web</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-accessibility-start" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Commencer par des choix accessibles" aria-pressed="false" aria-label="Enregistrer: Commencer par des choix accessibles">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/web-accessibility-start/">Commencer par des choix accessibles</a>
+  <p>Rendre une petite interface utilisable au clavier et avec des aides techniques.</p>
+  <div class="tag-list">
+      <span class="tag">accessibilité</span>
+      <span class="tag">clavier</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/web-accessibility-start/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-accessibility-start" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Lire les parties d’une adresse web Identifier le schéma, l’hôte, le chemin, la requête et le fragment. Fondamentaux du Web Fondamentaux du Web Lire les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Fondamentaux du Web</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-url-parts" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Lire les parties d’une adresse web" aria-pressed="false" aria-label="Enregistrer: Lire les parties d’une adresse web">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/web-url-parts/">Lire les parties d’une adresse web</a>
+  <p>Identifier le schéma, l’hôte, le chemin, la requête et le fragment.</p>
+  <div class="tag-list">
+      <span class="tag">Fondamentaux du Web</span>
+      <span class="tag">Lire les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/web-url-parts/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-url-parts" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Associer les méthodes HTTP à leur intention Décrire l’usage de GET, POST et DELETE. Fondamentaux du Web Fondamentaux du Web Associer les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Fondamentaux du Web</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-http-methods" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Associer les méthodes HTTP à leur intention" aria-pressed="false" aria-label="Enregistrer: Associer les méthodes HTTP à leur intention">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/web-http-methods/">Associer les méthodes HTTP à leur intention</a>
+  <p>Décrire l’usage de GET, POST et DELETE.</p>
+  <div class="tag-list">
+      <span class="tag">Fondamentaux du Web</span>
+      <span class="tag">Associer les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/web-http-methods/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-http-methods" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Interpréter des codes HTTP courants Utiliser le statut pour savoir si une requête a réussi. Fondamentaux du Web Fondamentaux du Web Interpréter des">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Fondamentaux du Web</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-status-codes" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Interpréter des codes HTTP courants" aria-pressed="false" aria-label="Enregistrer: Interpréter des codes HTTP courants">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/web-status-codes/">Interpréter des codes HTTP courants</a>
+  <p>Utiliser le statut pour savoir si une requête a réussi.</p>
+  <div class="tag-list">
+      <span class="tag">Fondamentaux du Web</span>
+      <span class="tag">Interpréter des</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/web-status-codes/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-status-codes" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Intermediate"
+  data-search="Utiliser les en-têtes pour décrire une réponse Reconnaître comment les en-têtes décrivent le contenu et son cache. Fondamentaux du Web Fondamentaux du Web Utiliser les">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Fondamentaux du Web</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-request-headers" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Utiliser les en-têtes pour décrire une réponse" aria-pressed="false" aria-label="Enregistrer: Utiliser les en-têtes pour décrire une réponse">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/web-request-headers/">Utiliser les en-têtes pour décrire une réponse</a>
+  <p>Reconnaître comment les en-têtes décrivent le contenu et son cache.</p>
+  <div class="tag-list">
+      <span class="tag">Fondamentaux du Web</span>
+      <span class="tag">Utiliser les</span>
+  </div>
+  <div class="card-foot">
+    <span>5 min de lecture</span>
+    <a href="/fr/lesson/web-request-headers/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-request-headers" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Intermediate"
+  data-search="Comprendre la limite de même origine Expliquer pourquoi une page ne peut pas lire librement toute réponse externe. Fondamentaux du Web Fondamentaux du Web Comprendre limite">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Fondamentaux du Web</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-same-origin" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Comprendre la limite de même origine" aria-pressed="false" aria-label="Enregistrer: Comprendre la limite de même origine">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/web-same-origin/">Comprendre la limite de même origine</a>
+  <p>Expliquer pourquoi une page ne peut pas lire librement toute réponse externe.</p>
+  <div class="tag-list">
+      <span class="tag">Fondamentaux du Web</span>
+      <span class="tag">Comprendre limite</span>
+  </div>
+  <div class="card-foot">
+    <span>7 min de lecture</span>
+    <a href="/fr/lesson/web-same-origin/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-same-origin" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Intermediate"
+  data-search="Reconnaître quand une réponse peut être mise en cache Expliquer comment les directives influencent la réutilisation. Fondamentaux du Web Fondamentaux du Web Reconnaître quand">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Fondamentaux du Web</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-cache-control" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Reconnaître quand une réponse peut être mise en cache" aria-pressed="false" aria-label="Enregistrer: Reconnaître quand une réponse peut être mise en cache">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/web-cache-control/">Reconnaître quand une réponse peut être mise en cache</a>
+  <p>Expliquer comment les directives influencent la réutilisation.</p>
+  <div class="tag-list">
+      <span class="tag">Fondamentaux du Web</span>
+      <span class="tag">Reconnaître quand</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/web-cache-control/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-cache-control" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Beginner"
+  data-search="Suivre la construction d’une page par le navigateur Relier le HTML et le CSS téléchargés à l’interface affichée. Fondamentaux du Web Fondamentaux du Web Suivre construction">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Fondamentaux du Web</span>
+      <span class="badge">Débutant</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-rendering-steps" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Suivre la construction d’une page par le navigateur" aria-pressed="false" aria-label="Enregistrer: Suivre la construction d’une page par le navigateur">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/web-rendering-steps/">Suivre la construction d’une page par le navigateur</a>
+  <p>Relier le HTML et le CSS téléchargés à l’interface affichée.</p>
+  <div class="tag-list">
+      <span class="tag">Fondamentaux du Web</span>
+      <span class="tag">Suivre construction</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/web-rendering-steps/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-rendering-steps" hidden>✓ Terminée</span>
+</article><article class="lesson-card" data-lesson-card
+  data-category="Web Fundamentals"
+  data-level="Advanced"
+  data-search="Commencer par une base HTML utile Garder le contenu essentiel disponible avant le chargement des améliorations. Fondamentaux du Web Fondamentaux du Web Commencer par">
+  <div class="card-meta">
+    <div class="badges">
+      <span class="badge">Fondamentaux du Web</span>
+      <span class="badge">Intermédiaire</span>
+    </div>
+    <button class="bookmark-button" type="button" data-favorite="web-progressive-enhancement" data-save-label="Enregistrer" data-saved-label="Enregistrée" data-lesson-title="Commencer par une base HTML utile" aria-pressed="false" aria-label="Enregistrer: Commencer par une base HTML utile">☆</button>
+  </div>
+  <a class="lesson-title" href="/fr/lesson/web-progressive-enhancement/">Commencer par une base HTML utile</a>
+  <p>Garder le contenu essentiel disponible avant le chargement des améliorations.</p>
+  <div class="tag-list">
+      <span class="tag">Fondamentaux du Web</span>
+      <span class="tag">Commencer par</span>
+  </div>
+  <div class="card-foot">
+    <span>6 min de lecture</span>
+    <a href="/fr/lesson/web-progressive-enhancement/">Lire →</a>
+  </div>
+  <span class="completed-indicator" data-completed-badge="web-progressive-enhancement" hidden>✓ Terminée</span>
+</article>  </div>
+  <p class="empty-state" data-empty-state hidden>Aucune leçon ne correspond à ces filtres. Essayez un autre terme ou retirez un filtre.</p>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/fr/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Navigation principale">
+          <a href="/fr/references/">Références</a>
+          <a href="/fr/about/">À propos</a>
+          <a href="/fr/contact/">Votre avis</a>
+        </nav>
+        <span class="footer-note">Votre progression et vos favoris restent dans ce navigateur.</span>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fr" dir="ltr" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Adapter le type de champ à la valeur · Dev Code Resources</title>
+    <meta name="description" content="Utiliser les types de champ natifs pour faciliter la saisie et la validation.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Adapter le type de champ à la valeur · Dev Code Resources">
+    <meta property="og:description" content="Utiliser les types de champ natifs pour faciliter la saisie et la validation.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Adapter le type de champ à la valeur · Dev Code Resources">
+    <meta name="twitter:description" content="Utiliser les types de champ natifs pour faciliter la saisie et la validation.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Commencer ici</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/fr/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Navigation principale">
+          <a href="/fr/">Accueil</a>
+          <a href="/fr/learn/">Leçons</a>
+          <a href="/fr/paths/">Parcours</a>
+          <a href="/fr/projects/">Projets</a>
+          <a href="/fr/docs/">Centre d’aide</a>
+        </nav>
+        <form class="top-search" action="/fr/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">Rechercher une leçon…</label>
+          <input id="global-search" type="search" name="q" placeholder="Rechercher une leçon…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="Rechercher une leçon…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">Langue de l’interface</label>
+          <select id="language-switch" data-language-switch aria-label="Langue de l’interface">
+            <option value="/lesson/html-input-types/" >EN · English</option>
+            <option value="/fr/lesson/html-input-types/" selected>FR · Français</option>
+            <option value="/ar/lesson/html-input-types/" >ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Changer de thème" title="Changer de thème">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="Ouvrir la navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/fr/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">Rechercher une leçon…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="Rechercher une leçon…" data-global-search>
+          <button type="submit">Rechercher une leçon…</button>
+        </form>
+        <nav aria-label="Navigation principale">
+          <a href="/fr/">Accueil</a>
+          <a href="/fr/learn/">Leçons</a>
+          <a href="/fr/paths/">Parcours</a>
+          <a href="/fr/projects/">Projets</a>
+          <a href="/fr/docs/">Centre d’aide</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section lesson-page">
+  <nav class="breadcrumbs" aria-label="Navigation principale">
+    <a href="/fr/learn/">Leçons</a><span aria-hidden="true">/</span>
+    <span>HTML</span><span aria-hidden="true">/</span>
+    <span aria-current="page">Adapter le type de champ à la valeur</span>
+  </nav>
+  <header class="lesson-header">
+    <div class="badges">
+      <span class="badge">HTML</span>
+      <span class="badge">Débutant</span>
+      <span class="badge">5 min de lecture</span>
+    </div>
+    <h1>Adapter le type de champ à la valeur</h1>
+    <p class="lead">HTML donne du sens à ce modèle. Essayez-le dans un petit document et observez sa structure.</p>
+    <div class="button-row">
+      <button class="button button-secondary" type="button" data-favorite="html-input-types" data-save-label="Enregistrer" data-saved-label="Enregistrée" aria-pressed="false">Enregistrer</button>
+      <button class="button button-primary" type="button" data-complete="html-input-types" data-complete-label="Marquer comme terminée" data-completed-label="Terminée" aria-pressed="false">Marquer comme terminée</button>
+    </div>
+  </header>
+  <div class="lesson-layout">
+    <article class="lesson-content">
+      <section id="objective" class="lesson-section">
+        <h2>Ce que vous allez apprendre</h2>
+        <div class="objective-box">Utiliser les types de champ natifs pour faciliter la saisie et la validation.</div>
+      </section>
+      <section id="lesson" class="lesson-section prose">
+        <h2>Leçon</h2>
+        <p>Les champs email, date, number et search apportent un comportement adapté. Choisissez le type juste et gardez un libellé.</p>
+      </section>
+      <section id="example" class="lesson-section">
+        <div class="section-heading compact"><h2>EXTRAIT DE CODE</h2><span>Exemple original</span></div>
+        <div class="code-box">
+          <div class="code-title"><span>example.html</span>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="Copié">&lt;built-in method copy of dict object at 0x7c63b95cb400&gt;</button>
+          </div>
+          <pre dir="ltr"><code><span class="syntax-tag">&lt;label for=&quot;visit&quot;&gt;</span>Visit date<span class="syntax-tag">&lt;/label&gt;</span>
+<span class="syntax-tag">&lt;input id=&quot;visit&quot; name=&quot;visit&quot; type=&quot;date&quot;&gt;</span></code></pre>
+        </div>
+      </section>
+      <section class="result-box">
+        <h2>Résultat attendu</h2><p>Le navigateur peut proposer un contrôle de date et valider sa valeur.</p>
+      </section>
+      <section id="exercise" class="exercise-box">
+        <h2>À vous de jouer</h2><p>Ajoutez un champ email avec une valeur autocomplete adaptée.</p>
+      </section>
+      <section class="lesson-section">
+        <h2>À retenir</h2>
+        <ul class="key-points"><li>Choisissez l’élément adapté au contenu.</li><li>Rendez les libellés et relations explicites.</li><li>Vérifiez le résultat au clavier et dans le navigateur.</li></ul>
+      </section>
+      <section id="references" class="lesson-section">
+        <h2>Pour approfondir</h2>
+        <ul class="reference-list">
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN: HTML reference <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <h2>Pour continuer</h2>
+        <div class="related-grid">
+            <a class="related-card" href="/fr/lesson/html-document/">Créer un document HTML structuré →</a>
+            <a class="related-card" href="/fr/lesson/semantic-landmarks/">Choisir des repères sémantiques →</a>
+        </div>
+      </section>
+      <nav class="lesson-pager" aria-label="Navigation principale">
+<a href="/fr/lesson/html-button-types/"><span>Leçon précédente</span><strong>Choisir le bon type de bouton</strong></a><a class="pager-next" href="/fr/lesson/html-form-validation/"><span>Leçon suivante</span><strong>Utiliser les contraintes natives des formulaires</strong></a>      </nav>
+    </article>
+    <aside class="lesson-aside">
+      <p class="eyebrow">Sur cette page</p>
+      <a href="#objective">Ce que vous allez apprendre</a>
+      <a href="#lesson">Leçon</a>
+      <a href="#example">EXTRAIT DE CODE</a>
+      <a href="#exercise">À vous de jouer</a>
+      <a href="#references">Pour approfondir</a>
+    </aside>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/fr/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Navigation principale">
+          <a href="/fr/references/">Références</a>
+          <a href="/fr/about/">À propos</a>
+          <a href="/fr/contact/">Votre avis</a>
+        </nav>
+        <span class="footer-note">Votre progression et vos favoris restent dans ce navigateur.</span>
+      </div>
+    </footer>
+  </body>
+</html>

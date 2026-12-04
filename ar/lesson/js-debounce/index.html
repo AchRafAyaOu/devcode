@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>أخّر معالجة سيل سريع من أحداث الإدخال · Dev Code Resources</title>
+    <meta name="description" content="نفّذ البحث المكلف بعد توقف الكتابة بدلاً من كل ضغطة.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="أخّر معالجة سيل سريع من أحداث الإدخال · Dev Code Resources">
+    <meta property="og:description" content="نفّذ البحث المكلف بعد توقف الكتابة بدلاً من كل ضغطة.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="أخّر معالجة سيل سريع من أحداث الإدخال · Dev Code Resources">
+    <meta name="twitter:description" content="نفّذ البحث المكلف بعد توقف الكتابة بدلاً من كل ضغطة.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">ابدأ من هنا</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/ar/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="التنقل الرئيسي">
+          <a href="/ar/">الرئيسية</a>
+          <a href="/ar/learn/">الدروس</a>
+          <a href="/ar/paths/">مسارات التعلم</a>
+          <a href="/ar/projects/">المشاريع</a>
+          <a href="/ar/docs/">مركز المساعدة</a>
+        </nav>
+        <form class="top-search" action="/ar/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">ابحث في الدروس…</label>
+          <input id="global-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">لغة الواجهة</label>
+          <select id="language-switch" data-language-switch aria-label="لغة الواجهة">
+            <option value="/lesson/js-debounce/" >EN · English</option>
+            <option value="/fr/lesson/js-debounce/" >FR · Français</option>
+            <option value="/ar/lesson/js-debounce/" selected>ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="تغيير المظهر" title="تغيير المظهر">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="افتح قائمة التنقل" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/ar/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">ابحث في الدروس…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="ابحث في الدروس…" data-global-search>
+          <button type="submit">ابحث في الدروس…</button>
+        </form>
+        <nav aria-label="التنقل الرئيسي">
+          <a href="/ar/">الرئيسية</a>
+          <a href="/ar/learn/">الدروس</a>
+          <a href="/ar/paths/">مسارات التعلم</a>
+          <a href="/ar/projects/">المشاريع</a>
+          <a href="/ar/docs/">مركز المساعدة</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section lesson-page">
+  <nav class="breadcrumbs" aria-label="التنقل الرئيسي">
+    <a href="/ar/learn/">الدروس</a><span aria-hidden="true">/</span>
+    <span>JavaScript</span><span aria-hidden="true">/</span>
+    <span aria-current="page">أخّر معالجة سيل سريع من أحداث الإدخال</span>
+  </nav>
+  <header class="lesson-header">
+    <div class="badges">
+      <span class="badge">JavaScript</span>
+      <span class="badge">متقدم</span>
+      <span class="badge">7 دقائق قراءة</span>
+    </div>
+    <h1>أخّر معالجة سيل سريع من أحداث الإدخال</h1>
+    <p class="lead">تربط JavaScript هذا السلوك بالبيانات أو إدخال المستخدم. اقرأ المثال من الأعلى إلى الأسفل.</p>
+    <div class="button-row">
+      <button class="button button-secondary" type="button" data-favorite="js-debounce" data-save-label="حفظ الدرس" data-saved-label="محفوظ" aria-pressed="false">حفظ الدرس</button>
+      <button class="button button-primary" type="button" data-complete="js-debounce" data-complete-label="وضع علامة مكتمل" data-completed-label="مكتمل" aria-pressed="false">وضع علامة مكتمل</button>
+    </div>
+  </header>
+  <div class="lesson-layout">
+    <article class="lesson-content">
+      <section id="objective" class="lesson-section">
+        <h2>ما ستتعلمه</h2>
+        <div class="objective-box">نفّذ البحث المكلف بعد توقف الكتابة بدلاً من كل ضغطة.</div>
+      </section>
+      <section id="lesson" class="lesson-section prose">
+        <h2>الدرس</h2>
+        <p>يعيد debounce ضبط المؤقت وينفذ آخر دالة بعد توقف الإدخال. اجعل التأخير قصيراً وألغِ العمل عند إزالة الصفحة.</p>
+      </section>
+      <section id="example" class="lesson-section">
+        <div class="section-heading compact"><h2>مثال برمجي</h2><span>مثال أصلي</span></div>
+        <div class="code-box">
+          <div class="code-title"><span>example.js</span>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="تم النسخ">&lt;built-in method copy of dict object at 0x7c63b95cb3c0&gt;</button>
+          </div>
+          <pre dir="ltr"><code><span class="syntax-keyword">function</span> debounce(callback, delay) {
+  <span class="syntax-keyword">let</span> timer;
+  <span class="syntax-keyword">return</span> (...args) =&gt; {
+    clearTimeout(timer);
+    timer = setTimeout(() =&gt; callback(...args), delay);
+  };
+}</code></pre>
+        </div>
+      </section>
+      <section class="result-box">
+        <h2>النتيجة المتوقعة</h2><p>تجدول سلسلة الاستدعاءات تنفيذاً واحداً بعد التوقف الأخير.</p>
+      </section>
+      <section id="exercise" class="exercise-box">
+        <h2>طبّق بنفسك</h2><p>استخدمها لحقل البحث وألغِ المؤقت عند إزالة العنصر.</p>
+      </section>
+      <section class="lesson-section">
+        <h2>نقاط مهمة</h2>
+        <ul class="key-points"><li>استخدم أسماء واضحة للقيم والإجراءات.</li><li>فضّل تغييرات الحالة المتوقعة.</li><li>اختبر الحالات الفارغة والمتكررة والحدية.</li></ul>
+      </section>
+      <section id="references" class="lesson-section">
+        <h2>للمزيد</h2>
+        <ul class="reference-list">
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" target="_blank" rel="noopener noreferrer">MDN: JavaScript guide <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <h2>تابع التعلم</h2>
+        <div class="related-grid">
+            <a class="related-card" href="/ar/lesson/js-variables/">تسمية القيم باستخدام const وlet →</a>
+            <a class="related-card" href="/ar/lesson/js-functions/">إنشاء دالة قابلة لإعادة الاستخدام →</a>
+        </div>
+      </section>
+      <nav class="lesson-pager" aria-label="التنقل الرئيسي">
+<a href="/ar/lesson/js-modules/"><span>الدرس السابق</span><strong>قسّم الشيفرة إلى وحدات JavaScript</strong></a><a class="pager-next" href="/ar/lesson/svg-viewbox/"><span>الدرس التالي</span><strong>إنشاء مساحة إحداثيات SVG قابلة للتحجيم</strong></a>      </nav>
+    </article>
+    <aside class="lesson-aside">
+      <p class="eyebrow">في هذه الصفحة</p>
+      <a href="#objective">ما ستتعلمه</a>
+      <a href="#lesson">الدرس</a>
+      <a href="#example">مثال برمجي</a>
+      <a href="#exercise">طبّق بنفسك</a>
+      <a href="#references">للمزيد</a>
+    </aside>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/ar/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="التنقل الرئيسي">
+          <a href="/ar/references/">المراجع</a>
+          <a href="/ar/about/">عن الموقع</a>
+          <a href="/ar/contact/">أرسل ملاحظاتك</a>
+        </nav>
+        <span class="footer-note">يبقى تقدمك ومفضلاتك في هذا المتصفح.</span>
+      </div>
+    </footer>
+  </body>
+</html>

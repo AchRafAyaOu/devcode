@@ -1,0 +1,65 @@
+/* Dev Code Resources — motion tokens (© 2026 Achraf Ayaou, UNLICENSED)
+   Shared by React app and Jinja static site. Keep single source of truth. */
+
+:root {
+  /* Duration */
+  --motion-dur-instant: 0ms;
+  --motion-dur-fast: 120ms;
+  --motion-dur: 200ms;
+  --motion-dur-slow: 320ms;
+
+  /* Easing */
+  --motion-ease-out: cubic-bezier(.22, 1, .36, 1);
+  --motion-ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  --motion-ease-standard: cubic-bezier(.2, .8, .2, 1);
+
+  /* Distance */
+  --motion-distance-xs: 4px;
+  --motion-distance-sm: 12px;
+  --motion-distance-md: 24px;
+
+  /* Stagger, used sparingly (never for long lists) */
+  --motion-stagger: 24ms;
+
+  /* Direction and navigation kind (set by dir attribute / JS) */
+  --motion-dir: 1;  /* 1 = LTR, -1 = RTL */
+  --motion-nav: 1;  /* 1 = forward, -1 = back, 0 = lateral */
+}
+:root[dir="rtl"] { --motion-dir: -1; }
+html[data-nav="forward"] { --motion-nav: 1; }
+html[data-nav="back"]    { --motion-nav: -1; }
+html[data-nav="lateral"] { --motion-nav: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-dur-fast: 0ms;
+    --motion-dur: 0ms;
+    --motion-dur-slow: 0ms;
+    --motion-distance-xs: 0px;
+    --motion-distance-sm: 0px;
+    --motion-distance-md: 0px;
+    --motion-stagger: 0ms;
+  }
+
+  html { scroll-behavior: auto; }
+
+  .rise-in,
+  .route-content[data-entering],
+  .menu-panel[data-open],
+  .results-updating {
+    animation: none !important;
+  }
+
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation: none !important;
+  }
+
+  /* Legacy safety net for components that do not use the tokens yet */
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

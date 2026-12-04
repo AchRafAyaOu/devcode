@@ -1,0 +1,3908 @@
+{
+  "en": [
+    {
+      "slug": "html-document",
+      "title": "Build a meaningful HTML document",
+      "objective": "Give every page a clear structure the browser and assistive technology can understand.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "document structure",
+        "metadata"
+      ],
+      "url": "/lesson/html-document/"
+    },
+    {
+      "slug": "semantic-landmarks",
+      "title": "Choose semantic landmarks",
+      "objective": "Describe the purpose of page regions with native HTML elements.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "semantics",
+        "accessibility"
+      ],
+      "url": "/lesson/semantic-landmarks/"
+    },
+    {
+      "slug": "accessible-links",
+      "title": "Write links that explain themselves",
+      "objective": "Make link purpose understandable from its text and context.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "accessibility",
+        "links"
+      ],
+      "url": "/lesson/accessible-links/"
+    },
+    {
+      "slug": "forms-labels",
+      "title": "Connect form labels and controls",
+      "objective": "Build a small form that is easy to understand and operate.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "forms",
+        "accessibility"
+      ],
+      "url": "/lesson/forms-labels/"
+    },
+    {
+      "slug": "html-heading-hierarchy",
+      "title": "Keep headings in a useful order",
+      "objective": "Use headings to describe the outline of a page.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Keep headings"
+      ],
+      "url": "/lesson/html-heading-hierarchy/"
+    },
+    {
+      "slug": "html-lists",
+      "title": "Choose the right kind of list",
+      "objective": "Mark ordered steps and unordered collections with the right elements.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Choose the"
+      ],
+      "url": "/lesson/html-lists/"
+    },
+    {
+      "slug": "html-images-alt",
+      "title": "Write useful alternative text",
+      "objective": "Describe the information an image contributes to its page.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Write useful"
+      ],
+      "url": "/lesson/html-images-alt/"
+    },
+    {
+      "slug": "html-figure-caption",
+      "title": "Pair a figure with its caption",
+      "objective": "Keep an illustration and its explanation together in the document.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Pair figure"
+      ],
+      "url": "/lesson/html-figure-caption/"
+    },
+    {
+      "slug": "html-time-element",
+      "title": "Give dates machine-readable meaning",
+      "objective": "Pair a human-friendly date with a machine-readable datetime value.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Give dates"
+      ],
+      "url": "/lesson/html-time-element/"
+    },
+    {
+      "slug": "html-details-summary",
+      "title": "Add a native disclosure control",
+      "objective": "Let readers reveal optional information with details and summary.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Add native"
+      ],
+      "url": "/lesson/html-details-summary/"
+    },
+    {
+      "slug": "html-data-tables",
+      "title": "Represent tabular data with a table",
+      "objective": "Use table elements only when rows and columns express real relationships.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Represent tabular"
+      ],
+      "url": "/lesson/html-data-tables/"
+    },
+    {
+      "slug": "html-table-headers",
+      "title": "Connect table headers to data cells",
+      "objective": "Make a larger data table understandable when read cell by cell.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Connect table"
+      ],
+      "url": "/lesson/html-table-headers/"
+    },
+    {
+      "slug": "html-fieldset-legend",
+      "title": "Group related form choices",
+      "objective": "Give a set of related radio controls one clear group label.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Group related"
+      ],
+      "url": "/lesson/html-fieldset-legend/"
+    },
+    {
+      "slug": "html-select-options",
+      "title": "Offer a labelled select menu",
+      "objective": "Present a compact set of mutually exclusive options.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Offer labelled"
+      ],
+      "url": "/lesson/html-select-options/"
+    },
+    {
+      "slug": "html-textarea",
+      "title": "Collect longer text with textarea",
+      "objective": "Create a labelled multi-line field for a longer response.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Collect longer"
+      ],
+      "url": "/lesson/html-textarea/"
+    },
+    {
+      "slug": "html-button-types",
+      "title": "Choose the correct button type",
+      "objective": "Prevent a non-submit button from accidentally submitting its form.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Choose the"
+      ],
+      "url": "/lesson/html-button-types/"
+    },
+    {
+      "slug": "html-input-types",
+      "title": "Match input types to the value",
+      "objective": "Use native input types to improve data entry and validation.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Match input"
+      ],
+      "url": "/lesson/html-input-types/"
+    },
+    {
+      "slug": "html-form-validation",
+      "title": "Use built-in form constraints",
+      "objective": "Give the browser useful constraints before custom validation code.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Use built-in"
+      ],
+      "url": "/lesson/html-form-validation/"
+    },
+    {
+      "slug": "html-meta-description",
+      "title": "Summarize a page in metadata",
+      "objective": "Add a concise description that represents the page content.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Summarize page"
+      ],
+      "url": "/lesson/html-meta-description/"
+    },
+    {
+      "slug": "html-language-attributes",
+      "title": "Declare language for page content",
+      "objective": "Help browsers and assistive technology pronounce page text correctly.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Declare language"
+      ],
+      "url": "/lesson/html-language-attributes/"
+    },
+    {
+      "slug": "html-data-attributes",
+      "title": "Store a small custom value in data",
+      "objective": "Attach a non-visible custom value for a script to read.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Store small"
+      ],
+      "url": "/lesson/html-data-attributes/"
+    },
+    {
+      "slug": "html-native-dialog",
+      "title": "Open a native dialog accessibly",
+      "objective": "Use the dialog element for a focused, temporary interaction.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Open native"
+      ],
+      "url": "/lesson/html-native-dialog/"
+    },
+    {
+      "slug": "html-template-element",
+      "title": "Keep reusable markup in a template",
+      "objective": "Store inert HTML that JavaScript can clone when needed.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Keep reusable"
+      ],
+      "url": "/lesson/html-template-element/"
+    },
+    {
+      "slug": "html-picture-sources",
+      "title": "Offer responsive image sources",
+      "objective": "Let the browser choose an image source that fits its display conditions.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Offer responsive"
+      ],
+      "url": "/lesson/html-picture-sources/"
+    },
+    {
+      "slug": "html-audio-video",
+      "title": "Provide accessible media controls",
+      "objective": "Embed audio or video with controls and a text alternative.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Provide accessible"
+      ],
+      "url": "/lesson/html-audio-video/"
+    },
+    {
+      "slug": "css-selectors",
+      "title": "Target elements with CSS selectors",
+      "objective": "Select page elements intentionally and keep styles easy to change.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "selectors",
+        "styling"
+      ],
+      "url": "/lesson/css-selectors/"
+    },
+    {
+      "slug": "box-model",
+      "title": "Understand the CSS box model",
+      "objective": "Predict the space an element occupies on the page.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "layout",
+        "spacing"
+      ],
+      "url": "/lesson/box-model/"
+    },
+    {
+      "slug": "flexbox-alignment",
+      "title": "Align a row with Flexbox",
+      "objective": "Use flex layout to distribute items along one dimension.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "layout",
+        "flexbox"
+      ],
+      "url": "/lesson/flexbox-alignment/"
+    },
+    {
+      "slug": "responsive-layout",
+      "title": "Make a layout adapt to its container",
+      "objective": "Build a card grid that responds to available space without device-specific assumptions.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "responsive",
+        "grid"
+      ],
+      "url": "/lesson/responsive-layout/"
+    },
+    {
+      "slug": "css-cascade-order",
+      "title": "Understand the CSS cascade",
+      "objective": "Explain why one matching declaration wins over another.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Understand the"
+      ],
+      "url": "/lesson/css-cascade-order/"
+    },
+    {
+      "slug": "css-specificity",
+      "title": "Compare selector specificity",
+      "objective": "Choose a selector that styles the intended component without unnecessary weight.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Compare selector"
+      ],
+      "url": "/lesson/css-specificity/"
+    },
+    {
+      "slug": "css-inheritance",
+      "title": "Use inheritance for shared text styles",
+      "objective": "Set common text properties once on a meaningful parent.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Use inheritance"
+      ],
+      "url": "/lesson/css-inheritance/"
+    },
+    {
+      "slug": "css-custom-properties",
+      "title": "Share values with custom properties",
+      "objective": "Define a design value once and reuse it across related rules.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Share values"
+      ],
+      "url": "/lesson/css-custom-properties/"
+    },
+    {
+      "slug": "css-relative-units",
+      "title": "Choose a unit that fits the job",
+      "objective": "Use relative units when content or the viewport should control size.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Choose unit"
+      ],
+      "url": "/lesson/css-relative-units/"
+    },
+    {
+      "slug": "css-display-modes",
+      "title": "Compare block, inline, and inline-block",
+      "objective": "Predict how an element participates in normal flow.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Compare block"
+      ],
+      "url": "/lesson/css-display-modes/"
+    },
+    {
+      "slug": "css-grid-columns",
+      "title": "Create a responsive grid of cards",
+      "objective": "Let a grid choose the number of columns that fit its container.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Create responsive"
+      ],
+      "url": "/lesson/css-grid-columns/"
+    },
+    {
+      "slug": "css-grid-placement",
+      "title": "Place an item across grid tracks",
+      "objective": "Control where a featured card sits in a two-dimensional layout.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Place item"
+      ],
+      "url": "/lesson/css-grid-placement/"
+    },
+    {
+      "slug": "css-positioning",
+      "title": "Position a small badge relative to a card",
+      "objective": "Choose a positioning context and anchor a small overlay.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Position small"
+      ],
+      "url": "/lesson/css-positioning/"
+    },
+    {
+      "slug": "css-sticky",
+      "title": "Keep a section label visible while scrolling",
+      "objective": "Use sticky positioning without removing an element from page flow.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Keep section"
+      ],
+      "url": "/lesson/css-sticky/"
+    },
+    {
+      "slug": "css-overflow",
+      "title": "Handle content that overflows a box",
+      "objective": "Choose an overflow behavior that preserves access to long content.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Handle content"
+      ],
+      "url": "/lesson/css-overflow/"
+    },
+    {
+      "slug": "css-text-measure",
+      "title": "Keep paragraphs comfortable to read",
+      "objective": "Limit line length so readers can track text across a screen.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Keep paragraphs"
+      ],
+      "url": "/lesson/css-text-measure/"
+    },
+    {
+      "slug": "css-fluid-type",
+      "title": "Scale a heading smoothly with clamp",
+      "objective": "Set a font size with minimum, fluid, and maximum values.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Scale heading"
+      ],
+      "url": "/lesson/css-fluid-type/"
+    },
+    {
+      "slug": "css-focus-visible",
+      "title": "Make keyboard focus easy to see",
+      "objective": "Keep a visible focus indicator for interactive controls.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Make keyboard"
+      ],
+      "url": "/lesson/css-focus-visible/"
+    },
+    {
+      "slug": "css-state-pseudo-classes",
+      "title": "Style interactive states with pseudo-classes",
+      "objective": "Give hover, focus, and disabled controls distinct visual states.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Style interactive"
+      ],
+      "url": "/lesson/css-state-pseudo-classes/"
+    },
+    {
+      "slug": "css-transitions",
+      "title": "Animate a small state change",
+      "objective": "Use a short transition to make a state change easier to follow.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Animate small"
+      ],
+      "url": "/lesson/css-transitions/"
+    },
+    {
+      "slug": "css-reduced-motion",
+      "title": "Respect reduced-motion preferences",
+      "objective": "Reduce non-essential motion when the operating system requests it.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Respect reduced-motion"
+      ],
+      "url": "/lesson/css-reduced-motion/"
+    },
+    {
+      "slug": "css-media-queries",
+      "title": "Adapt layout with a media query",
+      "objective": "Change a layout when the available viewport crosses a useful threshold.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Adapt layout"
+      ],
+      "url": "/lesson/css-media-queries/"
+    },
+    {
+      "slug": "css-container-queries",
+      "title": "Let a component respond to its container",
+      "objective": "Use a container query when a component depends on its own available space.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Advanced",
+      "tags": [
+        "CSS",
+        "Let component"
+      ],
+      "url": "/lesson/css-container-queries/"
+    },
+    {
+      "slug": "css-logical-properties",
+      "title": "Use logical properties for direction",
+      "objective": "Make spacing follow writing direction without separate RTL rules.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Use logical"
+      ],
+      "url": "/lesson/css-logical-properties/"
+    },
+    {
+      "slug": "css-color-scheme",
+      "title": "Support the browser color scheme",
+      "objective": "Tell browser-controlled surfaces which color schemes the page supports.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Support the"
+      ],
+      "url": "/lesson/css-color-scheme/"
+    },
+    {
+      "slug": "js-variables",
+      "title": "Name values with const and let",
+      "objective": "Store values under names that communicate their role.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "variables",
+        "syntax"
+      ],
+      "url": "/lesson/js-variables/"
+    },
+    {
+      "slug": "js-functions",
+      "title": "Package a reusable function",
+      "objective": "Turn a repeatable calculation into a clear function.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "functions",
+        "reusability"
+      ],
+      "url": "/lesson/js-functions/"
+    },
+    {
+      "slug": "js-array-map",
+      "title": "Transform a list with map",
+      "objective": "Create a new array by transforming every value in an existing array.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "arrays",
+        "data transformation"
+      ],
+      "url": "/lesson/js-array-map/"
+    },
+    {
+      "slug": "js-dom-events",
+      "title": "Respond to a button click",
+      "objective": "Connect an accessible control to a small DOM update.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "events",
+        "DOM"
+      ],
+      "url": "/lesson/js-dom-events/"
+    },
+    {
+      "slug": "js-strings",
+      "title": "Work with useful string methods",
+      "objective": "Normalize a string before comparing or displaying it.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Work with"
+      ],
+      "url": "/lesson/js-strings/"
+    },
+    {
+      "slug": "js-template-literals",
+      "title": "Build readable messages with template literals",
+      "objective": "Insert values into a string without manual concatenation.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Build readable"
+      ],
+      "url": "/lesson/js-template-literals/"
+    },
+    {
+      "slug": "js-conditionals",
+      "title": "Choose a result with a conditional",
+      "objective": "Run a different branch when a value meets a clear condition.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Choose result"
+      ],
+      "url": "/lesson/js-conditionals/"
+    },
+    {
+      "slug": "js-comparisons",
+      "title": "Compare values without type surprises",
+      "objective": "Use strict equality to compare both value and type.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Compare values"
+      ],
+      "url": "/lesson/js-comparisons/"
+    },
+    {
+      "slug": "js-boolean-logic",
+      "title": "Combine conditions with boolean logic",
+      "objective": "Require more than one condition before enabling an action.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Combine conditions"
+      ],
+      "url": "/lesson/js-boolean-logic/"
+    },
+    {
+      "slug": "js-array-filter",
+      "title": "Keep matching items with filter",
+      "objective": "Create a new list containing items that pass a test.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Keep matching"
+      ],
+      "url": "/lesson/js-array-filter/"
+    },
+    {
+      "slug": "js-array-find",
+      "title": "Find the first matching item",
+      "objective": "Retrieve one item from an array using a clear test.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Find the"
+      ],
+      "url": "/lesson/js-array-find/"
+    },
+    {
+      "slug": "js-array-reduce",
+      "title": "Summarize a list with reduce",
+      "objective": "Combine a collection into one total using an explicit initial value.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "Summarize list"
+      ],
+      "url": "/lesson/js-array-reduce/"
+    },
+    {
+      "slug": "js-objects",
+      "title": "Group related values in an object",
+      "objective": "Represent one item with named properties instead of positional values.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Group related"
+      ],
+      "url": "/lesson/js-objects/"
+    },
+    {
+      "slug": "js-destructuring",
+      "title": "Pick object properties with destructuring",
+      "objective": "Read several named properties into local variables.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Pick object"
+      ],
+      "url": "/lesson/js-destructuring/"
+    },
+    {
+      "slug": "js-default-parameters",
+      "title": "Set a useful default parameter",
+      "objective": "Let a function handle an omitted argument predictably.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Set useful"
+      ],
+      "url": "/lesson/js-default-parameters/"
+    },
+    {
+      "slug": "js-loops",
+      "title": "Repeat a task with a counted loop",
+      "objective": "Run a short block a known number of times.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Repeat task"
+      ],
+      "url": "/lesson/js-loops/"
+    },
+    {
+      "slug": "js-for-of",
+      "title": "Read each item with for...of",
+      "objective": "Iterate over array values without managing an index manually.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Read each"
+      ],
+      "url": "/lesson/js-for-of/"
+    },
+    {
+      "slug": "js-scope-closures",
+      "title": "Keep private state in a closure",
+      "objective": "Return a function that remembers a value from its outer scope.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "Keep private"
+      ],
+      "url": "/lesson/js-scope-closures/"
+    },
+    {
+      "slug": "js-error-handling",
+      "title": "Handle a failure with try and catch",
+      "objective": "Show a useful fallback when an operation can throw an error.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Handle failure"
+      ],
+      "url": "/lesson/js-error-handling/"
+    },
+    {
+      "slug": "js-json",
+      "title": "Convert data with JSON methods",
+      "objective": "Serialize a plain data object and parse it back safely.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Convert data"
+      ],
+      "url": "/lesson/js-json/"
+    },
+    {
+      "slug": "js-local-storage",
+      "title": "Persist a small preference in the browser",
+      "objective": "Save a non-sensitive string and restore it on the next visit.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Persist small"
+      ],
+      "url": "/lesson/js-local-storage/"
+    },
+    {
+      "slug": "js-dom-query",
+      "title": "Select elements from the document",
+      "objective": "Find one element or a set of matching elements by selector.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Select elements"
+      ],
+      "url": "/lesson/js-dom-query/"
+    },
+    {
+      "slug": "js-dom-create",
+      "title": "Create DOM content with textContent",
+      "objective": "Build a new element without parsing user-provided text as HTML.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Create DOM"
+      ],
+      "url": "/lesson/js-dom-create/"
+    },
+    {
+      "slug": "js-event-delegation",
+      "title": "Handle repeated controls with event delegation",
+      "objective": "Listen on a stable parent and identify the activated child control.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "Handle repeated"
+      ],
+      "url": "/lesson/js-event-delegation/"
+    },
+    {
+      "slug": "js-form-submit",
+      "title": "Read form values at submission",
+      "objective": "Use the submit event and FormData to handle a small form.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Read form"
+      ],
+      "url": "/lesson/js-form-submit/"
+    },
+    {
+      "slug": "js-fetch-basics",
+      "title": "Check a fetch response before using it",
+      "objective": "Request JSON and treat HTTP errors separately from network errors.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Check fetch"
+      ],
+      "url": "/lesson/js-fetch-basics/"
+    },
+    {
+      "slug": "js-async-await",
+      "title": "Read asynchronous code with async and await",
+      "objective": "Wait for a promise result inside an asynchronous function.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Read asynchronous"
+      ],
+      "url": "/lesson/js-async-await/"
+    },
+    {
+      "slug": "js-promises-all",
+      "title": "Wait for independent promises together",
+      "objective": "Run independent asynchronous requests concurrently with Promise.all.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "Wait for"
+      ],
+      "url": "/lesson/js-promises-all/"
+    },
+    {
+      "slug": "js-modules",
+      "title": "Split code into JavaScript modules",
+      "objective": "Export a focused helper and import it where it is used.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Split code"
+      ],
+      "url": "/lesson/js-modules/"
+    },
+    {
+      "slug": "js-debounce",
+      "title": "Debounce a fast stream of input events",
+      "objective": "Run an expensive search after typing pauses instead of on every keystroke.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "Debounce fast"
+      ],
+      "url": "/lesson/js-debounce/"
+    },
+    {
+      "slug": "svg-viewbox",
+      "title": "Give an SVG a scalable coordinate space",
+      "objective": "Draw a simple vector shape that scales cleanly.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "vector graphics"
+      ],
+      "url": "/lesson/svg-viewbox/"
+    },
+    {
+      "slug": "svg-path-basics",
+      "title": "Read a compact SVG path",
+      "objective": "Understand the move and line commands used in a path.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "paths"
+      ],
+      "url": "/lesson/svg-path-basics/"
+    },
+    {
+      "slug": "svg-circle-rectangle",
+      "title": "Draw basic circles and rectangles",
+      "objective": "Combine common SVG shape elements inside one coordinate space.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "Draw basic"
+      ],
+      "url": "/lesson/svg-circle-rectangle/"
+    },
+    {
+      "slug": "svg-lines-polylines",
+      "title": "Connect points with lines and polylines",
+      "objective": "Draw separate or connected straight segments with SVG coordinates.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "Connect points"
+      ],
+      "url": "/lesson/svg-lines-polylines/"
+    },
+    {
+      "slug": "svg-fill-stroke",
+      "title": "Separate SVG fill from stroke",
+      "objective": "Control an SVG shape’s interior and outline independently.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "Separate SVG"
+      ],
+      "url": "/lesson/svg-fill-stroke/"
+    },
+    {
+      "slug": "svg-groups",
+      "title": "Organize related SVG shapes in a group",
+      "objective": "Apply shared attributes to related child shapes.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "Organize related"
+      ],
+      "url": "/lesson/svg-groups/"
+    },
+    {
+      "slug": "svg-aspect-ratio",
+      "title": "Preserve an SVG drawing’s proportions",
+      "objective": "Choose how a viewBox fits into an image with a different ratio.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "Preserve SVG"
+      ],
+      "url": "/lesson/svg-aspect-ratio/"
+    },
+    {
+      "slug": "svg-accessible-name",
+      "title": "Give meaningful inline SVG an accessible name",
+      "objective": "Expose a concise name for an informative inline illustration.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "Give meaningful"
+      ],
+      "url": "/lesson/svg-accessible-name/"
+    },
+    {
+      "slug": "svg-gradients",
+      "title": "Define and reuse an SVG gradient",
+      "objective": "Create a gradient in defs and reference it from a shape.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Advanced",
+      "tags": [
+        "SVG",
+        "Define and"
+      ],
+      "url": "/lesson/svg-gradients/"
+    },
+    {
+      "slug": "svg-symbol-use",
+      "title": "Reuse a graphic with symbol and use",
+      "objective": "Define a graphic once and render it at multiple places.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Advanced",
+      "tags": [
+        "SVG",
+        "Reuse graphic"
+      ],
+      "url": "/lesson/svg-symbol-use/"
+    },
+    {
+      "slug": "web-http-request",
+      "title": "Follow a browser request",
+      "objective": "Explain the basic trip from a URL to a rendered page.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Web Fundamentals",
+      "level": "Beginner",
+      "tags": [
+        "HTTP",
+        "browser"
+      ],
+      "url": "/lesson/web-http-request/"
+    },
+    {
+      "slug": "web-accessibility-start",
+      "title": "Start with accessible defaults",
+      "objective": "Make a small interface usable with keyboard and assistive technology.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Web Fundamentals",
+      "level": "Beginner",
+      "tags": [
+        "accessibility",
+        "keyboard"
+      ],
+      "url": "/lesson/web-accessibility-start/"
+    },
+    {
+      "slug": "web-url-parts",
+      "title": "Read the parts of a web address",
+      "objective": "Identify a URL’s scheme, host, path, query, and fragment.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Web Fundamentals",
+      "level": "Beginner",
+      "tags": [
+        "Web Fundamentals",
+        "Read the"
+      ],
+      "url": "/lesson/web-url-parts/"
+    },
+    {
+      "slug": "web-http-methods",
+      "title": "Match common HTTP methods to intent",
+      "objective": "Describe when a browser or client uses GET, POST, or DELETE.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Web Fundamentals",
+      "level": "Beginner",
+      "tags": [
+        "Web Fundamentals",
+        "Match common"
+      ],
+      "url": "/lesson/web-http-methods/"
+    },
+    {
+      "slug": "web-status-codes",
+      "title": "Interpret common HTTP status codes",
+      "objective": "Use the response status to understand whether a request succeeded.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Web Fundamentals",
+      "level": "Beginner",
+      "tags": [
+        "Web Fundamentals",
+        "Interpret common"
+      ],
+      "url": "/lesson/web-status-codes/"
+    },
+    {
+      "slug": "web-request-headers",
+      "title": "Use headers to describe a response",
+      "objective": "Recognize how headers describe content and caching behavior.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Web Fundamentals",
+      "level": "Intermediate",
+      "tags": [
+        "Web Fundamentals",
+        "Use headers"
+      ],
+      "url": "/lesson/web-request-headers/"
+    },
+    {
+      "slug": "web-same-origin",
+      "title": "Understand the same-origin boundary",
+      "objective": "Explain why a page cannot freely read every cross-origin response.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Web Fundamentals",
+      "level": "Intermediate",
+      "tags": [
+        "Web Fundamentals",
+        "Understand the"
+      ],
+      "url": "/lesson/web-same-origin/"
+    },
+    {
+      "slug": "web-cache-control",
+      "title": "Recognize when a response can be cached",
+      "objective": "Explain how cache directives affect reuse of a response.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Web Fundamentals",
+      "level": "Intermediate",
+      "tags": [
+        "Web Fundamentals",
+        "Recognize when"
+      ],
+      "url": "/lesson/web-cache-control/"
+    },
+    {
+      "slug": "web-rendering-steps",
+      "title": "Trace how a browser builds a page",
+      "objective": "Connect downloaded HTML and CSS to the rendered interface.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Web Fundamentals",
+      "level": "Beginner",
+      "tags": [
+        "Web Fundamentals",
+        "Trace how"
+      ],
+      "url": "/lesson/web-rendering-steps/"
+    },
+    {
+      "slug": "web-progressive-enhancement",
+      "title": "Start with a useful HTML foundation",
+      "objective": "Keep core content available before optional enhancement loads.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Web Fundamentals",
+      "level": "Advanced",
+      "tags": [
+        "Web Fundamentals",
+        "Start with"
+      ],
+      "url": "/lesson/web-progressive-enhancement/"
+    }
+  ],
+  "fr": [
+    {
+      "slug": "html-document",
+      "title": "Créer un document HTML structuré",
+      "objective": "Donner à chaque page une structure claire, comprise par le navigateur et les technologies d’assistance.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "structure du document",
+        "métadonnées"
+      ],
+      "url": "/fr/lesson/html-document/"
+    },
+    {
+      "slug": "semantic-landmarks",
+      "title": "Choisir des repères sémantiques",
+      "objective": "Décrire le rôle des zones de page avec les éléments HTML natifs.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "sémantique",
+        "accessibilité"
+      ],
+      "url": "/fr/lesson/semantic-landmarks/"
+    },
+    {
+      "slug": "accessible-links",
+      "title": "Écrire des liens explicites",
+      "objective": "Rendre l’objectif d’un lien compréhensible grâce à son texte et son contexte.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "accessibilité",
+        "liens"
+      ],
+      "url": "/fr/lesson/accessible-links/"
+    },
+    {
+      "slug": "forms-labels",
+      "title": "Relier les libellés aux champs",
+      "objective": "Créer un petit formulaire facile à comprendre et à utiliser.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "formulaires",
+        "accessibilité"
+      ],
+      "url": "/fr/lesson/forms-labels/"
+    },
+    {
+      "slug": "html-heading-hierarchy",
+      "title": "Garder les titres dans un ordre utile",
+      "objective": "Utiliser les titres pour décrire le plan d’une page.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Garder les"
+      ],
+      "url": "/fr/lesson/html-heading-hierarchy/"
+    },
+    {
+      "slug": "html-lists",
+      "title": "Choisir le bon type de liste",
+      "objective": "Marquer les étapes ordonnées et les collections avec les bons éléments.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Choisir bon"
+      ],
+      "url": "/fr/lesson/html-lists/"
+    },
+    {
+      "slug": "html-images-alt",
+      "title": "Écrire un texte alternatif utile",
+      "objective": "Décrire l’information qu’une image apporte à la page.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Écrire texte"
+      ],
+      "url": "/fr/lesson/html-images-alt/"
+    },
+    {
+      "slug": "html-figure-caption",
+      "title": "Associer une figure à sa légende",
+      "objective": "Garder une illustration et son explication ensemble dans le document.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Associer une"
+      ],
+      "url": "/fr/lesson/html-figure-caption/"
+    },
+    {
+      "slug": "html-time-element",
+      "title": "Donner un sens lisible par machine aux dates",
+      "objective": "Associer une date lisible à une valeur datetime exploitable.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Donner sens"
+      ],
+      "url": "/fr/lesson/html-time-element/"
+    },
+    {
+      "slug": "html-details-summary",
+      "title": "Ajouter un contrôle de divulgation natif",
+      "objective": "Permettre d’afficher une information facultative avec details et summary.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Ajouter contrôle"
+      ],
+      "url": "/fr/lesson/html-details-summary/"
+    },
+    {
+      "slug": "html-data-tables",
+      "title": "Représenter des données avec un tableau",
+      "objective": "Utiliser un tableau lorsque les lignes et colonnes expriment de vraies relations.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Représenter des"
+      ],
+      "url": "/fr/lesson/html-data-tables/"
+    },
+    {
+      "slug": "html-table-headers",
+      "title": "Relier les en-têtes de tableau aux cellules",
+      "objective": "Rendre un tableau plus grand compréhensible cellule par cellule.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Relier les"
+      ],
+      "url": "/fr/lesson/html-table-headers/"
+    },
+    {
+      "slug": "html-fieldset-legend",
+      "title": "Regrouper les choix liés d’un formulaire",
+      "objective": "Donner un libellé commun à des boutons radio associés.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Regrouper les"
+      ],
+      "url": "/fr/lesson/html-fieldset-legend/"
+    },
+    {
+      "slug": "html-select-options",
+      "title": "Créer un menu select avec un libellé",
+      "objective": "Présenter un petit ensemble d’options exclusives.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Créer menu"
+      ],
+      "url": "/fr/lesson/html-select-options/"
+    },
+    {
+      "slug": "html-textarea",
+      "title": "Recueillir un texte long avec textarea",
+      "objective": "Créer un champ multiligne nommé pour une réponse longue.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Recueillir texte"
+      ],
+      "url": "/fr/lesson/html-textarea/"
+    },
+    {
+      "slug": "html-button-types",
+      "title": "Choisir le bon type de bouton",
+      "objective": "Empêcher un bouton sans envoi de soumettre le formulaire par erreur.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Choisir bon"
+      ],
+      "url": "/fr/lesson/html-button-types/"
+    },
+    {
+      "slug": "html-input-types",
+      "title": "Adapter le type de champ à la valeur",
+      "objective": "Utiliser les types de champ natifs pour faciliter la saisie et la validation.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Adapter type"
+      ],
+      "url": "/fr/lesson/html-input-types/"
+    },
+    {
+      "slug": "html-form-validation",
+      "title": "Utiliser les contraintes natives des formulaires",
+      "objective": "Fournir au navigateur des contraintes utiles avant le code personnalisé.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Utiliser les"
+      ],
+      "url": "/fr/lesson/html-form-validation/"
+    },
+    {
+      "slug": "html-meta-description",
+      "title": "Résumer une page dans ses métadonnées",
+      "objective": "Ajouter une description concise qui représente le contenu de la page.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Résumer une"
+      ],
+      "url": "/fr/lesson/html-meta-description/"
+    },
+    {
+      "slug": "html-language-attributes",
+      "title": "Déclarer la langue du contenu",
+      "objective": "Aider les navigateurs et les aides techniques à prononcer correctement le texte.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "Déclarer langue"
+      ],
+      "url": "/fr/lesson/html-language-attributes/"
+    },
+    {
+      "slug": "html-data-attributes",
+      "title": "Stocker une petite valeur personnalisée",
+      "objective": "Associer une valeur personnalisée non visible à lire dans un script.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Stocker une"
+      ],
+      "url": "/fr/lesson/html-data-attributes/"
+    },
+    {
+      "slug": "html-native-dialog",
+      "title": "Ouvrir une boîte de dialogue native",
+      "objective": "Utiliser dialog pour une interaction temporaire et ciblée.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Ouvrir une"
+      ],
+      "url": "/fr/lesson/html-native-dialog/"
+    },
+    {
+      "slug": "html-template-element",
+      "title": "Garder un balisage réutilisable dans un template",
+      "objective": "Stocker du HTML inactif que JavaScript peut cloner au besoin.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Garder balisage"
+      ],
+      "url": "/fr/lesson/html-template-element/"
+    },
+    {
+      "slug": "html-picture-sources",
+      "title": "Proposer des sources d’image responsives",
+      "objective": "Laisser le navigateur choisir une image adaptée à l’affichage.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Proposer des"
+      ],
+      "url": "/fr/lesson/html-picture-sources/"
+    },
+    {
+      "slug": "html-audio-video",
+      "title": "Proposer des commandes multimédias accessibles",
+      "objective": "Intégrer de l’audio ou de la vidéo avec commandes et alternative textuelle.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "Proposer des"
+      ],
+      "url": "/fr/lesson/html-audio-video/"
+    },
+    {
+      "slug": "css-selectors",
+      "title": "Cibler les éléments avec les sélecteurs CSS",
+      "objective": "Sélectionner les éléments avec intention et garder les styles faciles à modifier.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "sélecteurs",
+        "styles"
+      ],
+      "url": "/fr/lesson/css-selectors/"
+    },
+    {
+      "slug": "box-model",
+      "title": "Comprendre le modèle de boîte CSS",
+      "objective": "Prévoir l’espace occupé par un élément.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "mise en page",
+        "espacement"
+      ],
+      "url": "/fr/lesson/box-model/"
+    },
+    {
+      "slug": "flexbox-alignment",
+      "title": "Aligner une rangée avec Flexbox",
+      "objective": "Utiliser Flexbox pour répartir les éléments sur un axe.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "mise en page",
+        "flexbox"
+      ],
+      "url": "/fr/lesson/flexbox-alignment/"
+    },
+    {
+      "slug": "responsive-layout",
+      "title": "Adapter une mise en page à son conteneur",
+      "objective": "Créer une grille qui s’adapte à l’espace disponible sans supposer un appareil précis.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "responsive",
+        "grille"
+      ],
+      "url": "/fr/lesson/responsive-layout/"
+    },
+    {
+      "slug": "css-cascade-order",
+      "title": "Comprendre la cascade CSS",
+      "objective": "Expliquer pourquoi une déclaration correspondante l’emporte.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Comprendre cascade"
+      ],
+      "url": "/fr/lesson/css-cascade-order/"
+    },
+    {
+      "slug": "css-specificity",
+      "title": "Comparer la spécificité des sélecteurs",
+      "objective": "Choisir un sélecteur adapté sans poids inutile.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Comparer spécificité"
+      ],
+      "url": "/fr/lesson/css-specificity/"
+    },
+    {
+      "slug": "css-inheritance",
+      "title": "Utiliser l’héritage pour les styles de texte",
+      "objective": "Définir les propriétés de texte communes sur un parent pertinent.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Utiliser héritage"
+      ],
+      "url": "/fr/lesson/css-inheritance/"
+    },
+    {
+      "slug": "css-custom-properties",
+      "title": "Partager des valeurs avec les propriétés personnalisées",
+      "objective": "Définir une valeur de design une fois et la réutiliser.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Partager des"
+      ],
+      "url": "/fr/lesson/css-custom-properties/"
+    },
+    {
+      "slug": "css-relative-units",
+      "title": "Choisir une unité adaptée au besoin",
+      "objective": "Utiliser des unités relatives quand le contenu ou la fenêtre commande la taille.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Choisir une"
+      ],
+      "url": "/fr/lesson/css-relative-units/"
+    },
+    {
+      "slug": "css-display-modes",
+      "title": "Comparer block, inline et inline-block",
+      "objective": "Prévoir la place d’un élément dans le flux normal.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Comparer block"
+      ],
+      "url": "/fr/lesson/css-display-modes/"
+    },
+    {
+      "slug": "css-grid-columns",
+      "title": "Créer une grille responsive de cartes",
+      "objective": "Laisser la grille choisir le nombre de colonnes adaptées.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Créer une"
+      ],
+      "url": "/fr/lesson/css-grid-columns/"
+    },
+    {
+      "slug": "css-grid-placement",
+      "title": "Étendre un élément sur des pistes de grille",
+      "objective": "Contrôler la position d’une carte vedette dans une grille.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Étendre élément"
+      ],
+      "url": "/fr/lesson/css-grid-placement/"
+    },
+    {
+      "slug": "css-positioning",
+      "title": "Positionner un badge par rapport à une carte",
+      "objective": "Choisir le contexte de positionnement et ancrer un élément.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Positionner badge"
+      ],
+      "url": "/fr/lesson/css-positioning/"
+    },
+    {
+      "slug": "css-sticky",
+      "title": "Garder un titre visible pendant le défilement",
+      "objective": "Utiliser sticky sans retirer l’élément du flux de page.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Garder titre"
+      ],
+      "url": "/fr/lesson/css-sticky/"
+    },
+    {
+      "slug": "css-overflow",
+      "title": "Gérer le contenu qui déborde d’un bloc",
+      "objective": "Choisir un comportement qui garde le contenu الطويل accessible.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Gérer contenu"
+      ],
+      "url": "/fr/lesson/css-overflow/"
+    },
+    {
+      "slug": "css-text-measure",
+      "title": "Garder les paragraphes faciles à lire",
+      "objective": "Limiter la longueur des lignes pour faciliter la lecture.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Garder les"
+      ],
+      "url": "/fr/lesson/css-text-measure/"
+    },
+    {
+      "slug": "css-fluid-type",
+      "title": "Faire évoluer un titre avec clamp",
+      "objective": "Définir une taille minimale, fluide et maximale.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Faire évoluer"
+      ],
+      "url": "/fr/lesson/css-fluid-type/"
+    },
+    {
+      "slug": "css-focus-visible",
+      "title": "Rendre le focus clavier facile à voir",
+      "objective": "Garder un indicateur de focus visible sur les contrôles.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Rendre focus"
+      ],
+      "url": "/fr/lesson/css-focus-visible/"
+    },
+    {
+      "slug": "css-state-pseudo-classes",
+      "title": "Styliser les états avec les pseudo-classes",
+      "objective": "Distinguer visuellement les états hover, focus et disabled.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "Styliser les"
+      ],
+      "url": "/fr/lesson/css-state-pseudo-classes/"
+    },
+    {
+      "slug": "css-transitions",
+      "title": "Animer un petit changement d’état",
+      "objective": "Utiliser une transition courte pour mieux suivre le changement.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Animer petit"
+      ],
+      "url": "/fr/lesson/css-transitions/"
+    },
+    {
+      "slug": "css-reduced-motion",
+      "title": "Respecter les préférences de mouvement réduit",
+      "objective": "Réduire les mouvements non essentiels selon la préférence du système.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Respecter les"
+      ],
+      "url": "/fr/lesson/css-reduced-motion/"
+    },
+    {
+      "slug": "css-media-queries",
+      "title": "Adapter la mise en page avec une media query",
+      "objective": "Modifier la mise en page quand la fenêtre atteint un seuil utile.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Adapter mise"
+      ],
+      "url": "/fr/lesson/css-media-queries/"
+    },
+    {
+      "slug": "css-container-queries",
+      "title": "Faire réagir un composant à son conteneur",
+      "objective": "Utiliser une container query quand le composant dépend de son espace.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Advanced",
+      "tags": [
+        "CSS",
+        "Faire réagir"
+      ],
+      "url": "/fr/lesson/css-container-queries/"
+    },
+    {
+      "slug": "css-logical-properties",
+      "title": "Utiliser les propriétés logiques selon le sens d’écriture",
+      "objective": "Faire suivre l’espacement au sens d’écriture sans règles RTL séparées.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Utiliser les"
+      ],
+      "url": "/fr/lesson/css-logical-properties/"
+    },
+    {
+      "slug": "css-color-scheme",
+      "title": "Prendre en charge le thème du navigateur",
+      "objective": "Indiquer au navigateur les thèmes pris en charge par la page.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "Prendre charge"
+      ],
+      "url": "/fr/lesson/css-color-scheme/"
+    },
+    {
+      "slug": "js-variables",
+      "title": "Nommer des valeurs avec const et let",
+      "objective": "Stocker des valeurs avec des noms qui décrivent leur rôle.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "variables",
+        "syntaxe"
+      ],
+      "url": "/fr/lesson/js-variables/"
+    },
+    {
+      "slug": "js-functions",
+      "title": "Créer une fonction réutilisable",
+      "objective": "Transformer un calcul répétitif en fonction claire.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "fonctions",
+        "réutilisation"
+      ],
+      "url": "/fr/lesson/js-functions/"
+    },
+    {
+      "slug": "js-array-map",
+      "title": "Transformer une liste avec map",
+      "objective": "Créer un nouveau tableau en transformant chaque valeur.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "tableaux",
+        "transformation"
+      ],
+      "url": "/fr/lesson/js-array-map/"
+    },
+    {
+      "slug": "js-dom-events",
+      "title": "Réagir au clic sur un bouton",
+      "objective": "Relier un contrôle accessible à une mise à jour du DOM.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "événements",
+        "DOM"
+      ],
+      "url": "/fr/lesson/js-dom-events/"
+    },
+    {
+      "slug": "js-strings",
+      "title": "Utiliser des méthodes de chaîne utiles",
+      "objective": "Normaliser une chaîne avant de la comparer ou de l’afficher.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Utiliser des"
+      ],
+      "url": "/fr/lesson/js-strings/"
+    },
+    {
+      "slug": "js-template-literals",
+      "title": "Créer des messages lisibles avec les gabarits",
+      "objective": "Insérer des valeurs dans une chaîne sans concaténation manuelle.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Créer des"
+      ],
+      "url": "/fr/lesson/js-template-literals/"
+    },
+    {
+      "slug": "js-conditionals",
+      "title": "Choisir un résultat avec une condition",
+      "objective": "Exécuter une branche différente lorsqu’une valeur satisfait une condition.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Choisir résultat"
+      ],
+      "url": "/fr/lesson/js-conditionals/"
+    },
+    {
+      "slug": "js-comparisons",
+      "title": "Comparer des valeurs sans surprise de type",
+      "objective": "Utiliser l’égalité stricte pour comparer la valeur et le type.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Comparer des"
+      ],
+      "url": "/fr/lesson/js-comparisons/"
+    },
+    {
+      "slug": "js-boolean-logic",
+      "title": "Combiner des conditions avec la logique booléenne",
+      "objective": "Exiger plusieurs conditions avant d’activer une action.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Combiner des"
+      ],
+      "url": "/fr/lesson/js-boolean-logic/"
+    },
+    {
+      "slug": "js-array-filter",
+      "title": "Garder les éléments correspondants avec filter",
+      "objective": "Créer une nouvelle liste avec les éléments qui passent un test.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Garder les"
+      ],
+      "url": "/fr/lesson/js-array-filter/"
+    },
+    {
+      "slug": "js-array-find",
+      "title": "Trouver le premier élément correspondant",
+      "objective": "Récupérer un élément avec un test explicite.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Trouver premier"
+      ],
+      "url": "/fr/lesson/js-array-find/"
+    },
+    {
+      "slug": "js-array-reduce",
+      "title": "Résumer une liste avec reduce",
+      "objective": "Combiner une collection en un total avec une valeur initiale explicite.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "Résumer une"
+      ],
+      "url": "/fr/lesson/js-array-reduce/"
+    },
+    {
+      "slug": "js-objects",
+      "title": "Regrouper des valeurs liées dans un objet",
+      "objective": "Représenter un élément avec des propriétés nommées.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Regrouper des"
+      ],
+      "url": "/fr/lesson/js-objects/"
+    },
+    {
+      "slug": "js-destructuring",
+      "title": "Extraire des propriétés avec la décomposition",
+      "objective": "Lire plusieurs propriétés nommées dans des variables locales.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Extraire des"
+      ],
+      "url": "/fr/lesson/js-destructuring/"
+    },
+    {
+      "slug": "js-default-parameters",
+      "title": "Définir un paramètre par défaut utile",
+      "objective": "Permettre à une fonction de gérer un argument omis de façon prévisible.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Définir paramètre"
+      ],
+      "url": "/fr/lesson/js-default-parameters/"
+    },
+    {
+      "slug": "js-loops",
+      "title": "Répéter une tâche avec une boucle comptée",
+      "objective": "Exécuter un bloc un nombre de fois connu.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Répéter une"
+      ],
+      "url": "/fr/lesson/js-loops/"
+    },
+    {
+      "slug": "js-for-of",
+      "title": "Parcourir chaque élément avec for...of",
+      "objective": "Parcourir les valeurs sans gérer soi-même un index.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Parcourir chaque"
+      ],
+      "url": "/fr/lesson/js-for-of/"
+    },
+    {
+      "slug": "js-scope-closures",
+      "title": "Garder un état privé dans une fermeture",
+      "objective": "Renvoyer une fonction qui mémorise une valeur de sa portée externe.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "Garder état"
+      ],
+      "url": "/fr/lesson/js-scope-closures/"
+    },
+    {
+      "slug": "js-error-handling",
+      "title": "Gérer un échec avec try et catch",
+      "objective": "Afficher une solution de repli lorsqu’une opération peut échouer.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Gérer échec"
+      ],
+      "url": "/fr/lesson/js-error-handling/"
+    },
+    {
+      "slug": "js-json",
+      "title": "Convertir les données avec les méthodes JSON",
+      "objective": "Sérialiser un objet de données simple puis le relire.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Convertir les"
+      ],
+      "url": "/fr/lesson/js-json/"
+    },
+    {
+      "slug": "js-local-storage",
+      "title": "Enregistrer une préférence dans le navigateur",
+      "objective": "Enregistrer une chaîne non sensible puis la restaurer à la visite suivante.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Enregistrer une"
+      ],
+      "url": "/fr/lesson/js-local-storage/"
+    },
+    {
+      "slug": "js-dom-query",
+      "title": "Sélectionner des éléments du document",
+      "objective": "Trouver un élément ou un ensemble par sélecteur.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "Sélectionner des"
+      ],
+      "url": "/fr/lesson/js-dom-query/"
+    },
+    {
+      "slug": "js-dom-create",
+      "title": "Créer du contenu DOM avec textContent",
+      "objective": "Créer un élément sans interpréter le texte saisi comme HTML.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Créer contenu"
+      ],
+      "url": "/fr/lesson/js-dom-create/"
+    },
+    {
+      "slug": "js-event-delegation",
+      "title": "Gérer des contrôles répétés par délégation d’événements",
+      "objective": "Écouter un parent stable et identifier le contrôle activé.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "Gérer des"
+      ],
+      "url": "/fr/lesson/js-event-delegation/"
+    },
+    {
+      "slug": "js-form-submit",
+      "title": "Lire les valeurs d’un formulaire à l’envoi",
+      "objective": "Utiliser l’événement submit et FormData pour traiter un formulaire.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Lire les"
+      ],
+      "url": "/fr/lesson/js-form-submit/"
+    },
+    {
+      "slug": "js-fetch-basics",
+      "title": "Vérifier la réponse fetch avant de l’utiliser",
+      "objective": "Demander du JSON et distinguer les erreurs HTTP des erreurs réseau.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Vérifier réponse"
+      ],
+      "url": "/fr/lesson/js-fetch-basics/"
+    },
+    {
+      "slug": "js-async-await",
+      "title": "Lire le code asynchrone avec async et await",
+      "objective": "Attendre le résultat d’une promesse dans une fonction asynchrone.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Lire code"
+      ],
+      "url": "/fr/lesson/js-async-await/"
+    },
+    {
+      "slug": "js-promises-all",
+      "title": "Attendre ensemble des promesses indépendantes",
+      "objective": "Lancer des requêtes indépendantes en parallèle avec Promise.all.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "Attendre ensemble"
+      ],
+      "url": "/fr/lesson/js-promises-all/"
+    },
+    {
+      "slug": "js-modules",
+      "title": "Séparer le code en modules JavaScript",
+      "objective": "Exporter un utilitaire ciblé et l’importer là où il sert.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "Séparer code"
+      ],
+      "url": "/fr/lesson/js-modules/"
+    },
+    {
+      "slug": "js-debounce",
+      "title": "Temporiser une série rapide d’événements",
+      "objective": "Lancer une recherche coûteuse après une pause plutôt qu’à chaque touche.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "Temporiser une"
+      ],
+      "url": "/fr/lesson/js-debounce/"
+    },
+    {
+      "slug": "svg-viewbox",
+      "title": "Créer un espace SVG adaptable",
+      "objective": "Dessiner une forme vectorielle qui reste nette à toute taille.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "graphisme vectoriel"
+      ],
+      "url": "/fr/lesson/svg-viewbox/"
+    },
+    {
+      "slug": "svg-path-basics",
+      "title": "Lire un tracé SVG compact",
+      "objective": "Comprendre les commandes de déplacement et de ligne d’un tracé.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "tracés"
+      ],
+      "url": "/fr/lesson/svg-path-basics/"
+    },
+    {
+      "slug": "svg-circle-rectangle",
+      "title": "Dessiner des cercles et rectangles simples",
+      "objective": "Combiner des formes SVG courantes dans un même espace.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "Dessiner des"
+      ],
+      "url": "/fr/lesson/svg-circle-rectangle/"
+    },
+    {
+      "slug": "svg-lines-polylines",
+      "title": "Relier des points avec line et polyline",
+      "objective": "Tracer des segments séparés ou connectés avec des coordonnées SVG.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "Relier des"
+      ],
+      "url": "/fr/lesson/svg-lines-polylines/"
+    },
+    {
+      "slug": "svg-fill-stroke",
+      "title": "Séparer le remplissage du contour SVG",
+      "objective": "Contrôler indépendamment l’intérieur et le contour d’une forme.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "Séparer remplissage"
+      ],
+      "url": "/fr/lesson/svg-fill-stroke/"
+    },
+    {
+      "slug": "svg-groups",
+      "title": "Organiser des formes SVG dans un groupe",
+      "objective": "Appliquer des attributs communs à des formes associées.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "Organiser des"
+      ],
+      "url": "/fr/lesson/svg-groups/"
+    },
+    {
+      "slug": "svg-aspect-ratio",
+      "title": "Conserver les proportions d’un dessin SVG",
+      "objective": "Choisir comment un viewBox s’adapte à une image de ratio différent.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "Conserver les"
+      ],
+      "url": "/fr/lesson/svg-aspect-ratio/"
+    },
+    {
+      "slug": "svg-accessible-name",
+      "title": "Nommer un SVG significatif pour l’accessibilité",
+      "objective": "Fournir un nom concis à une illustration informative intégrée.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "Nommer SVG"
+      ],
+      "url": "/fr/lesson/svg-accessible-name/"
+    },
+    {
+      "slug": "svg-gradients",
+      "title": "Définir et réutiliser un dégradé SVG",
+      "objective": "Créer un dégradé dans defs et le référencer depuis une forme.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Advanced",
+      "tags": [
+        "SVG",
+        "Définir réutiliser"
+      ],
+      "url": "/fr/lesson/svg-gradients/"
+    },
+    {
+      "slug": "svg-symbol-use",
+      "title": "Réutiliser un dessin avec symbol et use",
+      "objective": "Définir un dessin une fois et l’afficher à plusieurs endroits.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Advanced",
+      "tags": [
+        "SVG",
+        "Réutiliser dessin"
+      ],
+      "url": "/fr/lesson/svg-symbol-use/"
+    },
+    {
+      "slug": "web-http-request",
+      "title": "Suivre une requête du navigateur",
+      "objective": "Expliquer le trajet entre une URL et une page affichée.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Fondamentaux du Web",
+      "level": "Beginner",
+      "tags": [
+        "HTTP",
+        "navigateur"
+      ],
+      "url": "/fr/lesson/web-http-request/"
+    },
+    {
+      "slug": "web-accessibility-start",
+      "title": "Commencer par des choix accessibles",
+      "objective": "Rendre une petite interface utilisable au clavier et avec des aides techniques.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Fondamentaux du Web",
+      "level": "Beginner",
+      "tags": [
+        "accessibilité",
+        "clavier"
+      ],
+      "url": "/fr/lesson/web-accessibility-start/"
+    },
+    {
+      "slug": "web-url-parts",
+      "title": "Lire les parties d’une adresse web",
+      "objective": "Identifier le schéma, l’hôte, le chemin, la requête et le fragment.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Fondamentaux du Web",
+      "level": "Beginner",
+      "tags": [
+        "Fondamentaux du Web",
+        "Lire les"
+      ],
+      "url": "/fr/lesson/web-url-parts/"
+    },
+    {
+      "slug": "web-http-methods",
+      "title": "Associer les méthodes HTTP à leur intention",
+      "objective": "Décrire l’usage de GET, POST et DELETE.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Fondamentaux du Web",
+      "level": "Beginner",
+      "tags": [
+        "Fondamentaux du Web",
+        "Associer les"
+      ],
+      "url": "/fr/lesson/web-http-methods/"
+    },
+    {
+      "slug": "web-status-codes",
+      "title": "Interpréter des codes HTTP courants",
+      "objective": "Utiliser le statut pour savoir si une requête a réussi.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Fondamentaux du Web",
+      "level": "Beginner",
+      "tags": [
+        "Fondamentaux du Web",
+        "Interpréter des"
+      ],
+      "url": "/fr/lesson/web-status-codes/"
+    },
+    {
+      "slug": "web-request-headers",
+      "title": "Utiliser les en-têtes pour décrire une réponse",
+      "objective": "Reconnaître comment les en-têtes décrivent le contenu et son cache.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Fondamentaux du Web",
+      "level": "Intermediate",
+      "tags": [
+        "Fondamentaux du Web",
+        "Utiliser les"
+      ],
+      "url": "/fr/lesson/web-request-headers/"
+    },
+    {
+      "slug": "web-same-origin",
+      "title": "Comprendre la limite de même origine",
+      "objective": "Expliquer pourquoi une page ne peut pas lire librement toute réponse externe.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Fondamentaux du Web",
+      "level": "Intermediate",
+      "tags": [
+        "Fondamentaux du Web",
+        "Comprendre limite"
+      ],
+      "url": "/fr/lesson/web-same-origin/"
+    },
+    {
+      "slug": "web-cache-control",
+      "title": "Reconnaître quand une réponse peut être mise en cache",
+      "objective": "Expliquer comment les directives influencent la réutilisation.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Fondamentaux du Web",
+      "level": "Intermediate",
+      "tags": [
+        "Fondamentaux du Web",
+        "Reconnaître quand"
+      ],
+      "url": "/fr/lesson/web-cache-control/"
+    },
+    {
+      "slug": "web-rendering-steps",
+      "title": "Suivre la construction d’une page par le navigateur",
+      "objective": "Relier le HTML et le CSS téléchargés à l’interface affichée.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Fondamentaux du Web",
+      "level": "Beginner",
+      "tags": [
+        "Fondamentaux du Web",
+        "Suivre construction"
+      ],
+      "url": "/fr/lesson/web-rendering-steps/"
+    },
+    {
+      "slug": "web-progressive-enhancement",
+      "title": "Commencer par une base HTML utile",
+      "objective": "Garder le contenu essentiel disponible avant le chargement des améliorations.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "Fondamentaux du Web",
+      "level": "Advanced",
+      "tags": [
+        "Fondamentaux du Web",
+        "Commencer par"
+      ],
+      "url": "/fr/lesson/web-progressive-enhancement/"
+    }
+  ],
+  "ar": [
+    {
+      "slug": "html-document",
+      "title": "إنشاء مستند HTML دلالي",
+      "objective": "امنح كل صفحة بنية واضحة يفهمها المتصفح وتقنيات المساعدة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "بنية المستند",
+        "بيانات وصفية"
+      ],
+      "url": "/ar/lesson/html-document/"
+    },
+    {
+      "slug": "semantic-landmarks",
+      "title": "اختيار معالم دلالية",
+      "objective": "صف وظيفة مناطق الصفحة باستخدام عناصر HTML الأصلية.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "الدلالات",
+        "الإتاحة"
+      ],
+      "url": "/ar/lesson/semantic-landmarks/"
+    },
+    {
+      "slug": "accessible-links",
+      "title": "كتابة روابط واضحة بذاتها",
+      "objective": "اجعل غرض الرابط مفهوماً من نصه وسياقه.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "الإتاحة",
+        "الروابط"
+      ],
+      "url": "/ar/lesson/accessible-links/"
+    },
+    {
+      "slug": "forms-labels",
+      "title": "ربط تسميات النماذج بالحقول",
+      "objective": "أنشئ نموذجاً صغيراً يسهل فهمه واستخدامه.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "النماذج",
+        "الإتاحة"
+      ],
+      "url": "/ar/lesson/forms-labels/"
+    },
+    {
+      "slug": "html-heading-hierarchy",
+      "title": "رتّب العناوين ترتيباً مفيداً",
+      "objective": "استخدم العناوين لوصف مخطط الصفحة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "العناوين ترتيبا"
+      ],
+      "url": "/ar/lesson/html-heading-hierarchy/"
+    },
+    {
+      "slug": "html-lists",
+      "title": "اختر نوع القائمة المناسب",
+      "objective": "ميّز الخطوات المرتبة والمجموعات باستخدام العناصر المناسبة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "اختر نوع"
+      ],
+      "url": "/ar/lesson/html-lists/"
+    },
+    {
+      "slug": "html-images-alt",
+      "title": "اكتب نصاً بديلاً مفيداً",
+      "objective": "صف المعلومة التي تضيفها الصورة إلى الصفحة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "اكتب نصا"
+      ],
+      "url": "/ar/lesson/html-images-alt/"
+    },
+    {
+      "slug": "html-figure-caption",
+      "title": "اربط الشكل بتعليقه",
+      "objective": "أبقِ الرسم وشرحه معاً في المستند.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "اربط الشكل"
+      ],
+      "url": "/ar/lesson/html-figure-caption/"
+    },
+    {
+      "slug": "html-time-element",
+      "title": "امنح التواريخ معنى قابلاً للقراءة آلياً",
+      "objective": "اربط التاريخ المقروء بقيمة datetime قابلة للمعالجة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "امنح التواريخ"
+      ],
+      "url": "/ar/lesson/html-time-element/"
+    },
+    {
+      "slug": "html-details-summary",
+      "title": "أضف عنصراً أصلياً لإظهار التفاصيل",
+      "objective": "اسمح للقارئ بإظهار معلومات إضافية باستخدام details وsummary.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "أضف عنصرا"
+      ],
+      "url": "/ar/lesson/html-details-summary/"
+    },
+    {
+      "slug": "html-data-tables",
+      "title": "مثّل البيانات الجدولية باستخدام جدول",
+      "objective": "استخدم الجدول عندما تعبّر الصفوف والأعمدة عن علاقات فعلية.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "البيانات الجدولية"
+      ],
+      "url": "/ar/lesson/html-data-tables/"
+    },
+    {
+      "slug": "html-table-headers",
+      "title": "اربط رؤوس الجدول بخلايا البيانات",
+      "objective": "اجعل الجدول الأكبر مفهوماً عند قراءة كل خلية.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "اربط رؤوس"
+      ],
+      "url": "/ar/lesson/html-table-headers/"
+    },
+    {
+      "slug": "html-fieldset-legend",
+      "title": "اجمع خيارات النموذج المرتبطة",
+      "objective": "امنح مجموعة أزرار الاختيار المرتبطة تسمية موحدة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "اجمع خيارات"
+      ],
+      "url": "/ar/lesson/html-fieldset-legend/"
+    },
+    {
+      "slug": "html-select-options",
+      "title": "أنشئ قائمة select مع تسمية",
+      "objective": "اعرض مجموعة صغيرة من الخيارات المتبادلة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "أنشئ قائمة"
+      ],
+      "url": "/ar/lesson/html-select-options/"
+    },
+    {
+      "slug": "html-textarea",
+      "title": "اجمع نصاً طويلاً باستخدام textarea",
+      "objective": "أنشئ حقلاً متعدد الأسطر ومسمى لإجابة طويلة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "اجمع نصا"
+      ],
+      "url": "/ar/lesson/html-textarea/"
+    },
+    {
+      "slug": "html-button-types",
+      "title": "اختر نوع الزر المناسب",
+      "objective": "امنع الزر غير المخصص للإرسال من إرسال النموذج خطأً.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "اختر نوع"
+      ],
+      "url": "/ar/lesson/html-button-types/"
+    },
+    {
+      "slug": "html-input-types",
+      "title": "طابق نوع الحقل مع القيمة",
+      "objective": "استخدم أنواع الحقول الأصلية لتحسين الإدخال والتحقق.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "طابق نوع"
+      ],
+      "url": "/ar/lesson/html-input-types/"
+    },
+    {
+      "slug": "html-form-validation",
+      "title": "استخدم قيود النماذج المدمجة",
+      "objective": "زوّد المتصفح بقيود مفيدة قبل كتابة تحقق مخصص.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "استخدم قيود"
+      ],
+      "url": "/ar/lesson/html-form-validation/"
+    },
+    {
+      "slug": "html-meta-description",
+      "title": "لخّص الصفحة في بياناتها الوصفية",
+      "objective": "أضف وصفاً موجزاً يمثّل محتوى الصفحة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "الصفحة بياناتها"
+      ],
+      "url": "/ar/lesson/html-meta-description/"
+    },
+    {
+      "slug": "html-language-attributes",
+      "title": "حدّد لغة محتوى الصفحة",
+      "objective": "ساعد المتصفح والتقنيات المساعدة على نطق النص بطريقة صحيحة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Beginner",
+      "tags": [
+        "HTML",
+        "لغة محتوى"
+      ],
+      "url": "/ar/lesson/html-language-attributes/"
+    },
+    {
+      "slug": "html-data-attributes",
+      "title": "خزّن قيمة مخصصة صغيرة",
+      "objective": "أرفق قيمة مخصصة غير مرئية لتقرأها الشيفرة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "قيمة مخصصة"
+      ],
+      "url": "/ar/lesson/html-data-attributes/"
+    },
+    {
+      "slug": "html-native-dialog",
+      "title": "افتح مربع حوار أصلياً بطريقة متاحة",
+      "objective": "استخدم dialog لتفاعل مؤقت ومحدد.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "افتح مربع"
+      ],
+      "url": "/ar/lesson/html-native-dialog/"
+    },
+    {
+      "slug": "html-template-element",
+      "title": "احتفظ بعلامات قابلة لإعادة الاستخدام في template",
+      "objective": "خزّن HTML غير نشط لتنسخه JavaScript عند الحاجة.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "احتفظ بعلامات"
+      ],
+      "url": "/ar/lesson/html-template-element/"
+    },
+    {
+      "slug": "html-picture-sources",
+      "title": "وفّر مصادر صور متجاوبة",
+      "objective": "دع المتصفح يختار مصدر الصورة المناسب لظروف العرض.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "مصادر صور"
+      ],
+      "url": "/ar/lesson/html-picture-sources/"
+    },
+    {
+      "slug": "html-audio-video",
+      "title": "وفّر أدوات تحكم بالوسائط ومتاحة",
+      "objective": "ضمّن الصوت أو الفيديو مع أدوات تحكم وبديل نصي.",
+      "category": "HTML",
+      "categoryLabel": "HTML",
+      "level": "Intermediate",
+      "tags": [
+        "HTML",
+        "أدوات تحكم"
+      ],
+      "url": "/ar/lesson/html-audio-video/"
+    },
+    {
+      "slug": "css-selectors",
+      "title": "استهداف العناصر بمحددات CSS",
+      "objective": "استهدف عناصر الصفحة بوضوح واجعل الأنماط سهلة التعديل.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "المحددات",
+        "التنسيق"
+      ],
+      "url": "/ar/lesson/css-selectors/"
+    },
+    {
+      "slug": "box-model",
+      "title": "فهم نموذج الصندوق في CSS",
+      "objective": "توقّع المساحة التي يشغلها العنصر في الصفحة.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "التخطيط",
+        "المسافات"
+      ],
+      "url": "/ar/lesson/box-model/"
+    },
+    {
+      "slug": "flexbox-alignment",
+      "title": "محاذاة صف باستخدام Flexbox",
+      "objective": "استخدم Flexbox لتوزيع العناصر على محور واحد.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "التخطيط",
+        "flexbox"
+      ],
+      "url": "/ar/lesson/flexbox-alignment/"
+    },
+    {
+      "slug": "responsive-layout",
+      "title": "تكييف التخطيط مع الحاوية",
+      "objective": "أنشئ شبكة بطاقات تتكيف مع المساحة دون افتراض جهاز معين.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "متجاوب",
+        "الشبكات"
+      ],
+      "url": "/ar/lesson/responsive-layout/"
+    },
+    {
+      "slug": "css-cascade-order",
+      "title": "افهم تتالي CSS",
+      "objective": "اشرح سبب تغلّب تصريح مطابق على آخر.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "افهم تتالي"
+      ],
+      "url": "/ar/lesson/css-cascade-order/"
+    },
+    {
+      "slug": "css-specificity",
+      "title": "قارن تخصيص المحددات",
+      "objective": "اختر محدداً ينسق العنصر المقصود دون وزن زائد.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "قارن تخصيص"
+      ],
+      "url": "/ar/lesson/css-specificity/"
+    },
+    {
+      "slug": "css-inheritance",
+      "title": "استخدم الوراثة لأنماط النص المشتركة",
+      "objective": "اضبط خصائص النص المشتركة مرة واحدة على عنصر أب مناسب.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "استخدم الوراثة"
+      ],
+      "url": "/ar/lesson/css-inheritance/"
+    },
+    {
+      "slug": "css-custom-properties",
+      "title": "شارك القيم باستخدام الخصائص المخصصة",
+      "objective": "عرّف قيمة تصميم مرة واحدة وأعد استخدامها في القواعد.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "شارك القيم"
+      ],
+      "url": "/ar/lesson/css-custom-properties/"
+    },
+    {
+      "slug": "css-relative-units",
+      "title": "اختر وحدة تناسب الغرض",
+      "objective": "استخدم الوحدات النسبية عندما يتحكم المحتوى أو إطار العرض بالحجم.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "اختر وحدة"
+      ],
+      "url": "/ar/lesson/css-relative-units/"
+    },
+    {
+      "slug": "css-display-modes",
+      "title": "قارن block وinline وinline-block",
+      "objective": "توقع كيفية مشاركة العنصر في التدفق العادي.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "قارن block"
+      ],
+      "url": "/ar/lesson/css-display-modes/"
+    },
+    {
+      "slug": "css-grid-columns",
+      "title": "أنشئ شبكة بطاقات متجاوبة",
+      "objective": "دع الشبكة تختار عدد الأعمدة التي تناسب الحاوية.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "أنشئ شبكة"
+      ],
+      "url": "/ar/lesson/css-grid-columns/"
+    },
+    {
+      "slug": "css-grid-placement",
+      "title": "مدّد عنصراً عبر مسارات الشبكة",
+      "objective": "تحكم في موضع بطاقة مميزة ضمن تخطيط ثنائي الأبعاد.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "عنصرا عبر"
+      ],
+      "url": "/ar/lesson/css-grid-placement/"
+    },
+    {
+      "slug": "css-positioning",
+      "title": "ضع شارة نسبةً إلى بطاقة",
+      "objective": "اختر سياق التموضع وثبّت عنصراً صغيراً فوق غيره.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "شارة نسبة"
+      ],
+      "url": "/ar/lesson/css-positioning/"
+    },
+    {
+      "slug": "css-sticky",
+      "title": "أبقِ عنوان القسم ظاهراً أثناء التمرير",
+      "objective": "استخدم sticky دون إخراج العنصر من تدفق الصفحة.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "أبق عنوان"
+      ],
+      "url": "/ar/lesson/css-sticky/"
+    },
+    {
+      "slug": "css-overflow",
+      "title": "عالج المحتوى الذي يتجاوز حدود الصندوق",
+      "objective": "اختر سلوكاً يبقي المحتوى الطويل متاحاً.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "عالج المحتوى"
+      ],
+      "url": "/ar/lesson/css-overflow/"
+    },
+    {
+      "slug": "css-text-measure",
+      "title": "اجعل الفقرات مريحة للقراءة",
+      "objective": "قلل طول السطر لمساعدة القارئ على تتبع النص.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "اجعل الفقرات"
+      ],
+      "url": "/ar/lesson/css-text-measure/"
+    },
+    {
+      "slug": "css-fluid-type",
+      "title": "غيّر حجم العنوان بسلاسة باستخدام clamp",
+      "objective": "حدد حجماً أدنى ومتدرجاً وأقصى للخط.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "حجم العنوان"
+      ],
+      "url": "/ar/lesson/css-fluid-type/"
+    },
+    {
+      "slug": "css-focus-visible",
+      "title": "اجعل تركيز لوحة المفاتيح واضحاً",
+      "objective": "أبقِ مؤشراً مرئياً للتركيز على العناصر التفاعلية.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "اجعل تركيز"
+      ],
+      "url": "/ar/lesson/css-focus-visible/"
+    },
+    {
+      "slug": "css-state-pseudo-classes",
+      "title": "نسّق حالات التفاعل بأشباه الفئات",
+      "objective": "ميّز بصرياً حالات hover وfocus وdisabled.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Beginner",
+      "tags": [
+        "CSS",
+        "حالات التفاعل"
+      ],
+      "url": "/ar/lesson/css-state-pseudo-classes/"
+    },
+    {
+      "slug": "css-transitions",
+      "title": "حرّك تغييراً صغيراً في الحالة",
+      "objective": "استخدم انتقالاً قصيراً لتسهيل متابعة تغير الحالة.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "تغييرا صغيرا"
+      ],
+      "url": "/ar/lesson/css-transitions/"
+    },
+    {
+      "slug": "css-reduced-motion",
+      "title": "راعِ تفضيل تقليل الحركة",
+      "objective": "قلل الحركة غير الضرورية عندما يطلب النظام ذلك.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "راع تفضيل"
+      ],
+      "url": "/ar/lesson/css-reduced-motion/"
+    },
+    {
+      "slug": "css-media-queries",
+      "title": "كيّف التخطيط باستخدام media query",
+      "objective": "غيّر التخطيط عندما يتجاوز إطار العرض حداً مناسباً.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "التخطيط باستخدام"
+      ],
+      "url": "/ar/lesson/css-media-queries/"
+    },
+    {
+      "slug": "css-container-queries",
+      "title": "دع العنصر يستجيب لحاويته",
+      "objective": "استخدم container query عندما يعتمد العنصر على مساحته الخاصة.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Advanced",
+      "tags": [
+        "CSS",
+        "العنصر يستجيب"
+      ],
+      "url": "/ar/lesson/css-container-queries/"
+    },
+    {
+      "slug": "css-logical-properties",
+      "title": "استخدم الخصائص المنطقية لاتجاه الكتابة",
+      "objective": "اجعل المسافات تتبع اتجاه الكتابة دون قواعد RTL منفصلة.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "استخدم الخصائص"
+      ],
+      "url": "/ar/lesson/css-logical-properties/"
+    },
+    {
+      "slug": "css-color-scheme",
+      "title": "ادعم نظام ألوان المتصفح",
+      "objective": "أخبر المتصفح بأنظمة الألوان التي تدعمها الصفحة.",
+      "category": "CSS",
+      "categoryLabel": "CSS",
+      "level": "Intermediate",
+      "tags": [
+        "CSS",
+        "ادعم نظام"
+      ],
+      "url": "/ar/lesson/css-color-scheme/"
+    },
+    {
+      "slug": "js-variables",
+      "title": "تسمية القيم باستخدام const وlet",
+      "objective": "خزّن القيم بأسماء توضّح دورها.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "المتغيرات",
+        "الصياغة"
+      ],
+      "url": "/ar/lesson/js-variables/"
+    },
+    {
+      "slug": "js-functions",
+      "title": "إنشاء دالة قابلة لإعادة الاستخدام",
+      "objective": "حوّل عملية متكررة إلى دالة واضحة.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "الدوال",
+        "إعادة الاستخدام"
+      ],
+      "url": "/ar/lesson/js-functions/"
+    },
+    {
+      "slug": "js-array-map",
+      "title": "تحويل قائمة باستخدام map",
+      "objective": "أنشئ مصفوفة جديدة عبر تحويل كل قيمة في مصفوفة موجودة.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "المصفوفات",
+        "تحويل البيانات"
+      ],
+      "url": "/ar/lesson/js-array-map/"
+    },
+    {
+      "slug": "js-dom-events",
+      "title": "الاستجابة للنقر على زر",
+      "objective": "اربط عنصراً متاحاً بتحديث صغير في DOM.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "الأحداث",
+        "DOM"
+      ],
+      "url": "/ar/lesson/js-dom-events/"
+    },
+    {
+      "slug": "js-strings",
+      "title": "استخدم دوال نصية مفيدة",
+      "objective": "وحّد تنسيق النص قبل مقارنته أو عرضه.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "استخدم دوال"
+      ],
+      "url": "/ar/lesson/js-strings/"
+    },
+    {
+      "slug": "js-template-literals",
+      "title": "أنشئ رسائل مقروءة بالقوالب النصية",
+      "objective": "أدرج القيم في النص دون دمج يدوي.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "أنشئ رسائل"
+      ],
+      "url": "/ar/lesson/js-template-literals/"
+    },
+    {
+      "slug": "js-conditionals",
+      "title": "اختر النتيجة باستخدام شرط",
+      "objective": "نفّذ فرعاً مختلفاً عندما تحقق القيمة شرطاً واضحاً.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "اختر النتيجة"
+      ],
+      "url": "/ar/lesson/js-conditionals/"
+    },
+    {
+      "slug": "js-comparisons",
+      "title": "قارن القيم دون مفاجآت النوع",
+      "objective": "استخدم المساواة الصارمة لمقارنة القيمة والنوع.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "قارن القيم"
+      ],
+      "url": "/ar/lesson/js-comparisons/"
+    },
+    {
+      "slug": "js-boolean-logic",
+      "title": "اجمع الشروط بالمنطق البولياني",
+      "objective": "اشترط تحقق عدة شروط قبل تفعيل إجراء.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "اجمع الشروط"
+      ],
+      "url": "/ar/lesson/js-boolean-logic/"
+    },
+    {
+      "slug": "js-array-filter",
+      "title": "احتفظ بالعناصر المطابقة باستخدام filter",
+      "objective": "أنشئ قائمة جديدة بالعناصر التي تحقق شرطاً.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "احتفظ بالعناصر"
+      ],
+      "url": "/ar/lesson/js-array-filter/"
+    },
+    {
+      "slug": "js-array-find",
+      "title": "اعثر على أول عنصر مطابق",
+      "objective": "استرجع عنصراً من المصفوفة باستخدام شرط واضح.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "اعثر على"
+      ],
+      "url": "/ar/lesson/js-array-find/"
+    },
+    {
+      "slug": "js-array-reduce",
+      "title": "لخّص قائمة باستخدام reduce",
+      "objective": "اجمع عناصر مجموعة في قيمة واحدة مع تحديد قيمة ابتدائية.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "قائمة باستخدام"
+      ],
+      "url": "/ar/lesson/js-array-reduce/"
+    },
+    {
+      "slug": "js-objects",
+      "title": "اجمع القيم المرتبطة في كائن",
+      "objective": "مثّل العنصر بخصائص مسماة بدلاً من قيم مرتبة.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "اجمع القيم"
+      ],
+      "url": "/ar/lesson/js-objects/"
+    },
+    {
+      "slug": "js-destructuring",
+      "title": "استخرج خصائص الكائن بالتفكيك",
+      "objective": "اقرأ عدة خصائص مسماة في متغيرات محلية.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "استخرج خصائص"
+      ],
+      "url": "/ar/lesson/js-destructuring/"
+    },
+    {
+      "slug": "js-default-parameters",
+      "title": "حدد قيمة افتراضية مفيدة للمعامل",
+      "objective": "اجعل الدالة تتعامل مع وسيط محذوف بشكل متوقع.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "حدد قيمة"
+      ],
+      "url": "/ar/lesson/js-default-parameters/"
+    },
+    {
+      "slug": "js-loops",
+      "title": "كرر مهمة باستخدام حلقة معدودة",
+      "objective": "نفّذ كتلة برمجية عدداً معروفاً من المرات.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "كرر مهمة"
+      ],
+      "url": "/ar/lesson/js-loops/"
+    },
+    {
+      "slug": "js-for-of",
+      "title": "اقرأ كل عنصر باستخدام for...of",
+      "objective": "مرّر على قيم المصفوفة دون إدارة فهرس يدوياً.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "اقرأ عنصر"
+      ],
+      "url": "/ar/lesson/js-for-of/"
+    },
+    {
+      "slug": "js-scope-closures",
+      "title": "احتفظ بحالة خاصة داخل الإغلاق",
+      "objective": "أعد دالة تتذكر قيمة من النطاق الخارجي.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "احتفظ بحالة"
+      ],
+      "url": "/ar/lesson/js-scope-closures/"
+    },
+    {
+      "slug": "js-error-handling",
+      "title": "عالج الفشل باستخدام try وcatch",
+      "objective": "اعرض بديلاً مفيداً عندما قد ترمي العملية خطأ.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "عالج الفشل"
+      ],
+      "url": "/ar/lesson/js-error-handling/"
+    },
+    {
+      "slug": "js-json",
+      "title": "حوّل البيانات باستخدام دوال JSON",
+      "objective": "حوّل كائن بيانات عادياً إلى نص ثم حلله بأمان.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "البيانات باستخدام"
+      ],
+      "url": "/ar/lesson/js-json/"
+    },
+    {
+      "slug": "js-local-storage",
+      "title": "احفظ تفضيلاً صغيراً في المتصفح",
+      "objective": "احفظ نصاً غير حساس واستعده في الزيارة التالية.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "احفظ تفضيلا"
+      ],
+      "url": "/ar/lesson/js-local-storage/"
+    },
+    {
+      "slug": "js-dom-query",
+      "title": "حدّد عناصر من المستند",
+      "objective": "اعثر على عنصر أو مجموعة عناصر باستخدام محدد.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Beginner",
+      "tags": [
+        "JavaScript",
+        "عناصر المستند"
+      ],
+      "url": "/ar/lesson/js-dom-query/"
+    },
+    {
+      "slug": "js-dom-create",
+      "title": "أنشئ محتوى DOM باستخدام textContent",
+      "objective": "أنشئ عنصراً دون تفسير نص المستخدم كـ HTML.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "أنشئ محتوى"
+      ],
+      "url": "/ar/lesson/js-dom-create/"
+    },
+    {
+      "slug": "js-event-delegation",
+      "title": "عالج العناصر المتكررة بتفويض الأحداث",
+      "objective": "استمع إلى عنصر أب ثابت وحدد العنصر الفرعي الذي تم تفعيله.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "عالج العناصر"
+      ],
+      "url": "/ar/lesson/js-event-delegation/"
+    },
+    {
+      "slug": "js-form-submit",
+      "title": "اقرأ قيم النموذج عند الإرسال",
+      "objective": "استخدم حدث submit وFormData لمعالجة نموذج صغير.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "اقرأ قيم"
+      ],
+      "url": "/ar/lesson/js-form-submit/"
+    },
+    {
+      "slug": "js-fetch-basics",
+      "title": "تحقق من استجابة fetch قبل استخدامها",
+      "objective": "اطلب JSON وميّز أخطاء HTTP عن أخطاء الشبكة.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "تحقق استجابة"
+      ],
+      "url": "/ar/lesson/js-fetch-basics/"
+    },
+    {
+      "slug": "js-async-await",
+      "title": "اقرأ الشيفرة غير المتزامنة باستخدام async وawait",
+      "objective": "انتظر نتيجة الوعد داخل دالة غير متزامنة.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "اقرأ الشيفرة"
+      ],
+      "url": "/ar/lesson/js-async-await/"
+    },
+    {
+      "slug": "js-promises-all",
+      "title": "انتظر عدة وعود مستقلة معاً",
+      "objective": "نفّذ الطلبات غير المرتبطة بالتوازي باستخدام Promise.all.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "انتظر عدة"
+      ],
+      "url": "/ar/lesson/js-promises-all/"
+    },
+    {
+      "slug": "js-modules",
+      "title": "قسّم الشيفرة إلى وحدات JavaScript",
+      "objective": "صدّر دالة مساعدة مركزة واستوردها حيث تستخدم.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Intermediate",
+      "tags": [
+        "JavaScript",
+        "الشيفرة إلى"
+      ],
+      "url": "/ar/lesson/js-modules/"
+    },
+    {
+      "slug": "js-debounce",
+      "title": "أخّر معالجة سيل سريع من أحداث الإدخال",
+      "objective": "نفّذ البحث المكلف بعد توقف الكتابة بدلاً من كل ضغطة.",
+      "category": "JavaScript",
+      "categoryLabel": "JavaScript",
+      "level": "Advanced",
+      "tags": [
+        "JavaScript",
+        "معالجة سيل"
+      ],
+      "url": "/ar/lesson/js-debounce/"
+    },
+    {
+      "slug": "svg-viewbox",
+      "title": "إنشاء مساحة إحداثيات SVG قابلة للتحجيم",
+      "objective": "ارسم شكلاً متجهياً بسيطاً يبقى واضحاً عند تغيير الحجم.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "رسومات متجهة"
+      ],
+      "url": "/ar/lesson/svg-viewbox/"
+    },
+    {
+      "slug": "svg-path-basics",
+      "title": "قراءة مسار SVG مختصر",
+      "objective": "افهم أوامر التحريك والخطوط في المسار.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "المسارات"
+      ],
+      "url": "/ar/lesson/svg-path-basics/"
+    },
+    {
+      "slug": "svg-circle-rectangle",
+      "title": "ارسم دوائر ومستطيلات أساسية",
+      "objective": "اجمع أشكال SVG شائعة داخل مساحة إحداثيات واحدة.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "ارسم دوائر"
+      ],
+      "url": "/ar/lesson/svg-circle-rectangle/"
+    },
+    {
+      "slug": "svg-lines-polylines",
+      "title": "صِل النقاط باستخدام line وpolyline",
+      "objective": "ارسم مقاطع مستقيمة منفصلة أو متصلة بإحداثيات SVG.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "النقاط باستخدام"
+      ],
+      "url": "/ar/lesson/svg-lines-polylines/"
+    },
+    {
+      "slug": "svg-fill-stroke",
+      "title": "افصل تعبئة SVG عن حدوده",
+      "objective": "تحكم بشكل مستقل في داخل الشكل وحدوده.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Beginner",
+      "tags": [
+        "SVG",
+        "افصل تعبئة"
+      ],
+      "url": "/ar/lesson/svg-fill-stroke/"
+    },
+    {
+      "slug": "svg-groups",
+      "title": "نظّم أشكال SVG المرتبطة داخل مجموعة",
+      "objective": "طبّق خصائص مشتركة على أشكال مترابطة.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "أشكال SVG"
+      ],
+      "url": "/ar/lesson/svg-groups/"
+    },
+    {
+      "slug": "svg-aspect-ratio",
+      "title": "حافظ على تناسب رسم SVG",
+      "objective": "اختر طريقة ملاءمة viewBox لصورة ذات نسبة مختلفة.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "حافظ على"
+      ],
+      "url": "/ar/lesson/svg-aspect-ratio/"
+    },
+    {
+      "slug": "svg-accessible-name",
+      "title": "امنح SVG مهماً اسماً متاحاً",
+      "objective": "وفّر اسماً موجزاً لرسم توضيحي مهم مضمّن.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Intermediate",
+      "tags": [
+        "SVG",
+        "امنح SVG"
+      ],
+      "url": "/ar/lesson/svg-accessible-name/"
+    },
+    {
+      "slug": "svg-gradients",
+      "title": "عرّف تدرج SVG وأعد استخدامه",
+      "objective": "أنشئ تدرجاً داخل defs واربطه بشكل.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Advanced",
+      "tags": [
+        "SVG",
+        "تدرج SVG"
+      ],
+      "url": "/ar/lesson/svg-gradients/"
+    },
+    {
+      "slug": "svg-symbol-use",
+      "title": "أعد استخدام رسم عبر symbol وuse",
+      "objective": "عرّف رسماً مرة واحدة واعرضه في مواضع متعددة.",
+      "category": "SVG",
+      "categoryLabel": "SVG",
+      "level": "Advanced",
+      "tags": [
+        "SVG",
+        "أعد استخدام"
+      ],
+      "url": "/ar/lesson/svg-symbol-use/"
+    },
+    {
+      "slug": "web-http-request",
+      "title": "تتبّع طلب المتصفح",
+      "objective": "اشرح الرحلة الأساسية من URL إلى صفحة معروضة.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "أساسيات الويب",
+      "level": "Beginner",
+      "tags": [
+        "HTTP",
+        "المتصفح"
+      ],
+      "url": "/ar/lesson/web-http-request/"
+    },
+    {
+      "slug": "web-accessibility-start",
+      "title": "ابدأ بافتراضات تراعي الإتاحة",
+      "objective": "اجعل واجهة صغيرة قابلة للاستخدام بلوحة المفاتيح وتقنيات المساعدة.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "أساسيات الويب",
+      "level": "Beginner",
+      "tags": [
+        "الإتاحة",
+        "لوحة المفاتيح"
+      ],
+      "url": "/ar/lesson/web-accessibility-start/"
+    },
+    {
+      "slug": "web-url-parts",
+      "title": "اقرأ أجزاء عنوان الويب",
+      "objective": "حدد المخطط والمضيف والمسار والاستعلام والجزء في URL.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "أساسيات الويب",
+      "level": "Beginner",
+      "tags": [
+        "أساسيات الويب",
+        "اقرأ أجزاء"
+      ],
+      "url": "/ar/lesson/web-url-parts/"
+    },
+    {
+      "slug": "web-http-methods",
+      "title": "طابق طرق HTTP مع الغرض منها",
+      "objective": "اشرح متى يستخدم العميل GET أو POST أو DELETE.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "أساسيات الويب",
+      "level": "Beginner",
+      "tags": [
+        "أساسيات الويب",
+        "طابق طرق"
+      ],
+      "url": "/ar/lesson/web-http-methods/"
+    },
+    {
+      "slug": "web-status-codes",
+      "title": "فسّر رموز HTTP الشائعة",
+      "objective": "استخدم رمز الاستجابة لمعرفة نجاح الطلب.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "أساسيات الويب",
+      "level": "Beginner",
+      "tags": [
+        "أساسيات الويب",
+        "رموز HTTP"
+      ],
+      "url": "/ar/lesson/web-status-codes/"
+    },
+    {
+      "slug": "web-request-headers",
+      "title": "استخدم الترويسات لوصف الاستجابة",
+      "objective": "تعرّف كيف تصف الترويسات المحتوى وسلوك التخزين المؤقت.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "أساسيات الويب",
+      "level": "Intermediate",
+      "tags": [
+        "أساسيات الويب",
+        "استخدم الترويسات"
+      ],
+      "url": "/ar/lesson/web-request-headers/"
+    },
+    {
+      "slug": "web-same-origin",
+      "title": "افهم حدود الأصل الواحد",
+      "objective": "اشرح لماذا لا تستطيع الصفحة قراءة كل استجابة خارجية بحرية.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "أساسيات الويب",
+      "level": "Intermediate",
+      "tags": [
+        "أساسيات الويب",
+        "افهم حدود"
+      ],
+      "url": "/ar/lesson/web-same-origin/"
+    },
+    {
+      "slug": "web-cache-control",
+      "title": "تعرّف متى يمكن تخزين الاستجابة مؤقتاً",
+      "objective": "اشرح كيف تؤثر توجيهات cache على إعادة استخدام الاستجابة.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "أساسيات الويب",
+      "level": "Intermediate",
+      "tags": [
+        "أساسيات الويب",
+        "تعر متى"
+      ],
+      "url": "/ar/lesson/web-cache-control/"
+    },
+    {
+      "slug": "web-rendering-steps",
+      "title": "تتبّع كيفية بناء المتصفح للصفحة",
+      "objective": "اربط HTML وCSS اللذين تم تحميلهما بالواجهة المعروضة.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "أساسيات الويب",
+      "level": "Beginner",
+      "tags": [
+        "أساسيات الويب",
+        "تتب كيفية"
+      ],
+      "url": "/ar/lesson/web-rendering-steps/"
+    },
+    {
+      "slug": "web-progressive-enhancement",
+      "title": "ابدأ بأساس HTML مفيد",
+      "objective": "أبقِ المحتوى الأساسي متاحاً قبل تحميل التحسينات الاختيارية.",
+      "category": "Web Fundamentals",
+      "categoryLabel": "أساسيات الويب",
+      "level": "Advanced",
+      "tags": [
+        "أساسيات الويب",
+        "ابدأ بأساس"
+      ],
+      "url": "/ar/lesson/web-progressive-enhancement/"
+    }
+  ]
+}

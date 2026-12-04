@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-base-path="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>قراءة مسار SVG مختصر · Dev Code Resources</title>
+    <meta name="description" content="افهم أوامر التحريك والخطوط في المسار.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="قراءة مسار SVG مختصر · Dev Code Resources">
+    <meta property="og:description" content="افهم أوامر التحريك والخطوط في المسار.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="قراءة مسار SVG مختصر · Dev Code Resources">
+    <meta name="twitter:description" content="افهم أوامر التحريك والخطوط في المسار.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/motion.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script defer src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">ابدأ من هنا</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/ar/" aria-label="Dev Code Resources">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="التنقل الرئيسي">
+          <a href="/ar/">الرئيسية</a>
+          <a href="/ar/learn/">الدروس</a>
+          <a href="/ar/paths/">مسارات التعلم</a>
+          <a href="/ar/projects/">المشاريع</a>
+          <a href="/ar/docs/">مركز المساعدة</a>
+        </nav>
+        <form class="top-search" action="/ar/search/" method="get" role="search">
+          <label class="visually-hidden" for="global-search">ابحث في الدروس…</label>
+          <input id="global-search" type="search" name="q" placeholder="ابحث في الدروس…" autocomplete="off" data-global-search>
+          <button type="submit" aria-label="ابحث في الدروس…">⌕</button>
+        </form>
+        <div class="header-actions">
+          <label class="visually-hidden" for="language-switch">لغة الواجهة</label>
+          <select id="language-switch" data-language-switch aria-label="لغة الواجهة">
+            <option value="/lesson/svg-path-basics/" >EN · English</option>
+            <option value="/fr/lesson/svg-path-basics/" >FR · Français</option>
+            <option value="/ar/lesson/svg-path-basics/" selected>ع · العربية</option>
+          </select>
+          <button class="icon-button" type="button" data-theme-toggle aria-label="تغيير المظهر" title="تغيير المظهر">◐</button>
+          <button class="icon-button mobile-toggle" type="button" data-menu-toggle aria-label="افتح قائمة التنقل" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <form class="mobile-search" action="/ar/search/" method="get" role="search">
+          <label class="visually-hidden" for="mobile-search">ابحث في الدروس…</label>
+          <input id="mobile-search" type="search" name="q" placeholder="ابحث في الدروس…" data-global-search>
+          <button type="submit">ابحث في الدروس…</button>
+        </form>
+        <nav aria-label="التنقل الرئيسي">
+          <a href="/ar/">الرئيسية</a>
+          <a href="/ar/learn/">الدروس</a>
+          <a href="/ar/paths/">مسارات التعلم</a>
+          <a href="/ar/projects/">المشاريع</a>
+          <a href="/ar/docs/">مركز المساعدة</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="main-content">
+<div class="page-width page-section lesson-page">
+  <nav class="breadcrumbs" aria-label="التنقل الرئيسي">
+    <a href="/ar/learn/">الدروس</a><span aria-hidden="true">/</span>
+    <span>SVG</span><span aria-hidden="true">/</span>
+    <span aria-current="page">قراءة مسار SVG مختصر</span>
+  </nav>
+  <header class="lesson-header">
+    <div class="badges">
+      <span class="badge">SVG</span>
+      <span class="badge">متوسط</span>
+      <span class="badge">8 دقائق قراءة</span>
+    </div>
+    <h1>قراءة مسار SVG مختصر</h1>
+    <p class="lead">يمكن للمسار وصف رسومات معقدة بنص قصير. تعلّم بعض الأوامر لتصبح الأيقونات أوضح.</p>
+    <div class="button-row">
+      <button class="button button-secondary" type="button" data-favorite="svg-path-basics" data-save-label="حفظ الدرس" data-saved-label="محفوظ" aria-pressed="false">حفظ الدرس</button>
+      <button class="button button-primary" type="button" data-complete="svg-path-basics" data-complete-label="وضع علامة مكتمل" data-completed-label="مكتمل" aria-pressed="false">وضع علامة مكتمل</button>
+    </div>
+  </header>
+  <div class="lesson-layout">
+    <article class="lesson-content">
+      <section id="objective" class="lesson-section">
+        <h2>ما ستتعلمه</h2>
+        <div class="objective-box">افهم أوامر التحريك والخطوط في المسار.</div>
+      </section>
+      <section id="lesson" class="lesson-section prose">
+        <h2>الدرس</h2>
+        <p>ينقل M النقطة، ويرسم L خطاً، ويغلق Z الشكل. تستخدم الأحرف الكبيرة إحداثيات مطلقة.</p>
+      </section>
+      <section id="example" class="lesson-section">
+        <div class="section-heading compact"><h2>مثال برمجي</h2><span>مثال أصلي</span></div>
+        <div class="code-box">
+          <div class="code-title"><span>example.svg</span>
+            <button class="copy-button" type="button" data-copy-code data-copied-label="تم النسخ">&lt;built-in method copy of dict object at 0x7c63b95cb3c0&gt;</button>
+          </div>
+          <pre dir="ltr"><code><span class="syntax-tag">&lt;svg viewBox=&quot;0 0 100 80&quot;
+  aria-label=&quot;Outlined mountain&quot;&gt;</span>
+  <span class="syntax-tag">&lt;path d=&quot;M10 68 L39 20 L55 44
+    L68 30 L92 68 Z&quot;
+    fill=&quot;none&quot; stroke=&quot;currentColor&quot;
+    stroke-width=&quot;4&quot; stroke-linejoin=&quot;round&quot; /&gt;</span>
+<span class="syntax-tag">&lt;/svg&gt;</span></code></pre>
+        </div>
+      </section>
+      <section class="result-box">
+        <h2>النتيجة المتوقعة</h2><p>جبل مرسوم بأربعة مقاطع مستقيمة.</p>
+      </section>
+      <section id="exercise" class="exercise-box">
+        <h2>طبّق بنفسك</h2><p>غيّر إحداثياً لرفع القمة وأضف مساراً لشمس صغيرة.</p>
+      </section>
+      <section class="lesson-section">
+        <h2>نقاط مهمة</h2>
+        <ul class="key-points"><li>يبدأ M مساراً فرعياً.</li><li>يغلق Z الشكل إلى نقطة البداية.</li><li>قسّم بيانات المسار إلى أسطر مقروءة.</li></ul>
+      </section>
+      <section id="references" class="lesson-section">
+        <h2>للمزيد</h2>
+        <ul class="reference-list">
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths" target="_blank" rel="noopener noreferrer">MDN: Paths <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+      <section class="lesson-section">
+        <h2>تابع التعلم</h2>
+        <div class="related-grid">
+            <a class="related-card" href="/ar/lesson/svg-viewbox/">إنشاء مساحة إحداثيات SVG قابلة للتحجيم →</a>
+            <a class="related-card" href="/ar/lesson/svg-circle-rectangle/">ارسم دوائر ومستطيلات أساسية →</a>
+        </div>
+      </section>
+      <nav class="lesson-pager" aria-label="التنقل الرئيسي">
+<a href="/ar/lesson/svg-viewbox/"><span>الدرس السابق</span><strong>إنشاء مساحة إحداثيات SVG قابلة للتحجيم</strong></a><a class="pager-next" href="/ar/lesson/svg-circle-rectangle/"><span>الدرس التالي</span><strong>ارسم دوائر ومستطيلات أساسية</strong></a>      </nav>
+    </article>
+    <aside class="lesson-aside">
+      <p class="eyebrow">في هذه الصفحة</p>
+      <a href="#objective">ما ستتعلمه</a>
+      <a href="#lesson">الدرس</a>
+      <a href="#example">مثال برمجي</a>
+      <a href="#exercise">طبّق بنفسك</a>
+      <a href="#references">للمزيد</a>
+    </aside>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="/ar/">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>dev/code<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="التنقل الرئيسي">
+          <a href="/ar/references/">المراجع</a>
+          <a href="/ar/about/">عن الموقع</a>
+          <a href="/ar/contact/">أرسل ملاحظاتك</a>
+        </nav>
+        <span class="footer-note">يبقى تقدمك ومفضلاتك في هذا المتصفح.</span>
+      </div>
+    </footer>
+  </body>
+</html>
