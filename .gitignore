@@ -67,3 +67,10 @@ __pycache__/
 
 # Local pnpm store
 .pnpm-store/
+
+# Local-only: not part of the public repository
+/artifacts/api-server/
+/artifacts/mockup-sandbox/
+/artifacts/dev-code-resources/static_site/
+/lib/
+/scripts/

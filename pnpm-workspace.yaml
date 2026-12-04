@@ -1,8 +1,5 @@
-packages:
-  - artifacts/*
-  - lib/*
-  - lib/integrations/*
-  - scripts
+﻿packages:
+  - artifacts/dev-code-resources
 
 allowBuilds:
   esbuild: true

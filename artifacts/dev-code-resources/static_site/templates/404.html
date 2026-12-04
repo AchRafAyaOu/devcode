@@ -1,9 +1,0 @@
-{% extends "base.html" %}
-{% block content %}
-<div class="page-width page-section empty-state">
-  <p class="eyebrow">404</p>
-  <h1>{{ text.notFound }}</h1>
-  <p>{{ text.notFoundCopy }}</p>
-  <a class="button button-primary" href="{{ route_url(locale, '') }}">{{ text.backHome }}</a>
-</div>
-{% endblock %}
