@@ -24,7 +24,32 @@ export const labels = {
       ['Project settings', 'Review available editor and preview options before changing a project. Keep a note of settings that affect how the workspace behaves.'],
       ['Use Dev Code on mobile', 'Check the preview at a narrow viewport. Keep controls easy to tap, text readable, and the file-editing flow clear on a small screen.'],
       ['Troubleshooting', 'If the preview looks stale, save and refresh it. If it fails, check file paths, spelling, console messages, and whether the expected entry file exists.']
-    ]
+    ],
+    templates: {
+      eyebrow: 'START FROM A WORKING EXAMPLE',
+      title: 'Ready-made templates',
+      intro: 'Small, complete projects you can open, read, and learn from.',
+      searchLabel: 'Search templates',
+      searchPlaceholder: 'Search templates…',
+      difficultyLabel: 'Difficulty',
+      allDifficulties: 'All levels',
+      tagLabel: 'Topic',
+      allTags: 'All topics',
+      resultOne: '1 template',
+      resultMany: '{n} templates',
+      emptyTitle: 'No templates match your filters',
+      emptyBody: 'Try a different search or clear the filters.',
+      clear: 'Clear filters',
+      preview: 'Preview',
+      viewSource: 'View source',
+      close: 'Close',
+      previewTab: 'Preview',
+      codeTab: 'Code',
+      copy: 'Copy',
+      copied: 'Copied',
+      fileCountOne: '1 file',
+      fileCountMany: '{n} files'
+    }
   },
   fr: {
     primaryNav: 'Navigation principale', footerTagline: 'Un compagnon pratique pour le Web.',
@@ -49,7 +74,32 @@ export const labels = {
       ['Réglages du projet', 'Consultez les options de l’éditeur et de l’aperçu avant de modifier un projet. Notez les réglages qui changent le comportement de l’espace de travail.'],
       ['Utiliser Dev Code sur mobile', 'Vérifiez l’aperçu sur un écran étroit. Gardez les commandes faciles à toucher, le texte lisible et l’édition claire.'],
       ['Dépannage', 'Si l’aperçu semble ancien, enregistrez puis actualisez-le. En cas d’échec, vérifiez les chemins, l’orthographe, les messages de console et le fichier d’entrée.']
-    ]
+    ],
+    templates: {
+      eyebrow: 'PARTIR D’UN EXEMPLE FONCTIONNEL',
+      title: 'Modèles prêts à l’emploi',
+      intro: 'De petits projets complets à ouvrir, lire et étudier.',
+      searchLabel: 'Rechercher des modèles',
+      searchPlaceholder: 'Rechercher des modèles…',
+      difficultyLabel: 'Niveau',
+      allDifficulties: 'Tous les niveaux',
+      tagLabel: 'Sujet',
+      allTags: 'Tous les sujets',
+      resultOne: '1 modèle',
+      resultMany: '{n} modèles',
+      emptyTitle: 'Aucun modèle ne correspond aux filtres',
+      emptyBody: 'Essayez une autre recherche ou effacez les filtres.',
+      clear: 'Effacer les filtres',
+      preview: 'Aperçu',
+      viewSource: 'Voir le code',
+      close: 'Fermer',
+      previewTab: 'Aperçu',
+      codeTab: 'Code',
+      copy: 'Copier',
+      copied: 'Copié',
+      fileCountOne: '1 fichier',
+      fileCountMany: '{n} fichiers'
+    }
   },
   ar: {
     primaryNav: 'التنقل الرئيسي', footerTagline: 'رفيق عملي لتعلم الويب.',
@@ -74,7 +124,32 @@ export const labels = {
       ['إعدادات المشروع', 'راجع خيارات المحرر والمعاينة قبل تغيير المشروع. دوّن الإعدادات التي تؤثر في سلوك مساحة العمل.'],
       ['استخدام Dev Code على الهاتف', 'افحص المعاينة على شاشة ضيقة. اجعل الأزرار سهلة اللمس والنص مقروءاً وتحرير الملفات واضحاً.'],
       ['استكشاف الأخطاء', 'إذا بدت المعاينة قديمة، احفظ ثم حدّثها. عند التعطل افحص المسارات والإملاء ورسائل وحدة التحكم ووجود ملف البداية المتوقع.']
-    ]
+    ],
+    templates: {
+      eyebrow: 'ابدأ من مثال يعمل',
+      title: 'قوالب جاهزة',
+      intro: 'مشاريع صغيرة ومكتملة يمكنك فتحها وقراءتها والتعلم منها.',
+      searchLabel: 'ابحث في القوالب',
+      searchPlaceholder: 'ابحث في القوالب…',
+      difficultyLabel: 'المستوى',
+      allDifficulties: 'كل المستويات',
+      tagLabel: 'الموضوع',
+      allTags: 'كل الموضوعات',
+      resultOne: 'قالب واحد',
+      resultMany: '{n} قوالب',
+      emptyTitle: 'لا توجد قوالب تطابق المرشحات',
+      emptyBody: 'جرّب بحثاً آخر أو امسح المرشحات.',
+      clear: 'مسح المرشحات',
+      preview: 'معاينة',
+      viewSource: 'عرض الكود',
+      close: 'إغلاق',
+      previewTab: 'معاينة',
+      codeTab: 'الكود',
+      copy: 'نسخ',
+      copied: 'تم النسخ',
+      fileCountOne: 'ملف واحد',
+      fileCountMany: '{n} ملفات'
+    }
   }
 } as const;
 

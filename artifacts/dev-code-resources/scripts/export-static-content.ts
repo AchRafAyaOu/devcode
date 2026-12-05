@@ -10,6 +10,8 @@ import {
   type Locale,
 } from '../src/content';
 import { categoryLabel, labels, lessonTags } from '../src/refinements';
+import { templates } from '../src/templates';
+import { TEMPLATE_TAG_LABELS } from '../src/templates/tags';
 
 const locales: Locale[] = ['en', 'fr', 'ar'];
 const outputDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../static_site');
@@ -58,6 +60,8 @@ const data = {
   })),
   paths,
   projects,
+  templates,
+  templateTagLabels: TEMPLATE_TAG_LABELS,
 };
 
 mkdirSync(outputDir, { recursive: true });
@@ -68,5 +72,5 @@ writeFileSync(
 );
 
 process.stdout.write(
-  `Exported ${lessons.length} lessons, ${paths.length} paths, and ${projects.length} projects in ${locales.length} languages.\n`,
+  `Exported ${lessons.length} lessons, ${paths.length} paths, ${projects.length} projects, and ${templates.length} templates in ${locales.length} languages.\n`,
 );

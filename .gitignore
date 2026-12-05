@@ -74,3 +74,6 @@ __pycache__/
 /artifacts/dev-code-resources/static_site/
 /lib/
 /scripts/
+
+# Reference sample (local only)
+/Tmplates-exmple/
