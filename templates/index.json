@@ -1,0 +1,117 @@
+﻿{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-06T00:00:00.000Z",
+  "templates": [
+    {
+      "id": "landing-page",
+      "name": "Landing page",
+      "description": "A tiny hero, a features row, and a call-to-action. Edit any line to make it yours.",
+      "icon": "landing",
+      "tags": ["html", "css", "layout"],
+      "entry": "index.html",
+      "version": 1,
+      "files": [
+        {
+          "path": "index.html",
+          "content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Landing</title><link rel=\"stylesheet\" href=\"style.css\"></head><body><header><h1>Ship something small today.</h1><p>A tiny landing page you can make your own.</p><a href=\"#features\" class=\"cta\">See features</a></header><section id=\"features\" class=\"features\"><article><h2>Fast</h2><p>No build step. Opens instantly.</p></article><article><h2>Clean</h2><p>Readable HTML and CSS.</p></article><article><h2>Yours</h2><p>Edit any line you want.</p></article></section><footer><small>Built with Dev Code</small></footer></body></html>"
+        },
+        {
+          "path": "style.css",
+          "content": "*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;color:#111;line-height:1.6}header{min-height:70vh;display:grid;place-items:center;text-align:center;padding:2rem;background:linear-gradient(135deg,#eef,#fff)}h1{font-size:clamp(2rem,6vw,3.5rem);margin:0 0 1rem}p{color:#444;max-width:40ch;margin:0 auto 1.5rem}.cta{display:inline-block;padding:.75rem 1.5rem;background:#111;color:#fff;text-decoration:none;border-radius:999px}.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;padding:3rem 2rem;max-width:900px;margin:0 auto}.features article{background:#f6f6f8;padding:1.5rem;border-radius:12px}footer{text-align:center;padding:2rem;color:#666}"
+        }
+      ]
+    },
+    {
+      "id": "todo-app",
+      "name": "Todo list",
+      "description": "Add, complete, and delete tasks. Runs entirely in memory; no storage, no network.",
+      "icon": "todo",
+      "tags": ["html", "css", "javascript", "forms", "dom"],
+      "entry": "index.html",
+      "version": 1,
+      "files": [
+        {
+          "path": "index.html",
+          "content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Todo</title><link rel=\"stylesheet\" href=\"style.css\"></head><body><main><h1>Todo</h1><form><input type=\"text\" required maxlength=\"120\" placeholder=\"New task\" aria-label=\"New task\"><button type=\"submit\">Add</button></form><ul id=\"list\"></ul><p class=\"empty\">Nothing yet. Add your first task.</p></main><script src=\"script.js\"></script></body></html>"
+        },
+        {
+          "path": "style.css",
+          "content": "*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#fafafa;color:#111}main{max-width:480px;margin:3rem auto;padding:2rem;background:#fff;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.05)}h1{margin:0 0 1.5rem}form{display:flex;gap:.5rem;margin-bottom:1rem}input{flex:1;padding:.7rem 1rem;border:1px solid #ddd;border-radius:8px;font:inherit}button{padding:.7rem 1.2rem;border:0;border-radius:8px;background:#111;color:#fff;font:inherit;cursor:pointer}ul{list-style:none;padding:0;margin:0}li{display:flex;align-items:center;gap:.75rem;padding:.75rem 0;border-bottom:1px solid #eee}li input{flex:0 0 auto;width:auto}li label{flex:1;cursor:pointer}li.done label{text-decoration:line-through;color:#999}.empty{color:#888;text-align:center;font-size:.9rem}.empty[hidden]{display:none}"
+        },
+        {
+          "path": "script.js",
+          "content": "const form=document.querySelector('form');const input=form.querySelector('input');const list=document.getElementById('list');const empty=document.querySelector('.empty');function render(){empty.hidden=list.children.length>0;}form.addEventListener('submit',e=>{e.preventDefault();const text=input.value.trim();if(!text)return;const li=document.createElement('li');const cb=document.createElement('input');cb.type='checkbox';const label=document.createElement('label');label.textContent=text;const del=document.createElement('button');del.type='button';del.textContent='\u00d7';del.setAttribute('aria-label','Delete '+text);cb.addEventListener('change',()=>li.classList.toggle('done',cb.checked));del.addEventListener('click',()=>{li.remove();render();});li.append(cb,label,del);list.append(li);input.value='';render();input.focus();});render();"
+        }
+      ]
+    },
+    {
+      "id": "calculator",
+      "name": "Calculator",
+      "description": "A four-function calculator with keyboard-safe clicks and no eval.",
+      "icon": "calculator",
+      "tags": ["html", "css", "javascript", "layout", "dom"],
+      "entry": "index.html",
+      "version": 1,
+      "files": [
+        {
+          "path": "index.html",
+          "content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Calculator</title><link rel=\"stylesheet\" href=\"style.css\"></head><body><main class=\"calc\"><output id=\"display\">0</output><div class=\"keys\"><button>7</button><button>8</button><button>9</button><button data-op=\"\u00f7\">\u00f7</button><button>4</button><button>5</button><button>6</button><button data-op=\"\u00d7\">\u00d7</button><button>1</button><button>2</button><button>3</button><button data-op=\"-\">\u2212</button><button>0</button><button>.</button><button data-act=\"equals\">=</button><button data-op=\"+\">+</button><button data-act=\"clear\" class=\"wide\">C</button></div></main><script src=\"script.js\"></script></body></html>"
+        },
+        {
+          "path": "style.css",
+          "content": "*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#f0f2f5;min-height:100vh;display:grid;place-items:center;padding:1rem}.calc{background:#111;border-radius:20px;padding:1rem;width:min(320px,100%);box-shadow:0 10px 40px rgba(0,0,0,.3)}output{display:block;padding:1rem;color:#fff;font-size:2rem;text-align:right;font-variant-numeric:tabular-nums;overflow-x:auto}.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}.keys button{aspect-ratio:1;border:0;border-radius:12px;background:#333;color:#fff;font-size:1.2rem;cursor:pointer;font:inherit}.keys button:hover{background:#444}.keys button[data-op]{background:#f5a623}.keys button[data-act=\"equals\"]{background:#4f8cff}.keys button.wide{grid-column:span 3}"
+        },
+        {
+          "path": "script.js",
+          "content": "let current='0';let pending=null;let op=null;let waiting=false;const display=document.getElementById('display');function show(){display.textContent=current;}function apply(a,b,o){a=+a;b=+b;if(o==='+')return a+b;if(o==='-')return a-b;if(o==='\u00d7')return a*b;if(o==='\u00f7')return b===0?'Error':a/b;return b;}document.querySelectorAll('.keys button').forEach(btn=>{btn.addEventListener('click',()=>{const val=btn.textContent;if(btn.dataset.act==='clear'){current='0';pending=null;op=null;waiting=false;show();return;}if(btn.dataset.act==='equals'){if(pending!==null&&op){current=String(apply(pending,current,op));pending=null;op=null;waiting=false;show();}return;}if(btn.dataset.op){if(pending!==null&&op&&!waiting){current=String(apply(pending,current,op));}pending=current;op=btn.dataset.op;waiting=true;current='0';show();return;}if(val==='.'){if(!current.includes('.'))current+='.';}else if(waiting){current=val;waiting=false;}else{current=current==='0'?val:current+val;}show();});});show();"
+        }
+      ]
+    },
+    {
+      "id": "form-validation",
+      "name": "Form validation",
+      "description": "A small sign-up form with real-time inline validation and clear error messages.",
+      "icon": "form",
+      "tags": ["html", "css", "javascript", "forms", "dom"],
+      "entry": "index.html",
+      "version": 1,
+      "files": [
+        {
+          "path": "index.html",
+          "content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Form</title><link rel=\"stylesheet\" href=\"style.css\"></head><body><main><h1>Sign up</h1><form novalidate><label>Name<input name=\"name\" type=\"text\" required minlength=\"2\"><span class=\"error\" data-for=\"name\"></span></label><label>Email<input name=\"email\" type=\"email\" required><span class=\"error\" data-for=\"email\"></span></label><label>Password<input name=\"password\" type=\"password\" required minlength=\"8\"><span class=\"error\" data-for=\"password\"></span></label><label>Confirm<input name=\"confirm\" type=\"password\" required><span class=\"error\" data-for=\"confirm\"></span></label><button type=\"submit\">Create account</button><p class=\"success\" hidden>Welcome aboard!</p></form></main><script src=\"script.js\"></script></body></html>"
+        },
+        {
+          "path": "style.css",
+          "content": "*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#fafafa;min-height:100vh;display:grid;place-items:center;padding:1rem}main{background:#fff;padding:2rem;border-radius:16px;width:min(400px,100%);box-shadow:0 4px 20px rgba(0,0,0,.05)}h1{margin:0 0 1.5rem}label{display:block;margin-bottom:1rem;font-weight:500}input{display:block;width:100%;padding:.6rem .8rem;border:1px solid #ddd;border-radius:8px;font:inherit;margin-top:.3rem}input:focus{outline:2px solid #4f8cff;border-color:transparent}.error{display:block;color:#d33;font-size:.85rem;margin-top:.3rem;min-height:1.2em}.success{color:#2a2;text-align:center;margin:1rem 0 0}button{width:100%;padding:.75rem;border:0;border-radius:8px;background:#111;color:#fff;font:inherit;cursor:pointer}button:hover{background:#333}"
+        },
+        {
+          "path": "script.js",
+          "content": "const form=document.querySelector('form');const success=document.querySelector('.success');const rules={name:v=>v.length>=2?'':'At least 2 characters',email:v=>/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(v)?'':'Enter a valid email',password:v=>v.length>=8?'':'At least 8 characters',confirm:v=>v===form.elements.password.value?'':'Passwords do not match'};function validate(el){const msg=rules[el.name]?rules[el.name](el.value):'';const span=form.querySelector('.error[data-for=\"'+el.name+'\"]');if(span)span.textContent=msg;el.setAttribute('aria-invalid',msg?'true':'false');return !msg;}form.querySelectorAll('input').forEach(el=>{el.addEventListener('input',()=>validate(el));});form.addEventListener('submit',e=>{e.preventDefault();let ok=true;form.querySelectorAll('input').forEach(el=>{if(!validate(el))ok=false;});if(ok){success.hidden=false;form.reset();form.querySelectorAll('.error').forEach(s=>s.textContent='');}else{success.hidden=true;}});"
+        }
+      ]
+    },
+    {
+      "id": "gallery",
+      "name": "Gallery",
+      "description": "A responsive color grid with a keyboard-accessible lightbox dialog.",
+      "icon": "gallery",
+      "tags": ["html", "css", "javascript", "layout", "dom"],
+      "entry": "index.html",
+      "version": 1,
+      "files": [
+        {
+          "path": "index.html",
+          "content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Gallery</title><link rel=\"stylesheet\" href=\"style.css\"></head><body><main><h1>Gallery</h1><div class=\"grid\"><button class=\"tile\" style=\"--c:#fbbf24\" aria-label=\"View Amber\">Amber</button><button class=\"tile\" style=\"--c:#f472b6\" aria-label=\"View Rose\">Rose</button><button class=\"tile\" style=\"--c:#34d399\" aria-label=\"View Mint\">Mint</button><button class=\"tile\" style=\"--c:#60a5fa\" aria-label=\"View Sky\">Sky</button><button class=\"tile\" style=\"--c:#a78bfa\" aria-label=\"View Violet\">Violet</button><button class=\"tile\" style=\"--c:#fb7185\" aria-label=\"View Coral\">Coral</button></div></main><dialog id=\"lightbox\"><button class=\"close\" aria-label=\"Close\">\u00d7</button><div class=\"view\"></div><p class=\"caption\"></p></dialog><script src=\"script.js\"></script></body></html>"
+        },
+        {
+          "path": "style.css",
+          "content": "*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#0f1115;color:#e6e8eb;min-height:100vh;padding:2rem}main{max-width:900px;margin:0 auto}h1{margin:0 0 1.5rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem}.tile{aspect-ratio:1;border:0;border-radius:12px;background:var(--c);color:#111;font-weight:600;font-size:1.1rem;cursor:pointer;transition:transform .15s}.tile:hover{transform:scale(1.03)}dialog{border:0;border-radius:16px;padding:0;background:#1a1d24;color:#e6e8eb;max-width:min(500px,90vw);width:100%}dialog::backdrop{background:rgba(0,0,0,.8)}.view{aspect-ratio:1;background:var(--c)}.caption{text-align:center;margin:1rem;font-weight:600}.close{position:absolute;top:.5rem;right:.5rem;border:0;background:rgba(0,0,0,.5);color:#fff;width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1.2rem;line-height:1}"
+        },
+        {
+          "path": "script.js",
+          "content": "const dialog=document.getElementById('lightbox');const view=dialog.querySelector('.view');const cap=dialog.querySelector('.caption');document.querySelectorAll('.tile').forEach(t=>{t.addEventListener('click',()=>{view.style.background=t.style.getPropertyValue('--c');cap.textContent=t.textContent;dialog.showModal();});});dialog.querySelector('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});"
+        }
+      ]
+    }
+  ]
+}
