@@ -583,3 +583,21 @@
     sourceButton?.addEventListener('click', () => setView('source'));
   })();
 })();
+
+// Scroll-to-top controller
+(() => {
+  const btn = document.getElementById('scroll-to-top');
+  if (!btn) return;
+  const update = () => {
+    const visible = window.scrollY > 300;
+    btn.classList.toggle('is-visible', visible);
+    btn.setAttribute('aria-hidden', String(!visible));
+    btn.setAttribute('tabindex', visible ? '0' : '-1');
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+  btn.addEventListener('click', () => {
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
+  });
+})();
