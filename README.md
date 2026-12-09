@@ -5,6 +5,8 @@ learning paths, practical project briefs, references, and a small help center.
 The workspace includes a React/Vite preview and a Python/Jinja static-site
 publisher.
 
+https://achrafayaou.github.io/devcode/
+
 ## Languages and learning content
 
 The first release contains 100 original lessons in English, French, and
